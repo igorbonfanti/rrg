@@ -59,7 +59,7 @@ async function fetchList(k, prev, today) {
   const src = SOURCES[k];
   if (src.kind === 'stoxx-sl') {
     const exc = readJSON(path.join(ROOT, 'config', src.exc), { ric: {} }).ric;
-    const r = await loadSelectionList({ sym: src.sl, today, prev, exc, get: (u) => get(u), hasPrices: (s) => hasPrices(s, today) });
+    const r = await loadSelectionList({ sym: src.sl, today, prev, exc, get: (u) => get(u), hasPrices: (s) => hasPrices(s, today), expect: src.members });
     console.log(`${k}: ${r.meta.source}, ${r.list.length} simboli (${r.url})`);
     for (const w of r.warnings) console.log(`::warning::${k}: ${w}`);
     return r;

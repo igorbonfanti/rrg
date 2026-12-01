@@ -31,7 +31,7 @@ async function lastClose(s) {
   return last[s];
 }
 
-const r = await loadSelectionList({ sym: src.sl, today, prev, exc, get, hasPrices: async (s) => { const d = await lastClose(s); return !!d && age(d) <= 10; } });
+const r = await loadSelectionList({ sym: src.sl, today, prev, exc, get, hasPrices: async (s) => { const d = await lastClose(s); return !!d && age(d) <= 10; }, expect: src.members });
 console.log(`indirizzo: ${r.url}`);
 console.log(`source: ${r.meta.source}; simboli: ${r.list.length}`);
 for (const w of r.warnings) console.log(`avviso: ${w}`);

@@ -107,16 +107,21 @@ export function parseNikkei(buf) {
 // STOXX Europe 600: selection list pubblica mensile di STOXX (dalla 1.14.1, decisione dell'utente del 01/12/2026; prima il
 // file delle holdings di iShares EXSA, che risponde 404 dal 12/11/2026). Il file `slpublic_<indice>_AAAAMMGG.csv` esce il
 // primo giorno di borsa del mese sulla pagina «Selection lists» di stoxx.com; i membri sono le righe con `Index Membership`
-// piena (Large, Mid o Small). Il file grezzo non si salva mai: se ne ricava solo la lista dei simboli Yahoo.
+// piena (Large, Mid o Small). Nei mesi di revisione (marzo, giugno, settembre, dicembre) la colonna è vuota in tutte le righe
+// (4 file su 4 tra dicembre 2025 e settembre 2026, ricerca/qa/1.14.1/controllo/rapporto.md, R1): quel file si salta con un
+// avviso e resta la selection list del mese prima, quindi la lista cambia 8 volte l'anno. Il file grezzo non si salva mai:
+// se ne ricava solo la lista dei simboli Yahoo.
 // Ricerca e procedura: ricerca/fonti-stoxx600/manuale/nota.md e ricerca/fonti-stoxx600/sviluppo.md
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 export const slUrl = (sym, iso) => `https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/${iso.slice(0, 4)}/${MONTHS[+iso.slice(5, 7) - 1]}/slpublic_${sym}_${iso.replace(/-/g, '')}.csv`;
 
 /**
  * Indirizzi da provare, dal più recente: i giorni feriali da 1 a `days` del mese di `today` (non oltre oggi) e del mese prima.
+ * Con days = 12 sono al massimo SL_MAX_TRIES richieste (10 giorni feriali per mese), ognuna con un redirect di stoxx.com.
  * @returns {{date: string, url: string}[]}
  */
-export function slCandidates(sym, today, days = 7) {
+export const SL_DAYS = 12, SL_MAX_TRIES = 20;
+export function slCandidates(sym, today, days = SL_DAYS) {
   const [y, m, d] = today.split('-').map(Number);
   const out = [];
   for (const [yy, mm, last] of [[y, m, Math.min(days, d)], m === 1 ? [y - 1, 12, days] : [y, m - 1, days]]) {
@@ -130,25 +135,42 @@ export function slCandidates(sym, today, days = 7) {
   return out;
 }
 
+// Campi di una riga con il punto e virgola; un campo tra virgolette può contenere `;` e `""` (virgoletta)
+export function splitSemi(line) {
+  const out = [];
+  let cur = '', q = false;
+  for (let i = 0; i < line.length; i++) {
+    const ch = line[i];
+    if (q) {
+      if (ch === '"' && line[i + 1] === '"') { cur += '"'; i++; } else if (ch === '"') q = false; else cur += ch;
+    } else if (ch === '"' && cur.trim() === '') { q = true; cur = ''; } else if (ch === ';') { out.push(cur.trim()); cur = ''; } else cur += ch;
+  }
+  out.push(cur.trim());
+  return out;
+}
+
 /**
- * Membri di una selection list (CSV con il punto e virgola).
- * @returns {{date: string|null, rows: number, members: {ric: string, isin: string}[]}|null} null se il testo non è una selection list
+ * Membri di una selection list (CSV con il punto e virgola, campi anche tra virgolette). Una riga con un numero di campi diverso
+ * dall'intestazione si salta e si conta in `badRows` (le colonne sarebbero spostate).
+ * @returns {{date: string|null, rows: number, badRows: number, members: {ric: string, isin: string}[]}|null}
+ *   null se il testo non è una selection list (mancano le colonne RIC o Index Membership)
  */
 export function parseSelectionList(text) {
   const lines = String(text || '').replace(/^\uFEFF/, '').split(/\r?\n/).filter((l) => l.trim());
   if (!lines.length) return null;
-  const head = lines[0].split(';').map((h) => h.trim());
+  const head = splitSemi(lines[0]);
   const k = (name) => head.indexOf(name);
   const iRic = k('RIC'), iIsin = k('ISIN'), iMem = k('Index Membership'), iDate = k('Creation_Date');
   if (iRic < 0 || iMem < 0) return null;
   const members = [];
-  let date = null;
+  let date = null, badRows = 0;
   for (const l of lines.slice(1)) {
-    const c = l.split(';').map((x) => x.trim());
+    const c = splitSemi(l);
+    if (c.length !== head.length) { badRows++; continue; }
     if (iDate >= 0 && !date && /^\d{8}$/.test(c[iDate] || '')) date = `${c[iDate].slice(0, 4)}-${c[iDate].slice(4, 6)}-${c[iDate].slice(6, 8)}`;
     if (c[iMem]) members.push({ ric: c[iRic] || '', isin: iIsin >= 0 ? c[iIsin] || '' : '' });
   }
-  return { date, rows: lines.length - 1, members };
+  return { date, rows: lines.length - 1, badRows, members };
 }
 
 // Suffisso del RIC → suffisso di Yahoo (le 17 borse dello STOXX Europe 600 nella selection list del 02/11/2026)
@@ -189,20 +211,35 @@ export function slSymbols(sl, exc = {}) {
 /**
  * Lista dello STOXX Europe 600 dalla selection list più recente. Funzioni passate da chi chiama (fetch_indices.js; i test
  * le simulano): get(url) → testo o errore, hasPrices(simbolo) → true se Yahoo ha una chiusura recente.
+ * Un file scaricato ma illeggibile o senza membri segnati (mesi di revisione) si salta con un avviso e si passa al precedente.
  * I simboli nuovi (non nell'ultima lista buona `prev` né tra i valori della tabella) senza prezzi su Yahoo contano come non
  * convertiti. Con più di SL_MAX_UNMAPPED membri non convertiti la lista si scarta (errore: resta l'ultima buona); con meno
- * si tengono gli altri con un avviso.
+ * si tengono gli altri con un avviso. Avviso anche se i membri segnati non sono `expect` o se ci sono righe illeggibili.
  * @returns {Promise<{list: string[], meta: {source: string, slDate: string|null}, warnings: string[], url: string}>}
  */
-export async function loadSelectionList({ sym, today, prev, exc = {}, get, hasPrices }) {
-  let sl = null, url = null, tried = 0;
+export async function loadSelectionList({ sym, today, prev, exc = {}, get, hasPrices, expect = null }) {
+  const dIT = (iso) => iso.split('-').reverse().join('/');
+  let sl = null, used = null, tried = 0;
+  const skipped = []; // file scaricati ma non usabili: {date, why}
   for (const c of slCandidates(sym, today)) {
     tried++;
-    try { sl = parseSelectionList(await get(c.url)); } catch { sl = null; }
-    if (sl && sl.members.length) { url = c.url; break; }
-    sl = null;
+    let text;
+    try { text = await get(c.url); } catch { continue; } // 404 o rete: file non uscito
+    const p = parseSelectionList(text);
+    if (p && p.members.length) { sl = p; used = c; break; }
+    const rev = [3, 6, 9, 12].includes(+c.date.slice(5, 7));
+    skipped.push({ date: c.date, why: !p ? 'illeggibile (mancano le colonne RIC o Index Membership)' : `senza membri segnati${rev ? ' (mese di revisione)' : ''}` });
   }
-  if (!sl) throw new Error(`selection list di STOXX non trovata (${tried} indirizzi provati)`);
+  const sk = skipped.map((x) => `selection list del ${dIT(x.date)} ${x.why}`);
+  if (!sl) {
+    throw new Error(skipped.length ? `nessuna selection list di STOXX con i membri segnati: ${sk.join('; ')} (${tried} indirizzi provati)`
+      : `selection list di STOXX non trovata (${tried} indirizzi provati)`);
+  }
+  const slD = sl.date || used.date;
+  const warnings = sk.map((x) => `${x}: uso quella del ${dIT(used.date)}`);
+  if (sl.badRows) warnings.push(`selection list del ${dIT(slD)}: ${sl.badRows} righe con un numero di campi diverso dall'intestazione, saltate`);
+  if (expect && sl.members.length !== expect) warnings.push(`la selection list del ${dIT(slD)} segna ${sl.members.length} membri invece di ${expect}`);
+  const url = used.url;
   const { list, unmapped } = slSymbols(sl, exc);
   const known = new Set([...(prev && prev.tickers) || [], ...Object.values(exc)]);
   const byY = new Map(sl.members.map((m) => [ricToYahoo(m, exc), m.ric || m.isin]));
@@ -211,8 +248,8 @@ export async function loadSelectionList({ sym, today, prev, exc = {}, get, hasPr
   for (const s of fresh) ok.push(await hasPrices(s));
   const noPx = fresh.filter((s, i) => !ok[i]);
   const bad = [...unmapped, ...noPx.map((s) => `${byY.get(s)} (${s} senza prezzi su Yahoo)`)];
-  if (bad.length > SL_MAX_UNMAPPED) throw new Error(`${bad.length} membri della selection list non convertiti in simboli Yahoo: ${bad.join(', ')}`);
-  const warnings = bad.length ? [`membri della selection list non convertiti in simboli Yahoo, lasciati fuori: ${bad.join(', ')} (aggiungerli a config/sxxp_ric_yahoo.json)`] : [];
+  if (bad.length > SL_MAX_UNMAPPED) throw new Error(`${bad.length} membri della selection list non convertiti in simboli Yahoo: ${bad.join(', ')}${warnings.length ? ` (${warnings.join('; ')})` : ''}`);
+  if (bad.length) warnings.push(`membri della selection list non convertiti in simboli Yahoo, lasciati fuori: ${bad.join(', ')} (aggiungerli a config/sxxp_ric_yahoo.json)`);
   const d = sl.date || null;
   return {
     list: list.filter((s) => !noPx.includes(s)),
@@ -343,7 +380,7 @@ export const SOURCES = {
   DJI: { wiki: 'List_of_Dow_Jones_Industrial_Average_companies', min: 30, max: 30 },
   N225: { url: 'https://indexes.nikkei.co.jp/nkave/archives/file/nikkei_stock_average_weight_en.csv', kind: 'nikkei', min: 225, max: 225 },
   // selection list mensile di STOXX (prima iShares EXSA, 404 dal 12/11/2026); eccezioni RIC → Yahoo in config/sxxp_ric_yahoo.json
-  SXXP: { kind: 'stoxx-sl', sl: 'sxxp', exc: 'sxxp_ric_yahoo.json', min: 580, max: 620 },
+  SXXP: { kind: 'stoxx-sl', sl: 'sxxp', exc: 'sxxp_ric_yahoo.json', members: 600, min: 580, max: 620 },
   UKX: { wiki: 'FTSE_100_Index', min: 99, max: 102 },
   DAX: { wiki: 'DAX', min: 40, max: 40 },
   CAC: { wiki: 'CAC_40', min: 40, max: 40 },
