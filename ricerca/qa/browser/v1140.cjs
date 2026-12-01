@@ -43,7 +43,8 @@ async function ctx(b, opt, theme) {
 }
 const state = (p) => p.evaluate(() => {
   const g = (id) => document.getElementById(id), vis = (e) => !!e && !e.hidden && e.getClientRects().length > 0;
-  return { val: g('crkVal') && g('crkVal').textContent, date: g('crkDate') && g('crkDate').textContent, facts: g('crkFacts') && g('crkFacts').textContent,
+  const tx = (id) => (g(id) ? g(id).textContent : '');
+  return { val: tx('crkVal'), date: tx('crkDate'), facts: tx('crkFacts'),
     miss: vis(g('crkMiss')) ? g('crkMiss').textContent : null, chart: vis(g('crkWrap')), sw: document.documentElement.scrollWidth, vw: innerWidth };
 });
 
@@ -91,9 +92,10 @@ const state = (p) => p.evaluate(() => {
     const hex = (x) => { const m = x.match(/\d+/g); return m ? '#' + m.slice(0, 3).map((n) => (+n).toString(16).padStart(2, '0')).join('') : x; };
     ok(g && ![g.up, g.down, g.amber].map((x) => x.toLowerCase()).includes(hex(g.stroke).toLowerCase()), `${name}: linea senza colori di allarme (${g && hex(g.stroke)})`);
     // passaggio del mouse o tocco: data e valore uguali al file
-    await (await p.$('#crkChart')).scrollIntoViewIfNeeded(); await p.waitForTimeout(100);
-    const svgBox = await (await p.$('#crkChart')).boundingBox();
-    for (const f of [0.02, 0.5, 0.98]) {
+    if (await p.$('#crkChart')) { await (await p.$('#crkChart')).scrollIntoViewIfNeeded(); await p.waitForTimeout(100); }
+    const svgBox = (await p.$('#crkChart')) ? await (await p.$('#crkChart')).boundingBox() : null;
+    if (!svgBox) ok(false, `${name}: minigrafico assente, nessun riquadro al passaggio del mouse`);
+    else for (const f of [0.02, 0.5, 0.98]) {
       const X = svgBox.x + svgBox.width * f * 0.88, Y = svgBox.y + svgBox.height / 2; // il riquadro dei dati è largo W − 52 px
       if (phone) await p.touchscreen.tap(X, Y); else await p.mouse.move(X, Y);
       await p.waitForTimeout(120);

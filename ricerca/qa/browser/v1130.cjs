@@ -206,7 +206,8 @@ const pop = (p) => p.evaluate(() => { const x = document.getElementById('infopop
   ok(/ricerca\/vix\/.*regimi\//s.test(sec('vix-struttura')), 'guida: percorsi di ricalcolo del VIX');
   const v = await (await fetch(BASE + 'version.json?x=' + Date.now())).json();
   const js = await (await fetch(BASE + 'js/version.js?x=' + Date.now())).text();
-  ok(v.version === '1.13.0' && js.includes("VERSION = '1.13.0'"), `versione ${v.version}`);
+  // dalla 1.14.0: versioni dalla 1.13.0 in poi, con js/version.js uguale a version.json (prima solo 1.13.0)
+  ok(/^1\.(1[3-9])\.\d+$/.test(v.version) && js.includes(`VERSION = '${v.version}'`), `versione ${v.version}`);
   console.log(`${okn} ok, ${fail} falliti`);
   process.exit(fail ? 1 : 0);
 })();

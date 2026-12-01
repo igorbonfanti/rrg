@@ -1,0 +1,2 @@
+1354 ok, 0 falliti
+exit 0

@@ -1,0 +1,143 @@
+FAIL 1440-scuro: riquadro del crack visibile sotto la tabella (null)
+FAIL 1440-scuro: titolo «null»
+FAIL 1440-scuro: valore «» (file 36.8)
+FAIL 1440-scuro: data «»
+FAIL 1440-scuro: percentile e inizio della storia («»)
+FAIL 1440-scuro: distanza dal massimo dei 12 mesi
+FAIL 1440-scuro: variazione a 3 mesi
+FAIL 1440-scuro: minigrafico con un punto per seduta (null contro 251)
+FAIL 1440-scuro: cerchio sul massimo dei 12 mesi e punto sull'ultima seduta
+FAIL 1440-scuro: date agli estremi (null)
+FAIL 1440-scuro: dimensioni del minigrafico (null×null, dentro il riquadro null)
+FAIL 1440-scuro: linea senza colori di allarme (null)
+FAIL 1440-scuro: minigrafico assente, nessun riquadro al passaggio del mouse
+FAIL 1440-scuro: bottone «i» del crack assente
+FAIL 1440-scuro: riga «Fonti e note» con RB=F e HO=F
+FAIL 1440-chiaro: riquadro del crack visibile sotto la tabella (null)
+FAIL 1440-chiaro: titolo «null»
+FAIL 1440-chiaro: valore «» (file 36.8)
+FAIL 1440-chiaro: data «»
+FAIL 1440-chiaro: percentile e inizio della storia («»)
+FAIL 1440-chiaro: distanza dal massimo dei 12 mesi
+FAIL 1440-chiaro: variazione a 3 mesi
+FAIL 1440-chiaro: minigrafico con un punto per seduta (null contro 251)
+FAIL 1440-chiaro: cerchio sul massimo dei 12 mesi e punto sull'ultima seduta
+FAIL 1440-chiaro: date agli estremi (null)
+FAIL 1440-chiaro: dimensioni del minigrafico (null×null, dentro il riquadro null)
+FAIL 1440-chiaro: linea senza colori di allarme (null)
+FAIL 1440-chiaro: minigrafico assente, nessun riquadro al passaggio del mouse
+FAIL 1440-chiaro: bottone «i» del crack assente
+FAIL 1440-chiaro: riga «Fonti e note» con RB=F e HO=F
+FAIL 1280-scuro: riquadro del crack visibile sotto la tabella (null)
+FAIL 1280-scuro: titolo «null»
+FAIL 1280-scuro: valore «» (file 36.8)
+FAIL 1280-scuro: data «»
+FAIL 1280-scuro: percentile e inizio della storia («»)
+FAIL 1280-scuro: distanza dal massimo dei 12 mesi
+FAIL 1280-scuro: variazione a 3 mesi
+FAIL 1280-scuro: minigrafico con un punto per seduta (null contro 251)
+FAIL 1280-scuro: cerchio sul massimo dei 12 mesi e punto sull'ultima seduta
+FAIL 1280-scuro: date agli estremi (null)
+FAIL 1280-scuro: dimensioni del minigrafico (null×null, dentro il riquadro null)
+FAIL 1280-scuro: linea senza colori di allarme (null)
+FAIL 1280-scuro: minigrafico assente, nessun riquadro al passaggio del mouse
+FAIL 1280-scuro: bottone «i» del crack assente
+FAIL 1280-scuro: riga «Fonti e note» con RB=F e HO=F
+FAIL 1280-chiaro: riquadro del crack visibile sotto la tabella (null)
+FAIL 1280-chiaro: titolo «null»
+FAIL 1280-chiaro: valore «» (file 36.8)
+FAIL 1280-chiaro: data «»
+FAIL 1280-chiaro: percentile e inizio della storia («»)
+FAIL 1280-chiaro: distanza dal massimo dei 12 mesi
+FAIL 1280-chiaro: variazione a 3 mesi
+FAIL 1280-chiaro: minigrafico con un punto per seduta (null contro 251)
+FAIL 1280-chiaro: cerchio sul massimo dei 12 mesi e punto sull'ultima seduta
+FAIL 1280-chiaro: date agli estremi (null)
+FAIL 1280-chiaro: dimensioni del minigrafico (null×null, dentro il riquadro null)
+FAIL 1280-chiaro: linea senza colori di allarme (null)
+FAIL 1280-chiaro: minigrafico assente, nessun riquadro al passaggio del mouse
+FAIL 1280-chiaro: bottone «i» del crack assente
+FAIL 1280-chiaro: riga «Fonti e note» con RB=F e HO=F
+FAIL 390-scuro: riquadro del crack visibile sotto la tabella (null)
+FAIL 390-scuro: titolo «null»
+FAIL 390-scuro: valore «» (file 36.8)
+FAIL 390-scuro: data «»
+FAIL 390-scuro: percentile e inizio della storia («»)
+FAIL 390-scuro: distanza dal massimo dei 12 mesi
+FAIL 390-scuro: variazione a 3 mesi
+FAIL 390-scuro: minigrafico con un punto per seduta (null contro 251)
+FAIL 390-scuro: cerchio sul massimo dei 12 mesi e punto sull'ultima seduta
+FAIL 390-scuro: date agli estremi (null)
+FAIL 390-scuro: dimensioni del minigrafico (null×null, dentro il riquadro null)
+FAIL 390-scuro: linea senza colori di allarme (null)
+FAIL 390-scuro: minigrafico assente, nessun riquadro al passaggio del mouse
+FAIL 390-scuro: bottone «i» del crack assente
+FAIL 390-scuro: riga «Fonti e note» con RB=F e HO=F
+FAIL 390-chiaro: riquadro del crack visibile sotto la tabella (null)
+FAIL 390-chiaro: titolo «null»
+FAIL 390-chiaro: valore «» (file 36.8)
+FAIL 390-chiaro: data «»
+FAIL 390-chiaro: percentile e inizio della storia («»)
+FAIL 390-chiaro: distanza dal massimo dei 12 mesi
+FAIL 390-chiaro: variazione a 3 mesi
+FAIL 390-chiaro: minigrafico con un punto per seduta (null contro 251)
+FAIL 390-chiaro: cerchio sul massimo dei 12 mesi e punto sull'ultima seduta
+FAIL 390-chiaro: date agli estremi (null)
+FAIL 390-chiaro: dimensioni del minigrafico (null×null, dentro il riquadro null)
+FAIL 390-chiaro: linea senza colori di allarme (null)
+FAIL 390-chiaro: minigrafico assente, nessun riquadro al passaggio del mouse
+FAIL 390-chiaro: bottone «i» del crack assente
+FAIL 390-chiaro: riga «Fonti e note» con RB=F e HO=F
+FAIL 360-scuro: riquadro del crack visibile sotto la tabella (null)
+FAIL 360-scuro: titolo «null»
+FAIL 360-scuro: valore «» (file 36.8)
+FAIL 360-scuro: data «»
+FAIL 360-scuro: percentile e inizio della storia («»)
+FAIL 360-scuro: distanza dal massimo dei 12 mesi
+FAIL 360-scuro: variazione a 3 mesi
+FAIL 360-scuro: minigrafico con un punto per seduta (null contro 251)
+FAIL 360-scuro: cerchio sul massimo dei 12 mesi e punto sull'ultima seduta
+FAIL 360-scuro: date agli estremi (null)
+FAIL 360-scuro: dimensioni del minigrafico (null×null, dentro il riquadro null)
+FAIL 360-scuro: linea senza colori di allarme (null)
+FAIL 360-scuro: minigrafico assente, nessun riquadro al passaggio del mouse
+FAIL 360-scuro: bottone «i» del crack assente
+FAIL 360-scuro: riga «Fonti e note» con RB=F e HO=F
+FAIL 360-chiaro: riquadro del crack visibile sotto la tabella (null)
+FAIL 360-chiaro: titolo «null»
+FAIL 360-chiaro: valore «» (file 36.8)
+FAIL 360-chiaro: data «»
+FAIL 360-chiaro: percentile e inizio della storia («»)
+FAIL 360-chiaro: distanza dal massimo dei 12 mesi
+FAIL 360-chiaro: variazione a 3 mesi
+FAIL 360-chiaro: minigrafico con un punto per seduta (null contro 251)
+FAIL 360-chiaro: cerchio sul massimo dei 12 mesi e punto sull'ultima seduta
+FAIL 360-chiaro: date agli estremi (null)
+FAIL 360-chiaro: dimensioni del minigrafico (null×null, dentro il riquadro null)
+FAIL 360-chiaro: linea senza colori di allarme (null)
+FAIL 360-chiaro: minigrafico assente, nessun riquadro al passaggio del mouse
+FAIL 360-chiaro: bottone «i» del crack assente
+FAIL 360-chiaro: riga «Fonti e note» con RB=F e HO=F
+FAIL 404 1440: «—» e messaggio («null», valore «», dati «»)
+FAIL 404 390: «—» e messaggio («null», valore «», dati «»)
+FAIL why 1440: «—» e messaggio («null», valore «», dati «»)
+FAIL why 1440: motivo nel messaggio
+FAIL why 390: «—» e messaggio («null», valore «», dati «»)
+FAIL why 390: motivo nel messaggio
+FAIL assente 1440: «—» e messaggio («null», valore «», dati «»)
+FAIL assente 390: «—» e messaggio («null», valore «», dati «»)
+FAIL guida: paragrafo del crack spread in #credito-petrolio
+FAIL guida: «7 casi su 18» in #credito-petrolio
+FAIL guida: «18 casi su 33 (54,5%)» in #credito-petrolio
+FAIL guida: «49,4%» in #credito-petrolio
+FAIL guida: «7 su 16, 43,8%» in #credito-petrolio
+FAIL guida: «6 su 11, 54,5%» in #credito-petrolio
+FAIL guida: «0,13 di R²» in #credito-petrolio
+FAIL guida: «0,97 $» in #credito-petrolio
+FAIL guida: «0,967» in #credito-petrolio
+FAIL guida: «23,86 $» in #credito-petrolio
+FAIL guida: «ricerca/crack-spread/» in #credito-petrolio
+FAIL guida: #fonti-ath con i future del crack
+FAIL version.json 1.13.1
+
+38 ok, 141 falliti
