@@ -73,7 +73,7 @@ async function fetchList(k, prev, today) {
 }
 // checkList e nextList stanno in scripts/lib/members.js (le usano anche le industrie, scripts/fetch_industries.js)
 export { checkList };
-async function loadMembers(k, today) {
+export async function loadMembers(k, today) {
   const file = path.join(DATA, 'index_members', k + '.json');
   const prev = readJSON(file, null);
   let r = null;

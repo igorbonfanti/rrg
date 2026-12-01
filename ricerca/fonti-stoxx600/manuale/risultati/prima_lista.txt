@@ -1,0 +1,9 @@
+indirizzo: https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/November/slpublic_sxxp_20261102.csv
+source: STOXX selection list del 02/11/2026 (membri), simboli Yahoo ricavati; simboli: 600
+controlli (checkList): nessun problema
+contro data/index_members/SXXP.json (602, asOf 2026-11-12): +— / -IVG.MI -KESK0BU0.HE
+contro risultati/sxxp_proposta_oggi.json (600): solo nella pipeline REC.MI; solo nella proposta HBR.L
+ultima chiusura su Yahoo (data: simboli):
+  2026-11-24: 1 (REC.MI)
+  2026-11-30: 599
+senza chiusura negli ultimi 4 giorni: REC.MI (2026-11-24)
