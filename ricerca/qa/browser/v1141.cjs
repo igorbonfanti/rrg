@@ -1,10 +1,12 @@
 // 1.14.1: STOXX Europe 600 dalla selection list pubblica di STOXX. Controlla, a 1440, 1280, 390 e 360 px, tema chiaro e scuro:
 // - la vista 6 Indici si apre (tabella disegnata) e il dettaglio dello STOXX 600 si apre al clic sulla riga SXXP;
-// - la nota del riquadro Situazione dice nel title la fonte nuova (selection list pubblica di STOXX), l'aggiornamento una volta
-//   al mese e il ritardo fino a un mese dei cambi straordinari, senza più iShares EXSA; un altro indice (NDX) non la cita;
+// - la nota del riquadro Situazione dice nel title la fonte nuova (selection list pubblica di STOXX) e quando si aggiorna
+//   (mesi di revisione senza membri, 8 aggiornamenti l'anno, revisione circa due settimane dopo, cambi straordinari fino a circa due
+//   mesi di ritardo), senza le frasi sbagliate della prima versione («una volta al mese», «fino a un mese»), senza più iShares EXSA;
+//   un altro indice (NDX) non la cita;
 // - riga delle fonti della vista con STOXX tra le fonti dei membri; nessuno scorrimento orizzontale; console senza errori;
 // - guida.html#fonti-idx con la fonte nuova e lo stesso avvertimento; versione 1.14.1 in alto.
-// Deve fallire sulla 1.14.0 (fonte «holdings iShares EXSA»).
+// Deve fallire sulla 1.14.0 (fonte «holdings iShares EXSA») e sulla prima stesura della 1.14.1 (1b4c940: «una volta al mese»).
 // Uso: node ricerca/qa/server/gzserve.mjs . 8798 & BASE=http://127.0.0.1:8798/ NODE_PATH=$(npm root -g) node ricerca/qa/browser/v1141.cjs
 // (SHOTS=0 senza immagini, ONLY=1440,390 solo quelle larghezze). Immagini in ricerca/qa/1.14.1/shots/.
 const { chromium } = require('playwright');
@@ -16,7 +18,10 @@ if (SHOTS) fs.mkdirSync(SHOTS, { recursive: true });
 let fail = 0, okn = 0;
 const ok = (c, m) => { if (!c) { console.log(`FAIL ${m}`); fail++; } else { okn++; if (process.env.VERBOSE) console.log(`OK   ${m}`); } };
 
-const NEW = [/selection list pubblica di STOXX/, /una volta al mese/, /fino a un mese di ritardo/];
+const NEW = [/selection list pubblica di STOXX/, /mesi di revisione \(marzo, giugno, settembre, dicembre\)/, /non segna i membri/, /8 volte l'anno/,
+  /revisione trimestrale arriva circa due settimane dopo/, /fino a circa due mesi di ritardo/];
+// frasi della prima stesura della 1.14.1, sbagliate (rapporto del controllo indipendente, R1): non devono più esserci
+const OLD = [/una volta al mese/, /fino a un mese di ritardo/, /segna i 600 membri/];
 const SIZES = [['1440', { viewport: { width: 1440, height: 900 } }], ['1280', { viewport: { width: 1280, height: 900 } }],
   ['390', { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true }], ['360', { viewport: { width: 360, height: 780 }, isMobile: true, hasTouch: true }]];
 
@@ -50,6 +55,7 @@ const detail = (p) => p.evaluate(() => {
       ok(d.qVis && /membri di oggi/.test(d.qText), `${name}: nota del riquadro Situazione visibile («${d.qText.slice(0, 60)}…»)`);
       for (const re of NEW) ok(re.test(d.qTitle), `${name}: title della nota con ${re} («${d.qTitle}»)`);
       ok(!/iShares|EXSA/.test(d.qTitle), `${name}: title della nota senza iShares EXSA`);
+      for (const re of OLD) ok(!re.test(d.qTitle), `${name}: title della nota senza ${re}`);
       ok(/Copertura\d+ su \d+ membri con prezzi/.test(d.facts), `${name}: copertura mostrata («${(d.facts.match(/Copertura[^A-Z]*/) || [''])[0]}»)`);
       const src = await p.evaluate(() => (document.getElementById('ixSrc') || {}).textContent || '');
       ok(/membri da Wikipedia, iShares, STOXX, Nasdaq/.test(src), `${name}: riga delle fonti con STOXX («${src.slice(0, 90)}»)`);
@@ -75,6 +81,7 @@ const detail = (p) => p.evaluate(() => {
   await p.waitForTimeout(500);
   const g = await p.evaluate(() => { const h = document.getElementById('fonti-idx'); const ul = h && h.nextElementSibling; return ul ? ul.textContent : ''; });
   for (const re of [/STOXX Europe 600/, ...NEW]) ok(re.test(g), `guida #fonti-idx: ${re}`);
+  for (const re of OLD) ok(!re.test(g), `guida #fonti-idx senza ${re}`);
   ok(!errs.length, `guida: console senza errori (${errs.slice(0, 3).join(' | ')})`);
   await c.close();
   await b.close();
