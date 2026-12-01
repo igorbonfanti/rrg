@@ -1,0 +1,103 @@
+{
+ "generato": "2026-12-01T10:37:13+00:00",
+ "crack_app": {
+  "asOf": "2026-11-30",
+  "last": 36.8,
+  "from": "2000-11-01",
+  "sessions": 6545,
+  "pct": 93.8,
+  "max12": 75.31,
+  "max12Date": "2026-08-28",
+  "distPct": -51.1,
+  "chg3m": {
+   "from": "2026-08-31",
+   "value": 73.41,
+   "chg": -36.61,
+   "pct": -49.9
+  }
+ },
+ "differenze_app_contro_ricalcolo": [],
+ "serie_confrontata": "251 valori dal 2025-12-01 al 2026-11-30",
+ "futuro_contro_spot_EIA": {
+  "tutto": {
+   "giorni": 5739,
+   "da": "2000-11-01",
+   "a": "2026-11-24",
+   "scarto_medio_fut_meno_spot": 0.97,
+   "scarto_mediano": 0.97,
+   "dev_std_scarto": 3.07,
+   "corr_livelli": 0.967,
+   "corr_variazioni_3m": 0.87,
+   "scarto_massimo": [
+    "2022-11-07",
+    -23.86
+   ]
+  },
+  "11/2000-2005": {
+   "giorni": 690,
+   "da": "2000-11-01",
+   "a": "2005-12-28",
+   "scarto_medio_fut_meno_spot": 1.16,
+   "scarto_mediano": 1.12,
+   "dev_std_scarto": 1.49,
+   "corr_livelli": 0.911,
+   "corr_variazioni_3m": 0.87,
+   "scarto_massimo": [
+    "2005-09-01",
+    -13.08
+   ]
+  },
+  "01/2006-04/2013": {
+   "giorni": 1669,
+   "da": "2006-01-03",
+   "a": "2013-04-30",
+   "scarto_medio_fut_meno_spot": 0.8,
+   "scarto_mediano": 0.79,
+   "dev_std_scarto": 2.74,
+   "corr_livelli": 0.962,
+   "corr_variazioni_3m": 0.886,
+   "scarto_massimo": [
+    "2008-09-18",
+    -18.94
+   ]
+  },
+  "05/2013-oggi": {
+   "giorni": 3380,
+   "da": "2013-05-01",
+   "a": "2026-11-24",
+   "scarto_medio_fut_meno_spot": 1.02,
+   "scarto_mediano": 0.97,
+   "dev_std_scarto": 3.44,
+   "corr_livelli": 0.957,
+   "corr_variazioni_3m": 0.863,
+   "scarto_massimo": [
+    "2022-11-07",
+    -23.86
+   ]
+  },
+  "ultimi_12_mesi_della_serie_app": {
+   "giorni": 248,
+   "da": "2025-12-01",
+   "a": "2026-11-24",
+   "scarto_medio_fut_meno_spot": 2.87,
+   "scarto_mediano": 2.23,
+   "dev_std_scarto": 4.71,
+   "corr_livelli": 0.959,
+   "corr_variazioni_3m": 0.964,
+   "scarto_massimo": [
+    "2026-10-09",
+    16.8
+   ]
+  }
+ },
+ "ultimo_giorno_comune_con_lo_spot": {
+  "data": "2026-11-24",
+  "futuro": 38.51,
+  "spot": 30.84
+ },
+ "massimo_12m_spot_nella_finestra_app": {
+  "data": "2026-09-25",
+  "spot": 78.92,
+  "futuro": 68.19
+ }
+}
