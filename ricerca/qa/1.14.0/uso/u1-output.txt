@@ -1,0 +1,27 @@
+serie: 251 sedute dal 2025-12-01 al 2026-11-30; ultimo 36.8 (last 36.8); dalle gambe 36.7988; massimo della serie dopo 2025-11-30: 75.31 il 2026-08-28 (file 75.31 il 2026-08-28)
+OK   file: ultimo punto della serie = last/asOf (36.8 2026-11-30)
+OK   file: last ricalcolato dalle tre chiusure: 36.7988 contro 36.8
+OK   file: max12 = massimo della serie dopo 2025-11-30
+OK   file: distPct ricalcolato -51.14 contro -51.1
+OK   file: chg3m: valore del 2026-08-31 nella serie 73.41 (file 73.41), differenza -36.61 (file -36.61)
+OK   1440-scuro: valore «36,80 $/barile»
+OK   1440-scuro: data «al 30/11/2026»
+OK   1440-scuro: dati «93,8° percentile della storia dal 01/11/2000 | −51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: −36,61 $ (−49,9%) dal 31/08/2026»
+OK   1440-scuro: formati: nessun «-» ASCII davanti a cifre e nessun punto decimale (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)
+OK   1440-scuro: scorrimento orizzontale: scrollWidth 1440, finestra 1440
+OK   1440-scuro: riquadro dentro lo schermo (box 30–1410, svg fino a 752)
+OK   1440-scuro: riquadro sotto la tabella
+OK   1440-scuro: nessun testo tagliato ()
+OK   1440-scuro: blocchi del riquadro senza sovrapposizioni ()
+OK   1440-scuro: etichette del minigrafico non sovrapposte ()
+OK   1440-scuro: etichette del minigrafico dentro il riquadro ()
+OK   1440-scuro: nessuna etichetta attraversata dalla linea ()
+OK   1440-scuro: etichette del minigrafico leggibili: 10.0 px a schermo
+OK   1440-scuro: punti della linea 251 = sedute della serie 251
+OK   1440-scuro: punto più alto e più basso della linea = massimo 75.31 e minimo 19.65 della serie
+OK   1440-scuro: etichette alto/basso = 75,31 $ e 19,65 $ (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)
+OK   1440-scuro: date agli estremi 01/12/2025 e 30/11/2026
+OK   1440-scuro: punto sull'ultima seduta = fine della linea
+OK   1440-scuro: cerchio del massimo dei 12 mesi sul punto del 2026-08-28
+OK   1440-scuro: date allineate al primo e all'ultimo punto
+OK   1440-scuro: mouse al 0%: «01/12/2025 crack 3-2-1 Future 25,77 $/barile» (atteso 01/12/2025 25,77)
