@@ -22,7 +22,7 @@ segnali, soglie o colori di allarme.
 2. **Test** `test/crack.test.js`: formula su valori fatti a mano, allineamento delle date, chiusure mancanti, WTI ≤ 0,
    percentile con pari, massimo dei 12 mesi, 3 mesi, future mancante o vecchio (campi null).
 3. **Verifica dei dati** (sotto): serie della pipeline contro lo spot EIA della ricerca (scarto medio e correlazione come
-   in `risultati.json`), 3 date verificate a mano su Yahoo; script `script/verifica_app.mjs`.
+   in `risultati.json`), 3 date verificate a mano su Yahoo; script `script/verifica_app.py`.
 4. **App**: riquadro sotto la tabella della vista 0 (`js/ath-view.js`, `index.html`, `css/style.css`): valore di oggi
    con la data, minigrafico SVG dell'ultimo anno (data e valore al passaggio del mouse), percentile dal …, distanza dal
    massimo dei 12 mesi, variazione a 3 mesi, bottone «i» con il link a `guida.html#credito-petrolio`; «—» o messaggio se
