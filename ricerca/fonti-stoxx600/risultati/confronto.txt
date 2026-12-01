@@ -1,0 +1,10 @@
+righe_azioni_file : 607
+righe_escluse : [{'isin': 'IE00BZ3FDF20', 'name': '-'}, {'isin': 'FI4000625488', 'name': 'KESKO OYJ INTERIM'}, {'isin': 'SE0030336244', 'name': 'SKF VERTEVO CLASS B'}, {'isin': 'GB00B7FC0762', 'name': 'NMC HEALTH PLC'}]
+simboli_doppi : {'AI.PA': ['FR0014010OO5', 'FR0000120073'], 'OR.PA': ['FR0014013RC7', 'FR0000120321'], 'ENGI.PA': ['FR0014012X74', 'FR0010208488']}
+n_lista_nuova : 600
+n_lista_vecchia : 602
+in_comune : 599
+solo_nuova : ['HBR.L']
+solo_vecchia : ['IVG.MI', 'KESK0BU0.HE', 'REC.MI']
+yahoo_senza_dati_o_fermi : {}
+yahoo_controllati : 600

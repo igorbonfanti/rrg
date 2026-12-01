@@ -3,23 +3,19 @@
  "righe_escluse": [
   {
    "isin": "IE00BZ3FDF20",
-   "name": "-",
-   "w": "0.0035326872"
+   "name": "-"
   },
   {
    "isin": "FI4000625488",
-   "name": "KESKO OYJ INTERIM",
-   "w": "4.56174E-05"
+   "name": "KESKO OYJ INTERIM"
   },
   {
    "isin": "SE0030336244",
-   "name": "SKF VERTEVO CLASS B",
-   "w": "1.85137E-05"
+   "name": "SKF VERTEVO CLASS B"
   },
   {
    "isin": "GB00B7FC0762",
-   "name": "NMC HEALTH PLC",
-   "w": "3E-10"
+   "name": "NMC HEALTH PLC"
   }
  ],
  "simboli_doppi": {

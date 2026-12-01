@@ -24,7 +24,7 @@ dups = {k: v for k, v in dups.items() if len(v) > 1}
 oldset, newset = set(old['tickers']), set(new)
 res = {
     'righe_azioni_file': len(abb),
-    'righe_escluse': [{'isin': a['isin'], 'name': a['name'], 'w': a['w']} for a in excluded],
+    'righe_escluse': [{'isin': a['isin'], 'name': a['name']} for a in excluded],
     'simboli_doppi': dups,
     'n_lista_nuova': len(new),
     'n_lista_vecchia': len(old['tickers']),
