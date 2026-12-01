@@ -1,0 +1,43 @@
+20251001 → 20260102: membri nuovi 14; ancora membri al 02/11/2026: 14
+   HBANC.S      regola → HBANC.SW     giusto (tabella 1.14.1) HBAN.SW      SBAGLIATO/non convertito
+   MICCT.AS     regola → MICCT.AS     giusto (tabella 1.14.1) MICC.AS      SBAGLIATO/non convertito
+   ACPP.WA      regola → ACPP.WA      giusto (tabella 1.14.1) ACP.WA       SBAGLIATO/non convertito
+   esito pipeline: 596 simboli, avvisi: membri della selection list non convertiti in simboli Yahoo, lasciati fuori: GFTU_u.L, HBANC.S (HBANC.SW senza prezzi su Yahoo), MICCT.AS (MICCT.AS senza prezzi su Yahoo), ACPP.WA (ACPP.WA senza prezzi su Yahoo) (aggiungerli a config/sxxp_ric_yahoo.json)
+20260102 → 20260202: membri nuovi 0; ancora membri al 02/11/2026: 0
+   esito pipeline: 599 simboli, avvisi: membri della selection list non convertiti in simboli Yahoo, lasciati fuori: GFTU_u.L (aggiungerli a config/sxxp_ric_yahoo.json)
+20260202 → 20260401: membri nuovi 14; ancora membri al 02/11/2026: 12
+   ROPC.S       regola → ROPC.SW      giusto (tabella 1.14.1) ROP.SW       SBAGLIATO/non convertito
+   SUNB.L       regola → SUNB.L       giusto (tabella 1.14.1) ?            con prezzi oggi
+   AIXGn.DE     regola → AIXG-N.DE    giusto (tabella 1.14.1) AIXA.DE      SBAGLIATO/non convertito
+   INGP.WA      regola → INGP.WA      giusto (tabella 1.14.1) ING.WA       SBAGLIATO/non convertito
+   PAFR.L       regola → PAFR.L       giusto (tabella 1.14.1) PAF.L        SBAGLIATO/non convertito
+   TPE.WA       regola → TPE.WA       giusto (tabella 1.14.1) ?            con prezzi oggi
+   HOCM.L       regola → HOCM.L       giusto (tabella 1.14.1) HOC.L        SBAGLIATO/non convertito
+   esito pipeline: 595 simboli, avvisi: membri della selection list non convertiti in simboli Yahoo, lasciati fuori: ROPC.S (ROPC.SW senza prezzi su Yahoo), AIXGn.DE (AIXG-N.DE senza prezzi su Yahoo), INGP.WA (INGP.WA senza prezzi su Yahoo), PAFR.L (PAFR.L senza prezzi su Yahoo), HOCM.L (HOCM.L senza prezzi su Yahoo) (aggiungerli a config
+20260401 → 20260701: membri nuovi 17; ancora membri al 02/11/2026: 15
+   ATSV.VI      regola → ATSV.VI      giusto (tabella 1.14.1) ATS.VI       SBAGLIATO/non convertito
+   COTNE.S      regola → COTNE.SW     giusto (tabella 1.14.1) COTN.SW      SBAGLIATO/non convertito
+   SOIT.PA      regola → SOIT.PA      giusto (tabella 1.14.1) SOI.PA       SBAGLIATO/non convertito
+   BAMN.AS      regola → BAMN.AS      giusto (tabella 1.14.1) BAMNB.AS     SBAGLIATO/non convertito
+   OCTVsdb.ST   regola → null         giusto (tabella 1.14.1) OCTV-SDB.ST  SBAGLIATO/non convertito
+   MILP.WA      regola → MILP.WA      giusto (tabella 1.14.1) MIL.WA       SBAGLIATO/non convertito
+   SESFd.PA     regola → SESF-D.PA    giusto (tabella 1.14.1) ?            senza prezzi oggi (forse uscito dalla borsa)
+   KMAR.OL      regola → KMAR.OL      giusto (tabella 1.14.1) ?            con prezzi oggi
+   esito pipeline: LISTA SCARTATA, resta quella di prima: 7 membri della selection list non convertiti in simboli Yahoo: OCTVsdb.ST, ATSV.VI (ATSV.VI senza prezzi su Yahoo), COTNE.S (COTNE.SW senza prezzi su Yahoo), SOIT.PA (SOIT.PA senza prezzi su Yahoo), BAMN.AS (BAMN.AS senza prezzi su Yahoo), MILP.WA (MILP.WA senza prezzi su Yahoo), SESFd.PA (SESF-D.PA
+20260701 → 20261001: membri nuovi 17; ancora membri al 02/11/2026: 17
+   FREn.DE      regola → FRE-N.DE     giusto (tabella 1.14.1) FRE.DE       SBAGLIATO/non convertito
+   NBGr.AT      regola → NBG-R.AT     giusto (tabella 1.14.1) ETE.AT       SBAGLIATO/non convertito
+   EURBr.AT     regola → EURB-R.AT    giusto (tabella 1.14.1) EUROB.AT     SBAGLIATO/non convertito
+   BOPr.AT      regola → BOP-R.AT     giusto (tabella 1.14.1) TPEIR.AT     SBAGLIATO/non convertito
+   ACBr.AT      regola → ACB-R.AT     giusto (tabella 1.14.1) ALPHA.AT     SBAGLIATO/non convertito
+   DEHr.AT      regola → DEH-R.AT     giusto (tabella 1.14.1) PPC.AT       SBAGLIATO/non convertito
+   MTLNr.AT     regola → MTLN-R.AT    giusto (tabella 1.14.1) MTLN.AT      SBAGLIATO/non convertito
+   MORr.AT      regola → MOR-R.AT     giusto (tabella 1.14.1) MOH.AT       SBAGLIATO/non convertito
+   HRMr.AT      regola → HRM-R.AT     giusto (tabella 1.14.1) GEKTERNA.AT  SBAGLIATO/non convertito
+   SCTS.L       regola → SCTS.L       giusto (tabella 1.14.1) SCT.L        SBAGLIATO/non convertito
+   BABr.AT      regola → BAB-R.AT     giusto (tabella 1.14.1) BELA.AT      SBAGLIATO/non convertito
+   OTEr.AT      regola → OTE-R.AT     giusto (tabella 1.14.1) HTO.AT       SBAGLIATO/non convertito
+   esito pipeline: LISTA SCARTATA, resta quella di prima: 12 membri della selection list non convertiti in simboli Yahoo: FREn.DE (FRE-N.DE senza prezzi su Yahoo), NBGr.AT (NBG-R.AT senza prezzi su Yahoo), EURBr.AT (EURB-R.AT senza prezzi su Yahoo), BOPr.AT (BOP-R.AT senza prezzi su Yahoo), ACBr.AT (ACB-R.AT senza prezzi su Yahoo), DEHr.AT (DEH-R.AT senza 
+20261001 → 20261102: membri nuovi 4; ancora membri al 02/11/2026: 4
+   BMEB.L       regola → BMEB.L       giusto (tabella 1.14.1) BME.L        SBAGLIATO/non convertito
+   esito pipeline: 599 simboli, avvisi: membri della selection list non convertiti in simboli Yahoo, lasciati fuori: BMEB.L (BMEB.L senza prezzi su Yahoo) (aggiungerli a config/sxxp_ric_yahoo.json)

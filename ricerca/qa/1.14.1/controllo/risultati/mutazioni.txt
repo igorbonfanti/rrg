@@ -1,0 +1,8 @@
+1. suffisso irlandese .I → .I (invece di .IR): test falliti 5 → preso
+2. limite dei non convertiti: > diventa >=: test falliti 1 → preso
+3. membri: anche le righe senza Index Membership: test falliti 5 → preso
+4. simboli nuovi senza prezzi non controllati: test falliti 1 → preso
+5. candidati: weekend non saltati: test falliti 1 → preso
+6. classe: trattino tolto (SKFb.ST → SKFB.ST): test falliti 5 → preso
+7. tabella dopo la regola (eccezioni ignorate se la regola dà un simbolo): test falliti 5 → preso
+8. meta non scritta in nextList: test falliti 1 → preso

@@ -1,0 +1,65 @@
+[
+ {
+  "w": 1440,
+  "theme": "light",
+  "ver": "v1.14.1",
+  "title": "SXXP · STOXX Europe 600",
+  "qText": "Storia ricostruita con i membri di oggi, dal 2006: nelle fasi intermedie la breadth risulta più alta del vero, vicino ai minimi lo scarto è piccolo.",
+  "qTitle": "Fonte della lista: selection list pubblica di STOXX (i membri dell'indice), con i codici convertiti in simboli Yahoo Finance da questa app. La selection list esce una volta al mese, quindi la lista si aggiorna una volta al mese e i cambi straordinari (offerte, fusioni, revoche) possono arrivare con fino a un mese di ritardo.",
+  "src": "Prezzi Yahoo Finance, solo prezzo · membri da Wikipedia, iShares, STOXX, Nasdaq, Nikkei e B3 (alcuni indici con i membri di oggi) · livelli blu dai grafici di Massimo Rea (quant-rea.com) o 3° percentile della storia · regole di questa app · Fonti e note ↗",
+  "facts": "Ultimo643,92 · 30/11/2026Titoli sopra media 200361/600 · 60,2%Sopra media 5057,0%Distanza dal livello blu+51,2 ptSoglia di avvicinamento24% · +36,2 ptDrawdown da max 52s−3,0%Profondità storica DD46° percentileCopertura600 su 602 membri con prezzi",
+  "sw": 1440,
+  "vw": 1440,
+  "canvas": 0,
+  "errs": [],
+  "badReq": []
+ },
+ {
+  "w": 1440,
+  "theme": "dark",
+  "ver": "v1.14.1",
+  "title": "SXXP · STOXX Europe 600",
+  "qText": "Storia ricostruita con i membri di oggi, dal 2006: nelle fasi intermedie la breadth risulta più alta del vero, vicino ai minimi lo scarto è piccolo.",
+  "qTitle": "Fonte della lista: selection list pubblica di STOXX (i membri dell'indice), con i codici convertiti in simboli Yahoo Finance da questa app. La selection list esce una volta al mese, quindi la lista si aggiorna una volta al mese e i cambi straordinari (offerte, fusioni, revoche) possono arrivare con fino a un mese di ritardo.",
+  "src": "Prezzi Yahoo Finance, solo prezzo · membri da Wikipedia, iShares, STOXX, Nasdaq, Nikkei e B3 (alcuni indici con i membri di oggi) · livelli blu dai grafici di Massimo Rea (quant-rea.com) o 3° percentile della storia · regole di questa app · Fonti e note ↗",
+  "facts": "Ultimo643,92 · 30/11/2026Titoli sopra media 200361/600 · 60,2%Sopra media 5057,0%Distanza dal livello blu+51,2 ptSoglia di avvicinamento24% · +36,2 ptDrawdown da max 52s−3,0%Profondità storica DD46° percentileCopertura600 su 602 membri con prezzi",
+  "sw": 1440,
+  "vw": 1440,
+  "canvas": 0,
+  "errs": [],
+  "badReq": []
+ },
+ {
+  "w": 390,
+  "theme": "light",
+  "ver": "v1.14.1",
+  "title": "SXXP · STOXX Europe 600",
+  "qText": "Storia ricostruita con i membri di oggi, dal 2006: nelle fasi intermedie la breadth risulta più alta del vero, vicino ai minimi lo scarto è piccolo.",
+  "qTitle": "Fonte della lista: selection list pubblica di STOXX (i membri dell'indice), con i codici convertiti in simboli Yahoo Finance da questa app. La selection list esce una volta al mese, quindi la lista si aggiorna una volta al mese e i cambi straordinari (offerte, fusioni, revoche) possono arrivare con fino a un mese di ritardo.",
+  "src": "Prezzi Yahoo Finance, solo prezzo · membri da Wikipedia, iShares, STOXX, Nasdaq, Nikkei e B3 (alcuni indici con i membri di oggi) · livelli blu dai grafici di Massimo Rea (quant-rea.com) o 3° percentile della storia · regole di questa app · Fonti e note ↗",
+  "facts": "Ultimo643,92 · 30/11/2026Titoli sopra media 200361/600 · 60,2%Sopra media 5057,0%Distanza dal livello blu+51,2 ptSoglia di avvicinamento24% · +36,2 ptDrawdown da max 52s−3,0%Profondità storica DD46° percentileCopertura600 su 602 membri con prezzi",
+  "sw": 390,
+  "vw": 390,
+  "canvas": 0,
+  "errs": [],
+  "badReq": []
+ },
+ {
+  "w": 390,
+  "theme": "dark",
+  "ver": "v1.14.1",
+  "title": "SXXP · STOXX Europe 600",
+  "qText": "Storia ricostruita con i membri di oggi, dal 2006: nelle fasi intermedie la breadth risulta più alta del vero, vicino ai minimi lo scarto è piccolo.",
+  "qTitle": "Fonte della lista: selection list pubblica di STOXX (i membri dell'indice), con i codici convertiti in simboli Yahoo Finance da questa app. La selection list esce una volta al mese, quindi la lista si aggiorna una volta al mese e i cambi straordinari (offerte, fusioni, revoche) possono arrivare con fino a un mese di ritardo.",
+  "src": "Prezzi Yahoo Finance, solo prezzo · membri da Wikipedia, iShares, STOXX, Nasdaq, Nikkei e B3 (alcuni indici con i membri di oggi) · livelli blu dai grafici di Massimo Rea (quant-rea.com) o 3° percentile della storia · regole di questa app · Fonti e note ↗",
+  "facts": "Ultimo643,92 · 30/11/2026Titoli sopra media 200361/600 · 60,2%Sopra media 5057,0%Distanza dal livello blu+51,2 ptSoglia di avvicinamento24% · +36,2 ptDrawdown da max 52s−3,0%Profondità storica DD46° percentileCopertura600 su 602 membri con prezzi",
+  "sw": 390,
+  "vw": 390,
+  "canvas": 0,
+  "errs": [],
+  "badReq": []
+ },
+ {
+  "guida": "6 Indici"
+ }
+]

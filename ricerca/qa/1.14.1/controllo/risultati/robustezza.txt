@@ -1,0 +1,198 @@
+
+## caso normale (file di novembre) (oggi 2026-12-01)
+ esito: ok
+ errore: — | lista tenuta: false | scritta: true | simboli: 600 | slDate: 2026-11-02 | richieste STOXX 6, Yahoo 0
+   SXXP: STOXX selection list del 02/11/2026 (membri), simboli Yahoo ricavati, 600 simboli (https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/November/slpublic_sxxp_20261102.csv)
+   SXXP: +— / -IVG.MI -KESK0BU0.HE
+
+## 404 su tutti gli indirizzi (oggi 2026-12-01)
+ esito: ok
+ errore: — | lista tenuta: true | scritta: false | simboli: 602 | slDate: — | richieste STOXX 6, Yahoo 0
+   ::warning::SXXP: lista non disponibile (selection list di STOXX non trovata (6 indirizzi provati)), tengo l'ultima buona
+
+## 404 su tutti gli indirizzi, giorno 15 (oggi 2026-12-15)
+ esito: ok
+ errore: — | lista tenuta: true | scritta: false | simboli: 602 | slDate: — | richieste STOXX 10, Yahoo 0
+   ::warning::SXXP: lista non disponibile (selection list di STOXX non trovata (10 indirizzi provati)), tengo l'ultima buona
+
+## errore di rete su STOXX (oggi 2026-12-01)
+ esito: ok
+ errore: — | lista tenuta: true | scritta: false | simboli: 602 | slDate: — | richieste STOXX 6, Yahoo 0
+   ::warning::SXXP: lista non disponibile (selection list di STOXX non trovata (6 indirizzi provati)), tengo l'ultima buona
+
+## pagina HTML con stato 200 (oggi 2026-12-01)
+ esito: ok
+ errore: — | lista tenuta: true | scritta: false | simboli: 602 | slDate: — | richieste STOXX 6, Yahoo 0
+   ::warning::SXXP: lista non disponibile (selection list di STOXX non trovata (6 indirizzi provati)), tengo l'ultima buona
+
+## colonna Index Membership rinominata (oggi 2026-12-01)
+ esito: ok
+ errore: — | lista tenuta: true | scritta: false | simboli: 602 | slDate: — | richieste STOXX 6, Yahoo 0
+   ::warning::SXXP: lista non disponibile (selection list di STOXX non trovata (6 indirizzi provati)), tengo l'ultima buona
+
+## colonna RIC rinominata (oggi 2026-12-01)
+ esito: ok
+ errore: — | lista tenuta: true | scritta: false | simboli: 602 | slDate: — | richieste STOXX 6, Yahoo 0
+   ::warning::SXXP: lista non disponibile (selection list di STOXX non trovata (6 indirizzi provati)), tengo l'ultima buona
+
+## separatore virgola invece di punto e virgola (oggi 2026-12-01)
+ esito: ok
+ errore: — | lista tenuta: true | scritta: false | simboli: 602 | slDate: — | richieste STOXX 6, Yahoo 0
+   ::warning::SXXP: lista non disponibile (selection list di STOXX non trovata (6 indirizzi provati)), tengo l'ultima buona
+
+## colonne in ordine inverso (oggi 2026-12-01)
+ esito: ok
+ errore: — | lista tenuta: false | scritta: true | simboli: 600 | slDate: 2026-11-02 | richieste STOXX 6, Yahoo 0
+   SXXP: STOXX selection list del 02/11/2026 (membri), simboli Yahoo ricavati, 600 simboli (https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/November/slpublic_sxxp_20261102.csv)
+   SXXP: +— / -IVG.MI -KESK0BU0.HE
+
+## tutti i campi tra virgolette (oggi 2026-12-01)
+ esito: ok
+ errore: — | lista tenuta: true | scritta: false | simboli: 602 | slDate: — | richieste STOXX 6, Yahoo 0
+   ::warning::SXXP: lista non disponibile (selection list di STOXX non trovata (6 indirizzi provati)), tengo l'ultima buona
+
+## nome con punto e virgola tra virgolette (un membro) (oggi 2026-12-01)
+ esito: ok
+ errore: — | lista tenuta: false | scritta: true | simboli: 600 | slDate: 2026-11-02 | richieste STOXX 6, Yahoo 0
+   SXXP: STOXX selection list del 02/11/2026 (membri), simboli Yahoo ricavati, 600 simboli (https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/November/slpublic_sxxp_20261102.csv)
+   SXXP: +— / -IVG.MI -KESK0BU0.HE
+
+## righe vuote, riga di totale, membro troncato (oggi 2026-12-01)
+ esito: ok
+ errore: — | lista tenuta: false | scritta: true | simboli: 599 | slDate: 2026-11-02 | richieste STOXX 6, Yahoo 0
+   SXXP: STOXX selection list del 02/11/2026 (membri), simboli Yahoo ricavati, 599 simboli (https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/November/slpublic_sxxp_20261102.csv)
+   SXXP: +— / -IVG.MI -KESK0BU0.HE -SHELL.AS
+
+## file troncato (300 membri) (oggi 2026-12-01)
+ esito: ok
+ errore: — | lista tenuta: true | scritta: false | simboli: 602 | slDate: — | richieste STOXX 6, Yahoo 0
+   ::warning::SXXP: lista scartata (300 titoli (attesi 580-620); solo 300 titoli su 602 in comune con l'ultima lista), tengo l'ultima buona
+   SXXP: STOXX selection list del 02/11/2026 (membri), simboli Yahoo ricavati, 300 simboli (https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/November/slpublic_sxxp_20261102.csv)
+
+## 5 membri con borsa sconosciuta (oggi 2026-12-01)
+ esito: ok
+ errore: — | lista tenuta: false | scritta: true | simboli: 595 | slDate: 2026-11-02 | richieste STOXX 6, Yahoo 0
+   ::warning::SXXP: membri della selection list non convertiti in simboli Yahoo, lasciati fuori: ASML.XX, ROPC.XX, NOVN.XX, SHEL.XX, HSBA.XX (aggiungerli a config/sxxp_ric_yahoo.json)
+   SXXP: STOXX selection list del 02/11/2026 (membri), simboli Yahoo ricavati, 595 simboli (https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/November/slpublic_sxxp_20261102.csv)
+   SXXP: +— / -ASML.AS -HSBA.L -IVG.MI -KESK0BU0.HE -NOVN.SW -ROP.SW -SHELL.AS
+
+## 6 membri con borsa sconosciuta (oggi 2026-12-01)
+ esito: ok
+ errore: — | lista tenuta: true | scritta: false | simboli: 602 | slDate: — | richieste STOXX 6, Yahoo 0
+   ::warning::SXXP: lista non disponibile (6 membri della selection list non convertiti in simboli Yahoo: ASML.XX, ROPC.XX, NOVN.XX, SHEL.XX, HSBA.XX, AZN.XX), tengo l'ultima buona
+
+## 1 simbolo nuovo senza prezzi su Yahoo (oggi 2026-12-01)
+ esito: ok
+ errore: — | lista tenuta: false | scritta: true | simboli: 599 | slDate: 2026-11-02 | richieste STOXX 6, Yahoo 1
+   ::warning::SXXP: membri della selection list non convertiti in simboli Yahoo, lasciati fuori: QQNEWb.ST (QQNEW-B.ST senza prezzi su Yahoo) (aggiungerli a config/sxxp_ric_yahoo.json)
+   SXXP: STOXX selection list del 02/11/2026 (membri), simboli Yahoo ricavati, 599 simboli (https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/November/slpublic_sxxp_20261102.csv)
+   SXXP: +— / -ASML.AS -IVG.MI -KESK0BU0.HE
+
+## 6 simboli nuovi senza prezzi su Yahoo (oggi 2026-12-01)
+ esito: ok
+ errore: — | lista tenuta: true | scritta: false | simboli: 602 | slDate: — | richieste STOXX 6, Yahoo 6
+   ::warning::SXXP: lista non disponibile (6 membri della selection list non convertiti in simboli Yahoo: QQ1.L (QQ1.L senza prezzi su Yahoo), QQ2.L (QQ2.L senza prezzi su Yahoo), QQ3.L (QQ3.L senza prezzi su Yahoo), QQ4.L (QQ4.L senza prezzi su Yahoo), QQ5.L (QQ5.L senza prezzi su Yahoo), QQ6.L (QQ6.L senza prezzi su Yahoo)), tengo l'ultima buona
+
+## 3 simboli nuovi con prezzi (oggi 2026-12-01)
+ esito: ok
+ errore: — | lista tenuta: false | scritta: true | simboli: 600 | slDate: 2026-11-02 | richieste STOXX 6, Yahoo 3
+   SXXP: STOXX selection list del 02/11/2026 (membri), simboli Yahoo ricavati, 600 simboli (https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/November/slpublic_sxxp_20261102.csv)
+   SXXP: +QQ1.L +QQ2.L +QQ3.L / -ASML.AS -IVG.MI -KESK0BU0.HE -NOVN.SW -ROP.SW
+
+## Yahoo non risponde, 3 simboli nuovi (oggi 2026-12-01)
+ esito: ok
+ errore: — | lista tenuta: false | scritta: true | simboli: 597 | slDate: 2026-11-02 | richieste STOXX 6, Yahoo 3
+   ::warning::SXXP: membri della selection list non convertiti in simboli Yahoo, lasciati fuori: QQ1.L (QQ1.L senza prezzi su Yahoo), QQ2.L (QQ2.L senza prezzi su Yahoo), QQ3.L (QQ3.L senza prezzi su Yahoo) (aggiungerli a config/sxxp_ric_yahoo.json)
+   SXXP: STOXX selection list del 02/11/2026 (membri), simboli Yahoo ricavati, 597 simboli (https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/November/slpublic_sxxp_20261102.csv)
+   SXXP: +— / -ASML.AS -IVG.MI -KESK0BU0.HE -NOVN.SW -ROP.SW
+
+## 1 dicembre, file di dicembre già uscito (oggi 2026-12-01)
+ esito: ok
+ errore: — | lista tenuta: false | scritta: true | simboli: 600 | slDate: 2026-12-01 | richieste STOXX 1, Yahoo 0
+   SXXP: STOXX selection list del 01/12/2026 (membri), simboli Yahoo ricavati, 600 simboli (https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/December/slpublic_sxxp_20261201.csv)
+   SXXP: +— / -IVG.MI -KESK0BU0.HE
+
+## 7 dicembre (lunedì), file del 01/12 (oggi 2026-12-07)
+ esito: ok
+ errore: — | lista tenuta: false | scritta: true | simboli: 600 | slDate: 2026-12-01 | richieste STOXX 5, Yahoo 0
+   SXXP: STOXX selection list del 01/12/2026 (membri), simboli Yahoo ricavati, 600 simboli (https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/December/slpublic_sxxp_20261201.csv)
+   SXXP: +— / -IVG.MI -KESK0BU0.HE
+
+## 8 dicembre, file del 01/12 (oggi 2026-12-08)
+ esito: ok
+ errore: — | lista tenuta: false | scritta: true | simboli: 600 | slDate: 2026-12-01 | richieste STOXX 5, Yahoo 0
+   SXXP: STOXX selection list del 01/12/2026 (membri), simboli Yahoo ricavati, 600 simboli (https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/December/slpublic_sxxp_20261201.csv)
+   SXXP: +— / -IVG.MI -KESK0BU0.HE
+
+## 31 dicembre, file del 01/12 (oggi 2026-12-31)
+ esito: ok
+ errore: — | lista tenuta: false | scritta: true | simboli: 600 | slDate: 2026-12-01 | richieste STOXX 5, Yahoo 0
+   SXXP: STOXX selection list del 01/12/2026 (membri), simboli Yahoo ricavati, 600 simboli (https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/December/slpublic_sxxp_20261201.csv)
+   SXXP: +— / -IVG.MI -KESK0BU0.HE
+
+## sabato 02/01/2027, file di gennaio non ancora uscito (oggi 2027-01-02)
+ esito: ok
+ errore: — | lista tenuta: false | scritta: true | simboli: 600 | slDate: 2026-12-01 | richieste STOXX 6, Yahoo 0
+   SXXP: STOXX selection list del 01/12/2026 (membri), simboli Yahoo ricavati, 600 simboli (https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/December/slpublic_sxxp_20261201.csv)
+   SXXP: +— / -IVG.MI -KESK0BU0.HE
+
+## domenica 03/01/2027 (oggi 2027-01-03)
+ esito: ok
+ errore: — | lista tenuta: false | scritta: true | simboli: 600 | slDate: 2026-12-01 | richieste STOXX 6, Yahoo 0
+   SXXP: STOXX selection list del 01/12/2026 (membri), simboli Yahoo ricavati, 600 simboli (https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/December/slpublic_sxxp_20261201.csv)
+   SXXP: +— / -IVG.MI -KESK0BU0.HE
+
+## lunedì 04/01/2027, file di gennaio uscito (oggi 2027-01-04)
+ esito: ok
+ errore: — | lista tenuta: false | scritta: true | simboli: 600 | slDate: 2027-01-04 | richieste STOXX 1, Yahoo 0
+   SXXP: STOXX selection list del 04/01/2027 (membri), simboli Yahoo ricavati, 600 simboli (https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2027/January/slpublic_sxxp_20270104.csv)
+   SXXP: +— / -IVG.MI -KESK0BU0.HE
+
+## file di dicembre uscito il 09/12 (oltre il giorno 7) (oggi 2026-12-10)
+ esito: ok
+ errore: — | lista tenuta: false | scritta: true | simboli: 600 | slDate: 2026-11-02 | richieste STOXX 10, Yahoo 0
+   SXXP: STOXX selection list del 02/11/2026 (membri), simboli Yahoo ricavati, 600 simboli (https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/November/slpublic_sxxp_20261102.csv)
+   SXXP: +— / -IVG.MI -KESK0BU0.HE
+
+## file di dicembre con colonne cambiate, novembre leggibile (oggi 2026-12-02)
+ esito: ok
+ errore: — | lista tenuta: false | scritta: true | simboli: 600 | slDate: 2026-11-02 | richieste STOXX 7, Yahoo 0
+   SXXP: STOXX selection list del 02/11/2026 (membri), simboli Yahoo ricavati, 600 simboli (https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/November/slpublic_sxxp_20261102.csv)
+   SXXP: +— / -IVG.MI -KESK0BU0.HE
+
+## Indirizzi candidati (slCandidates)
+ 2026-12-01: 6 indirizzi: 2026-12-01 2026-11-06 2026-11-05 2026-11-04 2026-11-03 2026-11-02
+ 2026-12-05: 9 indirizzi: 2026-12-04 2026-12-03 2026-12-02 2026-12-01 2026-11-06 2026-11-05 2026-11-04 2026-11-03 2026-11-02
+ 2026-12-06: 9 indirizzi: 2026-12-04 2026-12-03 2026-12-02 2026-12-01 2026-11-06 2026-11-05 2026-11-04 2026-11-03 2026-11-02
+ 2026-12-15: 10 indirizzi: 2026-12-07 2026-12-04 2026-12-03 2026-12-02 2026-12-01 2026-11-06 2026-11-05 2026-11-04 2026-11-03 2026-11-02
+ 2027-01-02: 6 indirizzi: 2027-01-01 2026-12-07 2026-12-04 2026-12-03 2026-12-02 2026-12-01
+ 2027-01-04: 7 indirizzi: 2027-01-04 2027-01-01 2026-12-07 2026-12-04 2026-12-03 2026-12-02 2026-12-01
+ 2027-03-01: 6 indirizzi: 2027-03-01 2027-02-05 2027-02-04 2027-02-03 2027-02-02 2027-02-01
+ 2028-03-01: 6 indirizzi: 2028-03-01 2028-02-07 2028-02-04 2028-02-03 2028-02-02 2028-02-01
+
+scenari: 28, con esito diverso dall'atteso: 0
+
+## nome con punto e virgola tra virgolette (un NON membro) (oggi 2026-12-01)
+ esito: FALLITO: count: atteso 600, avuto 601
+ errore: — | lista tenuta: false | scritta: true | simboli: 601 | slDate: 2026-11-02 | richieste STOXX 6, Yahoo 1
+   SXXP: STOXX selection list del 02/11/2026 (membri), simboli Yahoo ricavati, 601 simboli (https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/November/slpublic_sxxp_20261102.csv)
+   SXXP: +HBR.L / -IVG.MI -KESK0BU0.HE
+   (non membro modificato: HBR.L)
+
+## mese di revisione: file del 01/12 senza membri (oggi 2026-12-02) (oggi 2026-12-02)
+ esito: ok
+ errore: — | lista tenuta: false | scritta: true | simboli: 600 | slDate: 2026-11-02 | richieste STOXX 7, Yahoo 0
+   SXXP: STOXX selection list del 02/11/2026 (membri), simboli Yahoo ricavati, 600 simboli (https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/November/slpublic_sxxp_20261102.csv)
+   SXXP: +— / -IVG.MI -KESK0BU0.HE
+
+## mese di revisione: file del 01/12 senza membri (oggi 2026-12-21) (oggi 2026-12-21)
+ esito: ok
+ errore: — | lista tenuta: false | scritta: true | simboli: 600 | slDate: 2026-11-02 | richieste STOXX 10, Yahoo 0
+   SXXP: STOXX selection list del 02/11/2026 (membri), simboli Yahoo ricavati, 600 simboli (https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/November/slpublic_sxxp_20261102.csv)
+   SXXP: +— / -IVG.MI -KESK0BU0.HE
+
+## mese di revisione: file del 01/12 senza membri (oggi 2026-12-31) (oggi 2026-12-31)
+ esito: ok
+ errore: — | lista tenuta: false | scritta: true | simboli: 600 | slDate: 2026-11-02 | richieste STOXX 10, Yahoo 0
+   SXXP: STOXX selection list del 02/11/2026 (membri), simboli Yahoo ricavati, 600 simboli (https://www.stoxx.com/documents/stoxxnet/Documents/Reports/STOXXSelectionList/2026/November/slpublic_sxxp_20261102.csv)
+   SXXP: +— / -IVG.MI -KESK0BU0.HE
