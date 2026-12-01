@@ -1,0 +1,10 @@
+1.14.0 1440: Distanza dal massimo: stessa riga · crack spread 3-2-1: stessa riga · Linea del tempo dei massimi: stessa riga
+1.14.0 1024: Distanza dal massimo: stessa riga · crack spread 3-2-1: stessa riga · Linea del tempo dei massimi: stessa riga
+1.14.0 768: Distanza dal massimo: stessa riga · crack spread 3-2-1: stessa riga · Linea del tempo dei massimi: stessa riga
+1.14.0 390: Distanza dal massimo: A CAPO DA SOLO · crack spread 3-2-1: A CAPO DA SOLO · Linea del tempo dei massimi: stessa riga
+1.14.0 360: Distanza dal massimo: A CAPO DA SOLO · crack spread 3-2-1: A CAPO DA SOLO · Linea del tempo dei massimi: stessa riga
+1.13.1 1440: Distanza dal massimo: stessa riga · Linea del tempo dei massimi: stessa riga
+1.13.1 1024: Distanza dal massimo: stessa riga · Linea del tempo dei massimi: stessa riga
+1.13.1 768: Distanza dal massimo: stessa riga · Linea del tempo dei massimi: stessa riga
+1.13.1 390: Distanza dal massimo: A CAPO DA SOLO · Linea del tempo dei massimi: stessa riga
+1.13.1 360: Distanza dal massimo: A CAPO DA SOLO · Linea del tempo dei massimi: stessa riga
