@@ -23,3 +23,7 @@ ricerca/poc/cache/
 ricerca/cicli/*/cache/
 ricerca/crack-spread/cache/
 ricerca/fonti-stoxx600/cache/
+ricerca/fonti-stoxx600/manuale/cache/
+ricerca/fonti-stoxx600/manuale/risultati/abbinamento_*.json
+ricerca/fonti-stoxx600/risultati/isin_yahoo_sxxp.json
+ricerca/fonti-stoxx600/manuale/risultati/index_updates_*.txt

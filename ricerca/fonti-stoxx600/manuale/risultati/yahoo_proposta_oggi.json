@@ -1,0 +1,4802 @@
+{
+ "AAF.L": {
+  "name": "Airtel Africa Plc",
+  "short": "AIRTEL AFRICA PLC ORD USD0.50",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 278.3999938964844,
+  "lastDate": "2026-12-01"
+ },
+ "A2A.MI": {
+  "name": "A2A S.p.A.",
+  "short": "A2A",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 2.2269999980926514,
+  "lastDate": "2026-12-01"
+ },
+ "A5G.IR": {
+  "name": "AIB Group plc",
+  "short": "AIB GROUP PLC",
+  "currency": "EUR",
+  "exchange": "Irish",
+  "last": 11.199999809265137,
+  "lastDate": "2026-12-01"
+ },
+ "AAK.ST": {
+  "name": "AAK AB (publ.)",
+  "short": "AAK AB",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 169.6999969482422,
+  "lastDate": "2026-12-01"
+ },
+ "AAL.L": {
+  "name": "Anglo American plc",
+  "short": "ANGLO AMERICAN PLC ORD USD0.623",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 3456,
+  "lastDate": "2026-12-01"
+ },
+ "ABDN.L": {
+  "name": "Aberdeen Group Plc",
+  "short": "ABERDEEN GROUP PLC ORD 13 61/63",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 223.60000610351562,
+  "lastDate": "2026-12-01"
+ },
+ "AALB.AS": {
+  "name": "Aalberts N.V.",
+  "short": "AALBERTS N.V.",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 40.599998474121094,
+  "lastDate": "2026-12-01"
+ },
+ "ABBN.SW": {
+  "name": "ABB Ltd",
+  "short": "ABB LTD N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 68.69999694824219,
+  "lastDate": "2026-12-01"
+ },
+ "ABVX.PA": {
+  "name": "ABIVAX Société Anonyme",
+  "short": "ABIVAX",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 77.94999694824219,
+  "lastDate": "2026-12-01"
+ },
+ "ABF.L": {
+  "name": "Associated British Foods plc",
+  "short": "ASSOCIATED BRITISH FOODS PLC OR",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 1936.5,
+  "lastDate": "2026-12-01"
+ },
+ "ABN.AS": {
+  "name": "ABN AMRO Bank N.V.",
+  "short": "ABN AMRO BANK N.V.",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 39.380001068115234,
+  "lastDate": "2026-12-01"
+ },
+ "ABI.BR": {
+  "name": "Anheuser-Busch InBev SA/NV",
+  "short": "AB INBEV",
+  "currency": "EUR",
+  "exchange": "Brussels",
+  "last": 70.9000015258789,
+  "lastDate": "2026-12-01"
+ },
+ "AC.PA": {
+  "name": "Accor SA",
+  "short": "ACCOR",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 49.43000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "ACA.PA": {
+  "name": "Crédit Agricole S.A.",
+  "short": "CREDIT AGRICOLE",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 15.635000228881836,
+  "lastDate": "2026-12-01"
+ },
+ "ACKB.BR": {
+  "name": "Ackermans & Van Haaren NV",
+  "short": "ACKERMANS V.HAAREN",
+  "currency": "EUR",
+  "exchange": "Brussels",
+  "last": 260,
+  "lastDate": "2026-12-01"
+ },
+ "ACLN.SW": {
+  "name": "Accelleron Industries AG",
+  "short": "ACCELLERON N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 68.94999694824219,
+  "lastDate": "2026-12-01"
+ },
+ "ACP.WA": {
+  "name": "Asseco Poland S.A.",
+  "short": "ACP C.XWAR PLN",
+  "currency": "PLN",
+  "exchange": "Warsaw",
+  "last": 230.39999389648438,
+  "lastDate": "2026-12-01"
+ },
+ "ACS.MC": {
+  "name": "ACS, Actividades de Construcción y Servicios, S.A.",
+  "short": "ACS,ACTIVIDADES DE CONSTRUCCION",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 85.19999694824219,
+  "lastDate": "2026-12-01"
+ },
+ "ACX.MC": {
+  "name": "Acerinox, S.A.",
+  "short": "ACERINOX, S.A.",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 15.100000381469727,
+  "lastDate": "2026-12-01"
+ },
+ "AD.AS": {
+  "name": "Koninklijke Ahold Delhaize N.V.",
+  "short": "KONINKLIJKE AHOLD DELHAIZE N.V.",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 35.41999816894531,
+  "lastDate": "2026-12-01"
+ },
+ "ADDT-B.ST": {
+  "name": "Addtech AB (publ.)",
+  "short": "Addtech AB ser. B",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 340.20001220703125,
+  "lastDate": "2026-12-01"
+ },
+ "ADP.PA": {
+  "name": "Aeroports de Paris SA",
+  "short": "ADP",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 118.30000305175781,
+  "lastDate": "2026-12-01"
+ },
+ "ADM.L": {
+  "name": "Admiral Group plc",
+  "short": "ADMIRAL GROUP PLC ORD 0.1P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 3914,
+  "lastDate": "2026-12-01"
+ },
+ "ADEN.SW": {
+  "name": "Adecco Group AG",
+  "short": "ADECCO N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 24.559999465942383,
+  "lastDate": "2026-12-01"
+ },
+ "ADS.DE": {
+  "name": "adidas AG",
+  "short": "adidas AG                     N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 171.64999389648438,
+  "lastDate": "2026-12-01"
+ },
+ "ADYEN.AS": {
+  "name": "Adyen N.V.",
+  "short": "ADYEN",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 855.5999755859375,
+  "lastDate": "2026-12-01"
+ },
+ "AED.BR": {
+  "name": "Aedifica NV/SA",
+  "short": "AEDIFICA",
+  "currency": "EUR",
+  "exchange": "Brussels",
+  "last": 67.0999984741211,
+  "lastDate": "2026-12-01"
+ },
+ "AENA.MC": {
+  "name": "Aena S.M.E., S.A.",
+  "short": "AENA, S.M.E., S.A.",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 28.399999618530273,
+  "lastDate": "2026-12-01"
+ },
+ "AG1.DE": {
+  "name": "AUTO1 Group SE",
+  "short": "AUTO1 Group SE                I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 14.670000076293945,
+  "lastDate": "2026-12-01"
+ },
+ "AGS.BR": {
+  "name": "ageas SA/NV",
+  "short": "AGEAS",
+  "currency": "EUR",
+  "exchange": "Brussels",
+  "last": 78.4000015258789,
+  "lastDate": "2026-12-01"
+ },
+ "AGN.AS": {
+  "name": "Aegon Ltd.",
+  "short": "AEGON",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 8.079999923706055,
+  "lastDate": "2026-12-01"
+ },
+ "AIR.PA": {
+  "name": "Airbus SE",
+  "short": "AIRBUS SE",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 194.9600067138672,
+  "lastDate": "2026-12-01"
+ },
+ "AI.PA": {
+  "name": "L'Air Liquide S.A.",
+  "short": "AIR LIQUIDE",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 192,
+  "lastDate": "2026-12-01"
+ },
+ "AIXA.DE": {
+  "name": "AIXTRON SE",
+  "short": "AIXTRON SE                    N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 28.56999969482422,
+  "lastDate": "2026-12-01"
+ },
+ "AKE.PA": {
+  "name": "Arkema S.A.",
+  "short": "ARKEMA",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 53.54999923706055,
+  "lastDate": "2026-12-01"
+ },
+ "AKRBP.OL": {
+  "name": "Aker BP ASA",
+  "short": "AKER BP",
+  "currency": "NOK",
+  "exchange": "Oslo",
+  "last": 318.29998779296875,
+  "lastDate": "2026-12-01"
+ },
+ "AKER.OL": {
+  "name": "Aker ASA",
+  "short": "AKER",
+  "currency": "NOK",
+  "exchange": "Oslo",
+  "last": 1076,
+  "lastDate": "2026-12-01"
+ },
+ "ALC.SW": {
+  "name": "Alcon Inc.",
+  "short": "ALCON N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 63.939998626708984,
+  "lastDate": "2026-12-01"
+ },
+ "AKZA.AS": {
+  "name": "Akzo Nobel N.V.",
+  "short": "AKZO NOBEL",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 64.62000274658203,
+  "lastDate": "2026-12-01"
+ },
+ "ALE.WA": {
+  "name": "Allegro.eu S.A.",
+  "short": "ALLEGRO.EU SA",
+  "currency": "PLN",
+  "exchange": "Warsaw",
+  "last": 68.45999908447266,
+  "lastDate": "2026-12-01"
+ },
+ "ALFA.ST": {
+  "name": "Alfa Laval AB (publ)",
+  "short": "Alfa Laval AB",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 550.7999877929688,
+  "lastDate": "2026-12-01"
+ },
+ "ALLFG.AS": {
+  "name": "Allfunds Group plc",
+  "short": "ALLFUNDS GROUP PLC",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 10.010000228881836,
+  "lastDate": "2026-12-01"
+ },
+ "ALK-B.CO": {
+  "name": "ALK-Abelló A/S",
+  "short": "ALK-Abelló B A/S",
+  "currency": "DKK",
+  "exchange": "Copenhagen",
+  "last": 241.8000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "ALLN.SW": {
+  "name": "Allreal Holding AG",
+  "short": "ALLREAL N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 189.39999389648438,
+  "lastDate": "2026-12-01"
+ },
+ "ALPHA.AT": {
+  "name": "Alpha Bank S.A.",
+  "short": "ALPHA BANK S.A.",
+  "currency": "EUR",
+  "exchange": "Athens",
+  "last": 4.339000225067139,
+  "lastDate": "2026-12-01"
+ },
+ "ALO.PA": {
+  "name": "Alstom SA",
+  "short": "ALSTOM",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 9.144000053405762,
+  "lastDate": "2026-12-01"
+ },
+ "ALSYDB.CO": {
+  "name": "AL Sydbank A/S",
+  "short": "AL Sydbank A/S",
+  "currency": "DKK",
+  "exchange": "Copenhagen",
+  "last": 714,
+  "lastDate": "2026-12-01"
+ },
+ "ALV.DE": {
+  "name": "Allianz SE",
+  "short": "Allianz SE                    v",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 466.70001220703125,
+  "lastDate": "2026-12-01"
+ },
+ "AM.PA": {
+  "name": "Dassault Aviation société anonyme",
+  "short": "DASSAULT AVIATION",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 306,
+  "lastDate": "2026-12-01"
+ },
+ "AMS.MC": {
+  "name": "Amadeus IT Group, S.A.",
+  "short": "AMADEUS IT GROUP, S.A.",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 62.619998931884766,
+  "lastDate": "2026-12-01"
+ },
+ "AMUN.PA": {
+  "name": "Amundi S.A.",
+  "short": "AMUNDI",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 95.44999694824219,
+  "lastDate": "2026-12-01"
+ },
+ "ANA.MC": {
+  "name": "Acciona, S.A.",
+  "short": "ACCIONA, S.A.",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 188.89999389648438,
+  "lastDate": "2026-12-01"
+ },
+ "ANDR.VI": {
+  "name": "Andritz AG",
+  "short": "Andritz AG",
+  "currency": "EUR",
+  "exchange": "Vienna",
+  "last": 81.69999694824219,
+  "lastDate": "2026-12-01"
+ },
+ "ANTO.L": {
+  "name": "Antofagasta plc",
+  "short": "ANTOFAGASTA PLC ORD 5P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 2825,
+  "lastDate": "2026-12-01"
+ },
+ "ARCAD.AS": {
+  "name": "Arcadis NV",
+  "short": "ARCADIS",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 46.79999923706055,
+  "lastDate": "2026-12-01"
+ },
+ "ARGX.BR": {
+  "name": "argenx SE",
+  "short": "ARGENX SE",
+  "currency": "EUR",
+  "exchange": "Brussels",
+  "last": 914,
+  "lastDate": "2026-12-01"
+ },
+ "ASM.AS": {
+  "name": "ASM International NV",
+  "short": "ASM International N.V.",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 642,
+  "lastDate": "2026-12-01"
+ },
+ "ASRNL.AS": {
+  "name": "ASR Nederland N.V.",
+  "short": "ASR NEDERLAND",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 82.87999725341797,
+  "lastDate": "2026-12-01"
+ },
+ "ASML.AS": {
+  "name": "ASML Holding N.V.",
+  "short": "ASML HOLDING",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 1222.199951171875,
+  "lastDate": "2026-12-01"
+ },
+ "ASSA-B.ST": {
+  "name": "ASSA ABLOY AB (publ)",
+  "short": "ASSA ABLOY AB ser. B",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 395.8999938964844,
+  "lastDate": "2026-12-01"
+ },
+ "AUTO.L": {
+  "name": "Autotrader Group plc",
+  "short": "AUTOTRADER GROUP PLC ORD 1P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 528.7999877929688,
+  "lastDate": "2026-12-01"
+ },
+ "ATCO-A.ST": {
+  "name": "Atlas Copco AB (publ)",
+  "short": "Atlas Copco AB ser. A",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 191.85000610351562,
+  "lastDate": "2026-12-01"
+ },
+ "ATS.VI": {
+  "name": "AT & S Austria Technologie & Systemtechnik Aktiengesellschaft",
+  "short": "AT&S Austria Tech.&Systemtech.",
+  "currency": "EUR",
+  "exchange": "Vienna",
+  "last": 112.4000015258789,
+  "lastDate": "2026-12-01"
+ },
+ "AV.L": {
+  "name": "Aviva plc",
+  "short": "AVIVA PLC ORD 32 17/19P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 747.7999877929688,
+  "lastDate": "2026-12-01"
+ },
+ "AVOL.SW": {
+  "name": "Avolta AG",
+  "short": "AVOLTA N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 47.36000061035156,
+  "lastDate": "2026-12-01"
+ },
+ "AXFO.ST": {
+  "name": "Axfood AB (publ)",
+  "short": "Axfood AB",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 269.6000061035156,
+  "lastDate": "2026-12-01"
+ },
+ "AYV.PA": {
+  "name": "Ayvens",
+  "short": "AYVENS",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 9.914999961853027,
+  "lastDate": "2026-12-01"
+ },
+ "AZA.ST": {
+  "name": "Avanza Bank Holding AB (publ)",
+  "short": "Avanza Bank Holding AB",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 390,
+  "lastDate": "2026-12-01"
+ },
+ "AZM.MI": {
+  "name": "Azimut Holding S.p.A.",
+  "short": "AZIMUT",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 37.119998931884766,
+  "lastDate": "2026-12-01"
+ },
+ "AZN.L": {
+  "name": "AstraZeneca PLC",
+  "short": "ASTRAZENECA PLC ORD SHS $0.25",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 13972,
+  "lastDate": "2026-12-01"
+ },
+ "BA.L": {
+  "name": "BAE Systems plc",
+  "short": "BAE SYSTEMS PLC ORD 2.5P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 1943.5,
+  "lastDate": "2026-12-01"
+ },
+ "BAB.L": {
+  "name": "Babcock International Group PLC",
+  "short": "BABCOCK INTERNATIONAL GROUP PLC",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 1109,
+  "lastDate": "2026-12-01"
+ },
+ "BALD-B.ST": {
+  "name": "Fastighets AB Balder (publ)",
+  "short": "Fastighets AB Balder ser. B",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 54.099998474121094,
+  "lastDate": "2026-12-01"
+ },
+ "BAER.SW": {
+  "name": "Julius Bär Gruppe AG",
+  "short": "JULIUS BAER N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 63.18000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "BAMI.MI": {
+  "name": "Banco BPM S.p.A.",
+  "short": "BANCO BPM",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 13.970000267028809,
+  "lastDate": "2026-12-01"
+ },
+ "BAMNB.AS": {
+  "name": "Koninklijke BAM Groep nv",
+  "short": "Koninklijke BAM Groep N.V.",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 13.279999732971191,
+  "lastDate": "2026-12-01"
+ },
+ "BARC.L": {
+  "name": "Barclays PLC",
+  "short": "BARCLAYS PLC ORD 25P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 414.3500061035156,
+  "lastDate": "2026-12-01"
+ },
+ "BARN.SW": {
+  "name": "Barry Callebaut AG",
+  "short": "BARRY CALLEBAUT N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 1247,
+  "lastDate": "2026-12-01"
+ },
+ "BAS.DE": {
+  "name": "BASF SE",
+  "short": "BASF SE                       N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 50.45000076293945,
+  "lastDate": "2026-12-01"
+ },
+ "BATS.L": {
+  "name": "British American Tobacco p.l.c.",
+  "short": "BRITISH AMERICAN TOBACCO PLC OR",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 4628,
+  "lastDate": "2026-12-01"
+ },
+ "BAYN.DE": {
+  "name": "Bayer Aktiengesellschaft",
+  "short": "Bayer AG                      N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 54.119998931884766,
+  "lastDate": "2026-12-01"
+ },
+ "BBOX.L": {
+  "name": "Tritax Big Box Ord",
+  "short": "TRITAX BIG BOX REIT PLC ORD 1P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 141.93209838867188,
+  "lastDate": "2026-12-01"
+ },
+ "BBVA.MC": {
+  "name": "Banco Bilbao Vizcaya Argentaria, S.A.",
+  "short": "BANCO BILBAO VIZCAYA ARGENTARIA",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 22.18000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "BC.MI": {
+  "name": "Brunello Cucinelli S.p.A.",
+  "short": "BRUNELLO CUCINELLI",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 86.16000366210938,
+  "lastDate": "2026-12-01"
+ },
+ "BBY.L": {
+  "name": "Balfour Beatty plc",
+  "short": "BALFOUR BEATTY PLC ORD 50P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 902.5,
+  "lastDate": "2026-12-01"
+ },
+ "BC8.DE": {
+  "name": "Bechtle AG",
+  "short": "BECHTLE AG                    I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 33.20000076293945,
+  "lastDate": "2026-12-01"
+ },
+ "BCP.LS": {
+  "name": "Banco Comercial Português, S.A.",
+  "short": "B.C.P.-BCO COMERCIAL PORTUGUES",
+  "currency": "EUR",
+  "exchange": "Lisbon",
+  "last": 1.0755000114440918,
+  "lastDate": "2026-12-01"
+ },
+ "BCVN.SW": {
+  "name": "Banque Cantonale Vaudoise",
+  "short": "BC VAUD N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 132.10000610351562,
+  "lastDate": "2026-12-01"
+ },
+ "BEI.DE": {
+  "name": "Beiersdorf Aktiengesellschaft",
+  "short": "BEIERSDORF AG                 I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 80.72000122070312,
+  "lastDate": "2026-12-01"
+ },
+ "BEIJ-B.ST": {
+  "name": "Beijer Ref AB (publ)",
+  "short": "Beijer Ref AB ser. B",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 166.6999969482422,
+  "lastDate": "2026-12-01"
+ },
+ "BEAN.SW": {
+  "name": "BELIMO Holding AG",
+  "short": "BELIMO N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 774.5,
+  "lastDate": "2026-12-01"
+ },
+ "BELA.AT": {
+  "name": "Jumbo S.A.",
+  "short": "JUMBO S.A.",
+  "currency": "EUR",
+  "exchange": "Athens",
+  "last": 27.040000915527344,
+  "lastDate": "2026-12-01"
+ },
+ "BESI.AS": {
+  "name": "BE Semiconductor Industries N.V.",
+  "short": "BE Semiconductor Industries N.V",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 145.6999969482422,
+  "lastDate": "2026-12-01"
+ },
+ "BGEO.L": {
+  "name": "Lion Finance Group PLC",
+  "short": "LION FINANCE GROUP PLC ORD 1P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 12020,
+  "lastDate": "2026-12-01"
+ },
+ "BFT.WA": {
+  "name": "Benefit Systems S.A.",
+  "short": "BFT C.XWAR PLN",
+  "currency": "PLN",
+  "exchange": "Warsaw",
+  "last": 6900,
+  "lastDate": "2026-12-01"
+ },
+ "BG.VI": {
+  "name": "BAWAG Group AG",
+  "short": "BAWAG Group AG",
+  "currency": "EUR",
+  "exchange": "Vienna",
+  "last": 154.8000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "BGN.MI": {
+  "name": "Banca Generali S.p.A.",
+  "short": "BANCA GENERALI",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 57.79999923706055,
+  "lastDate": "2026-12-01"
+ },
+ "BIM.PA": {
+  "name": "bioMérieux S.A.",
+  "short": "BIOMERIEUX",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 91.3499984741211,
+  "lastDate": "2026-12-01"
+ },
+ "BKG.L": {
+  "name": "The Berkeley Group Holdings plc",
+  "short": "BERKELEY GROUP HOLDINGS (THE) P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 3290.347900390625,
+  "lastDate": "2026-12-01"
+ },
+ "BIRG.IR": {
+  "name": "Bank of Ireland Group plc",
+  "short": "BANK OF IRELAND GROUP PLC",
+  "currency": "EUR",
+  "exchange": "Irish",
+  "last": 18.975000381469727,
+  "lastDate": "2026-12-01"
+ },
+ "BKT.MC": {
+  "name": "Bankinter, S.A.",
+  "short": "BANKINTER, S.A.",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 13.609999656677246,
+  "lastDate": "2026-12-01"
+ },
+ "BME.L": {
+  "name": "B&M European Value Retail plc",
+  "short": "B&M EUROPEAN VALUE RETAIL PLC O",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 345.6000061035156,
+  "lastDate": "2026-12-01"
+ },
+ "BKW.SW": {
+  "name": "BKW AG",
+  "short": "BKW N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 125.30000305175781,
+  "lastDate": "2026-12-01"
+ },
+ "BLND.L": {
+  "name": "British Land Company PLC",
+  "short": "BRITISH LAND COMPANY PLC ORD 25",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 436.8365173339844,
+  "lastDate": "2026-12-01"
+ },
+ "BMED.MI": {
+  "name": "Banca Mediolanum S.p.A.",
+  "short": "BANCA MEDIOLANUM",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 21.639999389648438,
+  "lastDate": "2026-12-01"
+ },
+ "BMPS.MI": {
+  "name": "Banca Monte dei Paschi di Siena S.p.A.",
+  "short": "BANCA MONTE PASCHI SIENA",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 10.930000305175781,
+  "lastDate": "2026-12-01"
+ },
+ "BMW.DE": {
+  "name": "Bayerische Motoren Werke Aktiengesellschaft",
+  "short": "BAYERISCHE MOTOREN WERKE AG   S",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 57.91999816894531,
+  "lastDate": "2026-12-01"
+ },
+ "BN.PA": {
+  "name": "Danone S.A.",
+  "short": "DANONE",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 67.83999633789062,
+  "lastDate": "2026-12-01"
+ },
+ "BNP.PA": {
+  "name": "BNP Paribas SA",
+  "short": "BNP PARIBAS ACT.A",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 92.55999755859375,
+  "lastDate": "2026-12-01"
+ },
+ "BNR.DE": {
+  "name": "Brenntag SE",
+  "short": "Brenntag SE                   N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 57.02000045776367,
+  "lastDate": "2026-12-01"
+ },
+ "BOL.ST": {
+  "name": "Boliden AB (publ)",
+  "short": "Boliden AB",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 497.8999938964844,
+  "lastDate": "2026-12-01"
+ },
+ "BP.L": {
+  "name": "BP p.l.c.",
+  "short": "BP PLC $0.25",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 564.5999755859375,
+  "lastDate": "2026-12-01"
+ },
+ "BOL.PA": {
+  "name": "Bolloré SE",
+  "short": "BOLLORE SE",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 3.7019999027252197,
+  "lastDate": "2026-12-01"
+ },
+ "BNZL.L": {
+  "name": "Bunzl plc",
+  "short": "BUNZL PLC ORD 32 1/7P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 2940,
+  "lastDate": "2026-12-01"
+ },
+ "BPT.L": {
+  "name": "Bridgepoint Group plc",
+  "short": "BRIDGEPOINT GROUP PLC ORD GBP0.",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 409.3999938964844,
+  "lastDate": "2026-12-01"
+ },
+ "BRBY.L": {
+  "name": "Burberry Group plc",
+  "short": "BURBERRY GROUP PLC ORD 0.05P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 1171.5,
+  "lastDate": "2026-12-01"
+ },
+ "BPE.MI": {
+  "name": "BPER Banca SpA",
+  "short": "BPER BANCA",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 12.449999809265137,
+  "lastDate": "2026-12-01"
+ },
+ "BT-A.L": {
+  "name": "BT Group plc",
+  "short": "BT GROUP PLC ORD 5P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 202,
+  "lastDate": "2026-12-01"
+ },
+ "BTRW.L": {
+  "name": "Barratt Redrow plc",
+  "short": "BARRATT REDROW PLC ORD 10P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 293.5,
+  "lastDate": "2026-12-01"
+ },
+ "BVI.PA": {
+  "name": "Bureau Veritas SA",
+  "short": "BUREAU VERITAS",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 32.380001068115234,
+  "lastDate": "2026-12-01"
+ },
+ "BWY.L": {
+  "name": "Bellway p.l.c.",
+  "short": "BELLWAY PLC ORD 12.5P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 2166,
+  "lastDate": "2026-12-01"
+ },
+ "BZU.MI": {
+  "name": "Buzzi S.p.A.",
+  "short": "BUZZI",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 44.72999954223633,
+  "lastDate": "2026-12-01"
+ },
+ "CA.PA": {
+  "name": "Carrefour SA",
+  "short": "CARREFOUR",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 13.779999732971191,
+  "lastDate": "2026-12-01"
+ },
+ "CABK.MC": {
+  "name": "CaixaBank, S.A.",
+  "short": "CAIXABANK, S.A.",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 11.604999542236328,
+  "lastDate": "2026-12-01"
+ },
+ "CAP.PA": {
+  "name": "Capgemini SE",
+  "short": "CAPGEMINI",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 120.6500015258789,
+  "lastDate": "2026-12-01"
+ },
+ "CARL-B.CO": {
+  "name": "Carlsberg A/S",
+  "short": "Carlsberg B A/S",
+  "currency": "DKK",
+  "exchange": "Copenhagen",
+  "last": 970.7999877929688,
+  "lastDate": "2026-12-01"
+ },
+ "CBK.DE": {
+  "name": "Commerzbank AG",
+  "short": "Commerzbank AG                I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 32.79999923706055,
+  "lastDate": "2026-12-01"
+ },
+ "CAST.ST": {
+  "name": "Castellum AB (publ)",
+  "short": "Castellum AB",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 135.35000610351562,
+  "lastDate": "2026-12-01"
+ },
+ "CCC.L": {
+  "name": "Computacenter plc",
+  "short": "COMPUTACENTER PLC ORD 7 5/9P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 4360,
+  "lastDate": "2026-12-01"
+ },
+ "CCH.L": {
+  "name": "Coca-Cola HBC AG",
+  "short": "COCA-COLA HBC AG ORD CHF6.70 (C",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 4287.67919921875,
+  "lastDate": "2026-12-01"
+ },
+ "CDR.WA": {
+  "name": "CD Projekt Red S.A.",
+  "short": "CDR C.XWAR PLN",
+  "currency": "PLN",
+  "exchange": "Warsaw",
+  "last": 280.1000061035156,
+  "lastDate": "2026-12-01"
+ },
+ "CFR.SW": {
+  "name": "Compagnie Financière Richemont SA",
+  "short": "RICHEMONT N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 177.5,
+  "lastDate": "2026-12-01"
+ },
+ "CLNX.MC": {
+  "name": "Cellnex Telecom, S.A.",
+  "short": "CELLNEX TELECOM, S.A.",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 25.40999984741211,
+  "lastDate": "2026-12-01"
+ },
+ "CMBN.SW": {
+  "name": "Cembra Money Bank AG",
+  "short": "CEMBRA MONEY BANK N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 82.8499984741211,
+  "lastDate": "2026-12-01"
+ },
+ "CNA.L": {
+  "name": "Centrica plc",
+  "short": "CENTRICA PLC ORD 6 14/81P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 151.60000610351562,
+  "lastDate": "2026-12-01"
+ },
+ "COLO-B.CO": {
+  "name": "Coloplast A/S",
+  "short": "Coloplast B A/S",
+  "currency": "DKK",
+  "exchange": "Copenhagen",
+  "last": 501,
+  "lastDate": "2026-12-01"
+ },
+ "COTN.SW": {
+  "name": "Comet Holding AG",
+  "short": "COMET N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 289.20001220703125,
+  "lastDate": "2026-12-01"
+ },
+ "CON.DE": {
+  "name": "Continental Aktiengesellschaft",
+  "short": "CONTINENTAL AG                I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 70.55999755859375,
+  "lastDate": "2026-12-01"
+ },
+ "COV.PA": {
+  "name": "Covivio",
+  "short": "COVIVIO",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 43.040000915527344,
+  "lastDate": "2026-12-01"
+ },
+ "CPG.L": {
+  "name": "Compass Group PLC",
+  "short": "COMPASS GROUP PLC ORD 11 1/20P",
+  "currency": "USD",
+  "exchange": "LSE",
+  "last": 35.630001068115234,
+  "lastDate": "2026-12-01"
+ },
+ "CPR.MI": {
+  "name": "Davide Campari-Milano N.V.",
+  "short": "CAMPARI",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 6.835999965667725,
+  "lastDate": "2026-12-01"
+ },
+ "CRDA.L": {
+  "name": "Croda International Plc",
+  "short": "CRODA INTERNATIONAL PLC ORD 10.",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 3882,
+  "lastDate": "2026-12-01"
+ },
+ "CS.PA": {
+  "name": "AXA SA",
+  "short": "AXA",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 46,
+  "lastDate": "2026-12-01"
+ },
+ "CSG.AS": {
+  "name": "CSG N.V.",
+  "short": "CSG N.V.",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 8.961000442504883,
+  "lastDate": "2026-12-01"
+ },
+ "CTEC.L": {
+  "name": "Convatec Group PLC",
+  "short": "CONVATEC GROUP PLC ORD 10P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 274.6000061035156,
+  "lastDate": "2026-12-01"
+ },
+ "CVC.AS": {
+  "name": "CVC Capital Partners plc",
+  "short": "CVC CAPITAL",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 14.850000381469727,
+  "lastDate": "2026-12-01"
+ },
+ "CWK.L": {
+  "name": "Cranswick plc",
+  "short": "CRANSWICK PLC ORD 10P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 5070,
+  "lastDate": "2026-12-01"
+ },
+ "DANSKE.CO": {
+  "name": "Danske Bank A/S",
+  "short": "Danske Bank A/S",
+  "currency": "DKK",
+  "exchange": "Copenhagen",
+  "last": 368.8999938964844,
+  "lastDate": "2026-12-01"
+ },
+ "DB1.DE": {
+  "name": "Deutsche Börse AG",
+  "short": "DEUTSCHE BOERSE AG            N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 320.20001220703125,
+  "lastDate": "2026-12-01"
+ },
+ "DBK.DE": {
+  "name": "Deutsche Bank Aktiengesellschaft",
+  "short": "DEUTSCHE BANK AG              N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 30.854999542236328,
+  "lastDate": "2026-12-01"
+ },
+ "DCC.L": {
+  "name": "DCC Energy plc",
+  "short": "DCC ENERGY PLC ORD EUR0.25 (CDI",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 6465,
+  "lastDate": "2026-12-01"
+ },
+ "DEMANT.CO": {
+  "name": "Demant A/S",
+  "short": "Demant A/S",
+  "currency": "DKK",
+  "exchange": "Copenhagen",
+  "last": 347.20001220703125,
+  "lastDate": "2026-12-01"
+ },
+ "DG.PA": {
+  "name": "Vinci SA",
+  "short": "VINCI",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 116,
+  "lastDate": "2026-12-01"
+ },
+ "DGE.L": {
+  "name": "Diageo plc",
+  "short": "DIAGEO PLC ORD 28 101/108P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 1917,
+  "lastDate": "2026-12-01"
+ },
+ "DHER.DE": {
+  "name": "Delivery Hero SE",
+  "short": "Delivery Hero SE              N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 37.060001373291016,
+  "lastDate": "2026-12-01"
+ },
+ "DHL.DE": {
+  "name": "DHL AG",
+  "short": "DHL AG                        N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 59.31999969482422,
+  "lastDate": "2026-12-01"
+ },
+ "DKSH.SW": {
+  "name": "DKSH Holding AG",
+  "short": "DKSH N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 79.19999694824219,
+  "lastDate": "2026-12-01"
+ },
+ "DIE.BR": {
+  "name": "D'Ieteren Group SA",
+  "short": "D'IETEREN GROUP",
+  "currency": "EUR",
+  "exchange": "Brussels",
+  "last": 183.10000610351562,
+  "lastDate": "2026-12-01"
+ },
+ "DIM.PA": {
+  "name": "Sartorius Stedim Biotech S.A.",
+  "short": "SARTORIUS STED BIO",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 227.1999969482422,
+  "lastDate": "2026-12-01"
+ },
+ "DLG.MI": {
+  "name": "De'Longhi S.p.A.",
+  "short": "DE'LONGHI",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 45.91999816894531,
+  "lastDate": "2026-12-01"
+ },
+ "DNB.OL": {
+  "name": "DNB Bank ASA",
+  "short": "DNB BANK ASA",
+  "currency": "NOK",
+  "exchange": "Oslo",
+  "last": 325.20001220703125,
+  "lastDate": "2026-12-01"
+ },
+ "DNP.WA": {
+  "name": "Dino Polska S.A.",
+  "short": "DNP C.XWAR PLN",
+  "currency": "PLN",
+  "exchange": "Warsaw",
+  "last": 36.939998626708984,
+  "lastDate": "2026-12-01"
+ },
+ "DLN.L": {
+  "name": "Derwent London Plc",
+  "short": "DERWENT LONDON PLC ORD 5P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 1908,
+  "lastDate": "2026-12-01"
+ },
+ "DPLM.L": {
+  "name": "Diploma PLC",
+  "short": "DIPLOMA PLC ORD 5P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 6860,
+  "lastDate": "2026-12-01"
+ },
+ "DRX.L": {
+  "name": "Drax Group plc",
+  "short": "DRAX GROUP PLC ORD 11 16/29P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 885.9990234375,
+  "lastDate": "2026-12-01"
+ },
+ "DSFIR.AS": {
+  "name": "DSM-Firmenich AG",
+  "short": "DSM FIRMENICH AG",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 109.4000015258789,
+  "lastDate": "2026-12-01"
+ },
+ "DSV.CO": {
+  "name": "DSV A/S",
+  "short": "DSV A/S",
+  "currency": "DKK",
+  "exchange": "Copenhagen",
+  "last": 1459,
+  "lastDate": "2026-12-01"
+ },
+ "DSY.PA": {
+  "name": "Dassault Systèmes SE",
+  "short": "DASSAULT SYSTEMES",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 22.229999542236328,
+  "lastDate": "2026-12-01"
+ },
+ "DTG.DE": {
+  "name": "Daimler Truck Holding AG",
+  "short": "Daimler Truck Holding AG      N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 42.619998931884766,
+  "lastDate": "2026-12-01"
+ },
+ "DTE.DE": {
+  "name": "Deutsche Telekom AG",
+  "short": "DEUTSCHE TELEKOM AG           N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 27.260000228881836,
+  "lastDate": "2026-12-01"
+ },
+ "EBP.WA": {
+  "name": "Erste Bank Polska S.A.",
+  "short": "EBP C.XWAR PLN",
+  "currency": "PLN",
+  "exchange": "Warsaw",
+  "last": 765,
+  "lastDate": "2026-12-01"
+ },
+ "EBS.VI": {
+  "name": "Erste Group Bank AG",
+  "short": "Erste Group Bank AG",
+  "currency": "EUR",
+  "exchange": "Vienna",
+  "last": 112.5,
+  "lastDate": "2026-12-01"
+ },
+ "EDEN.PA": {
+  "name": "Edenred SE",
+  "short": "EDENRED",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 25.309999465942383,
+  "lastDate": "2026-12-01"
+ },
+ "EDP.LS": {
+  "name": "EDP, S.A.",
+  "short": "EDP, SA",
+  "currency": "EUR",
+  "exchange": "Lisbon",
+  "last": 5.0879998207092285,
+  "lastDate": "2026-12-01"
+ },
+ "EDV.L": {
+  "name": "Endeavour Mining plc",
+  "short": "ENDEAVOUR MINING PLC ORD USD0.0",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 3469,
+  "lastDate": "2026-12-01"
+ },
+ "EDPR.LS": {
+  "name": "EDP Renewables, S.A.",
+  "short": "EDP RENEWABLES, SA",
+  "currency": "EUR",
+  "exchange": "Lisbon",
+  "last": 13.640000343322754,
+  "lastDate": "2026-12-01"
+ },
+ "EL.PA": {
+  "name": "EssilorLuxottica Société anonyme",
+  "short": "ESSILORLUXOTTICA",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 165.5500030517578,
+  "lastDate": "2026-12-01"
+ },
+ "ELE.MC": {
+  "name": "Endesa, S.A.",
+  "short": "ENDESA,S.A.",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 44.130001068115234,
+  "lastDate": "2026-12-01"
+ },
+ "ELI.BR": {
+  "name": "Elia Group SA/NV",
+  "short": "ELIA GROUP",
+  "currency": "EUR",
+  "exchange": "Brussels",
+  "last": 141.39999389648438,
+  "lastDate": "2026-12-01"
+ },
+ "ELIS.PA": {
+  "name": "Elis SA",
+  "short": "ELIS",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 24.360000610351562,
+  "lastDate": "2026-12-01"
+ },
+ "ELISA.HE": {
+  "name": "Elisa Oyj",
+  "short": "Elisa Corporation",
+  "currency": "EUR",
+  "exchange": "Helsinki",
+  "last": 32.31999969482422,
+  "lastDate": "2026-12-01"
+ },
+ "EMG.L": {
+  "name": "Man Group Plc",
+  "short": "MAN GROUP PLC ORD USD0.03428571",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 286.3999938964844,
+  "lastDate": "2026-12-01"
+ },
+ "EMSN.SW": {
+  "name": "EMS-CHEMIE HOLDING AG",
+  "short": "EMS-CHEMIE N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 809.5,
+  "lastDate": "2026-12-01"
+ },
+ "EN.PA": {
+  "name": "Bouygues SA",
+  "short": "BOUYGUES",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 43.689998626708984,
+  "lastDate": "2026-12-01"
+ },
+ "ENEL.MI": {
+  "name": "Enel SpA",
+  "short": "ENEL",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 9.802000045776367,
+  "lastDate": "2026-12-01"
+ },
+ "ENG.MC": {
+  "name": "Enagás, S.A.",
+  "short": "ENAGAS,S.A.",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 18.200000762939453,
+  "lastDate": "2026-12-01"
+ },
+ "ENGI.PA": {
+  "name": "Engie SA",
+  "short": "ENGIE",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 25.670000076293945,
+  "lastDate": "2026-12-01"
+ },
+ "ENI.MI": {
+  "name": "Eni S.p.A.",
+  "short": "ENI",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 24.8799991607666,
+  "lastDate": "2026-12-01"
+ },
+ "ENR.DE": {
+  "name": "Siemens Energy AG",
+  "short": "Siemens Energy AG             N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 126.27999877929688,
+  "lastDate": "2026-12-01"
+ },
+ "ENT.L": {
+  "name": "Entain Plc",
+  "short": "ENTAIN PLC ORD EUR0.01",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 471.70001220703125,
+  "lastDate": "2026-12-01"
+ },
+ "ENX.PA": {
+  "name": "Euronext N.V.",
+  "short": "EURONEXT",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 175.8000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "EQT.ST": {
+  "name": "EQT AB (publ)",
+  "short": "EQT AB",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 306.5,
+  "lastDate": "2026-12-01"
+ },
+ "EOAN.DE": {
+  "name": "E.ON SE",
+  "short": "E.ON SE                       N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 19.030000686645508,
+  "lastDate": "2026-12-01"
+ },
+ "EPI-A.ST": {
+  "name": "Epiroc AB (publ)",
+  "short": "Epiroc AB ser. A",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 240.39999389648438,
+  "lastDate": "2026-12-01"
+ },
+ "EQNR.OL": {
+  "name": "Equinor ASA",
+  "short": "EQUINOR",
+  "currency": "NOK",
+  "exchange": "Oslo",
+  "last": 391.20001220703125,
+  "lastDate": "2026-12-01"
+ },
+ "ERF.PA": {
+  "name": "Eurofins Scientific SE",
+  "short": "EUROFINS SCIENT.",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 87.58000183105469,
+  "lastDate": "2026-12-01"
+ },
+ "ERIC-B.ST": {
+  "name": "Telefonaktiebolaget LM Ericsson (publ)",
+  "short": "Ericsson, Telefonab. L M ser. B",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 106.1500015258789,
+  "lastDate": "2026-12-01"
+ },
+ "ESSITY-B.ST": {
+  "name": "Essity AB (publ)",
+  "short": "Essity AB ser. B",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 287.79998779296875,
+  "lastDate": "2026-12-01"
+ },
+ "ETE.AT": {
+  "name": "National Bank of Greece S.A.",
+  "short": "NATIONAL BANK OF GREECE S.A.",
+  "currency": "EUR",
+  "exchange": "Athens",
+  "last": 16.415000915527344,
+  "lastDate": "2026-12-01"
+ },
+ "EUROB.AT": {
+  "name": "Eurobank S.A.",
+  "short": "EUROBANK S.A.",
+  "currency": "EUR",
+  "exchange": "Athens",
+  "last": 4.763999938964844,
+  "lastDate": "2026-12-01"
+ },
+ "EVK.DE": {
+  "name": "Evonik Industries AG",
+  "short": "Evonik Industries AG          N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 18.610000610351562,
+  "lastDate": "2026-12-01"
+ },
+ "EVD.DE": {
+  "name": "CTS Eventim AG & Co. KGaA",
+  "short": "CTS Eventim AG & Co. KGaA     I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 63.349998474121094,
+  "lastDate": "2026-12-01"
+ },
+ "EVO.ST": {
+  "name": "Evolution AB (publ)",
+  "short": "Evolution AB",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 899.4000244140625,
+  "lastDate": "2026-12-01"
+ },
+ "EXO.AS": {
+  "name": "Exor N.V.",
+  "short": "EXOR",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 73.3499984741211,
+  "lastDate": "2026-12-01"
+ },
+ "EXPN.L": {
+  "name": "Experian plc",
+  "short": "EXPERIAN PLC ORD USD0.10",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 3119.56103515625,
+  "lastDate": "2026-12-01"
+ },
+ "EZJ.L": {
+  "name": "easyJet plc",
+  "short": "EASYJET PLC ORD 27 2/7P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 690.219970703125,
+  "lastDate": "2026-12-01"
+ },
+ "FBK.MI": {
+  "name": "FinecoBank Banca Fineco S.p.A.",
+  "short": "FINECOBANK",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 21.8799991607666,
+  "lastDate": "2026-12-01"
+ },
+ "FDJU.PA": {
+  "name": "FDJ United",
+  "short": "FDJ UNITED",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 21.979999542236328,
+  "lastDate": "2026-12-01"
+ },
+ "FER.MC": {
+  "name": "Ferrovial N.V.",
+  "short": "FERROVIAL N.V.",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 55.68000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "FGR.PA": {
+  "name": "Eiffage SA",
+  "short": "EIFFAGE",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 108.94999694824219,
+  "lastDate": "2026-12-01"
+ },
+ "FLS.CO": {
+  "name": "FLSmidth & Co. A/S",
+  "short": "FLSmidth & Co. A/S",
+  "currency": "DKK",
+  "exchange": "Copenhagen",
+  "last": 489.79998779296875,
+  "lastDate": "2026-12-01"
+ },
+ "FHZN.SW": {
+  "name": "Flughafen Zürich AG",
+  "short": "FLUGHAFEN ZUERICH N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 210.60000610351562,
+  "lastDate": "2026-12-01"
+ },
+ "FME.DE": {
+  "name": "Fresenius Medical Care AG",
+  "short": "Fresenius Medical Care AG     I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 37.41999816894531,
+  "lastDate": "2026-12-01"
+ },
+ "FNTN.DE": {
+  "name": "freenet AG",
+  "short": "freenet AG                    N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 24.979999542236328,
+  "lastDate": "2026-12-01"
+ },
+ "FORTUM.HE": {
+  "name": "Fortum Oyj",
+  "short": "Fortum Corporation",
+  "currency": "EUR",
+  "exchange": "Helsinki",
+  "last": 22.8799991607666,
+  "lastDate": "2026-12-01"
+ },
+ "FPE3.DE": {
+  "name": "Fuchs SE",
+  "short": "FUCHS SE                      N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 43.58000183105469,
+  "lastDate": "2026-12-01"
+ },
+ "FR.PA": {
+  "name": "Valeo SE",
+  "short": "VALEO",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 11.194999694824219,
+  "lastDate": "2026-12-01"
+ },
+ "FRE.DE": {
+  "name": "Fresenius SE & Co. KGaA",
+  "short": "Fresenius SE & Co. KGaA       N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 52.34000015258789,
+  "lastDate": "2026-12-01"
+ },
+ "FRES.L": {
+  "name": "Fresnillo plc",
+  "short": "FRESNILLO PLC ORD USD0.50",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 2322,
+  "lastDate": "2026-12-01"
+ },
+ "FRO.OL": {
+  "name": "Frontline plc",
+  "short": "FRONTLINE PLC",
+  "currency": "NOK",
+  "exchange": "Oslo",
+  "last": 484.6000061035156,
+  "lastDate": "2026-12-01"
+ },
+ "G.MI": {
+  "name": "Assicurazioni Generali S.p.A.",
+  "short": "GENERALI",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 44.58000183105469,
+  "lastDate": "2026-12-01"
+ },
+ "FTK.DE": {
+  "name": "flatexDEGIRO SE",
+  "short": "flatexDEGIRO SE               N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 24.639999389648438,
+  "lastDate": "2026-12-01"
+ },
+ "G24.DE": {
+  "name": "Scout24 SE",
+  "short": "Scout24 SE                    N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 82.25,
+  "lastDate": "2026-12-01"
+ },
+ "G1A.DE": {
+  "name": "GEA Group Aktiengesellschaft",
+  "short": "GEA Group AG                  I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 69.69999694824219,
+  "lastDate": "2026-12-01"
+ },
+ "GALD.SW": {
+  "name": "Galderma Group AG",
+  "short": "GALDERMA GROUP N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 188.6999969482422,
+  "lastDate": "2026-12-01"
+ },
+ "GALE.SW": {
+  "name": "Galenica AG",
+  "short": "GALENICA N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 88.6500015258789,
+  "lastDate": "2026-12-01"
+ },
+ "GALP.LS": {
+  "name": "Galp Energia, SGPS, S.A.",
+  "short": "GALP ENERGIA-NOM",
+  "currency": "EUR",
+  "exchange": "Lisbon",
+  "last": 18.739999771118164,
+  "lastDate": "2026-12-01"
+ },
+ "GAW.L": {
+  "name": "Games Workshop Group PLC",
+  "short": "GAMES WORKSHOP GROUP PLC ORD 5P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 16110,
+  "lastDate": "2026-12-01"
+ },
+ "GBLB.BR": {
+  "name": "Groupe Bruxelles Lambert SA",
+  "short": "GBL",
+  "currency": "EUR",
+  "exchange": "Brussels",
+  "last": 80.5,
+  "lastDate": "2026-12-01"
+ },
+ "GBF.DE": {
+  "name": "Bilfinger SE",
+  "short": "Bilfinger SE                  I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 57.900001525878906,
+  "lastDate": "2026-12-01"
+ },
+ "GEBN.SW": {
+  "name": "Geberit AG",
+  "short": "GEBERIT N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 577.7999877929688,
+  "lastDate": "2026-12-01"
+ },
+ "GEKTERNA.AT": {
+  "name": "Gek Terna S.A.",
+  "short": "GEK TERNA S.A.",
+  "currency": "EUR",
+  "exchange": "Athens",
+  "last": 43.540000915527344,
+  "lastDate": "2026-12-01"
+ },
+ "GET.PA": {
+  "name": "Getlink SE",
+  "short": "GETLINK SE",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 20.3799991607666,
+  "lastDate": "2026-12-01"
+ },
+ "GETI-B.ST": {
+  "name": "Getinge AB (publ)",
+  "short": "Getinge AB ser. B",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 281.5,
+  "lastDate": "2026-12-01"
+ },
+ "GF.SW": {
+  "name": "Georg Fischer AG",
+  "short": "GEORG FISCHER N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 59.70000076293945,
+  "lastDate": "2026-12-01"
+ },
+ "GFC.PA": {
+  "name": "Gecina",
+  "short": "GECINA",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 64.4000015258789,
+  "lastDate": "2026-12-01"
+ },
+ "GIVN.SW": {
+  "name": "Givaudan SA",
+  "short": "GIVAUDAN N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 4089,
+  "lastDate": "2026-12-01"
+ },
+ "GJF.OL": {
+  "name": "Gjensidige Forsikring ASA",
+  "short": "GJENSIDIGE FORSIKRING",
+  "currency": "NOK",
+  "exchange": "Oslo",
+  "last": 282.6000061035156,
+  "lastDate": "2026-12-01"
+ },
+ "GL9.IR": {
+  "name": "Glanbia plc",
+  "short": "GLANBIA PLC",
+  "currency": "EUR",
+  "exchange": "Irish",
+  "last": 17.25,
+  "lastDate": "2026-12-01"
+ },
+ "GMAB.CO": {
+  "name": "Genmab A/S",
+  "short": "Genmab A/S",
+  "currency": "DKK",
+  "exchange": "Copenhagen",
+  "last": 3950,
+  "lastDate": "2026-12-01"
+ },
+ "GLEN.L": {
+  "name": "Glencore plc",
+  "short": "GLENCORE PLC ORD USD0.01",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 483.29998779296875,
+  "lastDate": "2026-12-01"
+ },
+ "GLE.PA": {
+  "name": "Société Générale Société anonyme",
+  "short": "SOCIETE GENERALE",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 65.5999984741211,
+  "lastDate": "2026-12-01"
+ },
+ "GRF.MC": {
+  "name": "Grifols, S.A.",
+  "short": "GRIFOLS S.A.",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 10.859999656677246,
+  "lastDate": "2026-12-01"
+ },
+ "GTT.PA": {
+  "name": "Gaztransport & Technigaz SA",
+  "short": "GAZTRANSPORT & TECHNIGAZ",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 193.6999969482422,
+  "lastDate": "2026-12-01"
+ },
+ "HAG.DE": {
+  "name": "Hensoldt AG",
+  "short": "HENSOLDT AG                   I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 84.62000274658203,
+  "lastDate": "2026-12-01"
+ },
+ "GSK.L": {
+  "name": "GSK plc",
+  "short": "GSK PLC ORD 31 1/4P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 1886.5,
+  "lastDate": "2026-12-01"
+ },
+ "HBAN.SW": {
+  "name": "Helvetia Baloise Holding AG",
+  "short": "HELVETIA BALOISE HOLDING N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 226,
+  "lastDate": "2026-12-01"
+ },
+ "HBR.L": {
+  "name": "Harbour Energy plc",
+  "short": "HARBOUR ENERGY PLC ORD 0.002P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 264.79998779296875,
+  "lastDate": "2026-12-01"
+ },
+ "HEI.DE": {
+  "name": "Heidelberg Materials AG",
+  "short": "Heidelberg Materials AG       I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 184.64999389648438,
+  "lastDate": "2026-12-01"
+ },
+ "HEIA.AS": {
+  "name": "Heineken N.V.",
+  "short": "HEINEKEN",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 84.27999877929688,
+  "lastDate": "2026-12-01"
+ },
+ "HEIO.AS": {
+  "name": "Heineken Holding N.V.",
+  "short": "HEINEKEN HOLDING",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 80.44999694824219,
+  "lastDate": "2026-12-01"
+ },
+ "HEN3.DE": {
+  "name": "Henkel AG & Co. KGaA",
+  "short": "Henkel AG & Co. KGaA          I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 88.19999694824219,
+  "lastDate": "2026-12-01"
+ },
+ "HER.MI": {
+  "name": "Hera S.p.A.",
+  "short": "HERA",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 3.7100000381469727,
+  "lastDate": "2026-12-01"
+ },
+ "HIAB.HE": {
+  "name": "Hiab Oyj",
+  "short": "Hiab Oyj",
+  "currency": "EUR",
+  "exchange": "Helsinki",
+  "last": 47.34000015258789,
+  "lastDate": "2026-12-01"
+ },
+ "HEXA-B.ST": {
+  "name": "Hexagon AB (publ)",
+  "short": "Hexagon AB ser. B",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 106.9000015258789,
+  "lastDate": "2026-12-01"
+ },
+ "HIK.L": {
+  "name": "Hikma Pharmaceuticals PLC",
+  "short": "HIKMA PHARMACEUTICALS PLC ORD S",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 1605.887939453125,
+  "lastDate": "2026-12-01"
+ },
+ "HLN.L": {
+  "name": "Haleon plc",
+  "short": "HALEON PLC ORD GBP0.01",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 354.07049560546875,
+  "lastDate": "2026-12-01"
+ },
+ "HILS.L": {
+  "name": "Hill & Smith PLC",
+  "short": "HILL & SMITH PLC ORD 25P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 2990,
+  "lastDate": "2026-12-01"
+ },
+ "HLMA.L": {
+  "name": "Halma plc",
+  "short": "HALMA PLC ORD 10P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 3548,
+  "lastDate": "2026-12-01"
+ },
+ "HM-B.ST": {
+  "name": "H & M Hennes & Mauritz AB (publ)",
+  "short": "Hennes & Mauritz AB, H & M ser.",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 179.0500030517578,
+  "lastDate": "2026-12-01"
+ },
+ "HNR1.DE": {
+  "name": "Hannover Rück SE",
+  "short": "HANNOVER RUECK SE NA O.N.",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 297.20001220703125,
+  "lastDate": "2026-12-01"
+ },
+ "HO.PA": {
+  "name": "Thales S.A.",
+  "short": "THALES",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 239.3000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "HOC.L": {
+  "name": "Hochschild Mining plc",
+  "short": "HOCHSCHILD MINING PLC ORD 1P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 418.20001220703125,
+  "lastDate": "2026-12-01"
+ },
+ "HOLM-B.ST": {
+  "name": "Holmen AB (publ)",
+  "short": "Holmen AB ser. B",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 287.6000061035156,
+  "lastDate": "2026-12-01"
+ },
+ "HOLN.SW": {
+  "name": "Holcim AG",
+  "short": "HOLCIM N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 76.19999694824219,
+  "lastDate": "2026-12-01"
+ },
+ "HOT.DE": {
+  "name": "HOCHTIEF Aktiengesellschaft",
+  "short": "HOCHTIEF AG                   I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 353.3999938964844,
+  "lastDate": "2026-12-01"
+ },
+ "HSX.L": {
+  "name": "Hiscox Ltd",
+  "short": "HISCOX LTD ORD 6.5P (DI)",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 1952,
+  "lastDate": "2026-12-01"
+ },
+ "HTO.AT": {
+  "name": "Hellenic Telecommunications Organization S.A.",
+  "short": "OTE S.A.",
+  "currency": "EUR",
+  "exchange": "Athens",
+  "last": 18.489999771118164,
+  "lastDate": "2026-12-01"
+ },
+ "HSBA.L": {
+  "name": "HSBC Holdings plc",
+  "short": "HSBC HOLDINGS PLC ORD $0.50 (UK",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 1269.800048828125,
+  "lastDate": "2026-12-01"
+ },
+ "HUBN.SW": {
+  "name": "Huber+Suhner AG",
+  "short": "HUBER+SUHNER N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 158.39999389648438,
+  "lastDate": "2026-12-01"
+ },
+ "HUH1V.HE": {
+  "name": "Huhtamäki Oyj",
+  "short": "Huhtamäki Oyj",
+  "currency": "EUR",
+  "exchange": "Helsinki",
+  "last": 26.8799991607666,
+  "lastDate": "2026-12-01"
+ },
+ "HWDN.L": {
+  "name": "Howden Joinery Group Plc",
+  "short": "HOWDEN JOINERY GROUP PLC ORD 10",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 799,
+  "lastDate": "2026-12-01"
+ },
+ "IBE.MC": {
+  "name": "Iberdrola, S.A.",
+  "short": "ACCIONES IBERDROLA",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 23.559999465942383,
+  "lastDate": "2026-12-01"
+ },
+ "IAG.L": {
+  "name": "International Consolidated Airlines Group S.A.",
+  "short": "INTERNATIONAL CONSOLIDATED AIRL",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 448.1000061035156,
+  "lastDate": "2026-12-01"
+ },
+ "ICG.L": {
+  "name": "ICG plc",
+  "short": "ICG PLC ORD 26 1/4P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 1824,
+  "lastDate": "2026-12-01"
+ },
+ "IDR.MC": {
+  "name": "Indra Sistemas, S.A.",
+  "short": "INDRA SISTEMAS S.A., SERIE A",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 59.619998931884766,
+  "lastDate": "2026-12-01"
+ },
+ "IFCN.SW": {
+  "name": "INFICON Holding AG",
+  "short": "INFICON N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 151.8000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "IFX.DE": {
+  "name": "Infineon Technologies AG",
+  "short": "INFINEON TECHNOLOGIES AG      N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 45.040000915527344,
+  "lastDate": "2026-12-01"
+ },
+ "IG.MI": {
+  "name": "Italgas S.p.A.",
+  "short": "ITALGAS",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 9.173999786376953,
+  "lastDate": "2026-12-01"
+ },
+ "IHG.L": {
+  "name": "InterContinental Hotels Group PLC",
+  "short": "INTERCONTINENTAL HOTELS GROUP P",
+  "currency": "USD",
+  "exchange": "LSE",
+  "last": 177.64999389648438,
+  "lastDate": "2026-12-01"
+ },
+ "III.L": {
+  "name": "3i Group Ord",
+  "short": "3I GROUP PLC ORD 73 19/22P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 2709,
+  "lastDate": "2026-12-01"
+ },
+ "IMB.L": {
+  "name": "Imperial Brands PLC",
+  "short": "IMPERIAL BRANDS PLC ORD 10P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 3587,
+  "lastDate": "2026-12-01"
+ },
+ "IGG.L": {
+  "name": "IG Group Holdings plc",
+  "short": "IG GROUP HOLDINGS PLC ORD 0.005",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 964,
+  "lastDate": "2026-12-01"
+ },
+ "IMCD.AS": {
+  "name": "IMCD N.V.",
+  "short": "IMCD",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 108.05000305175781,
+  "lastDate": "2026-12-01"
+ },
+ "IMI.L": {
+  "name": "IMI plc",
+  "short": "IMI PLC ORD 28 4/7P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 2886,
+  "lastDate": "2026-12-01"
+ },
+ "INDT.ST": {
+  "name": "Indutrade AB (publ)",
+  "short": "Indutrade AB",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 268.20001220703125,
+  "lastDate": "2026-12-01"
+ },
+ "INDU-C.ST": {
+  "name": "AB Industrivärden (publ)",
+  "short": "Industrivärden, AB ser. C",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 521.7999877929688,
+  "lastDate": "2026-12-01"
+ },
+ "INCH.L": {
+  "name": "Inchcape plc",
+  "short": "INCHCAPE PLC ORD 10P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 682.5,
+  "lastDate": "2026-12-01"
+ },
+ "INF.L": {
+  "name": "Informa plc",
+  "short": "INFORMA PLC ORD 0.1P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 851.2000122070312,
+  "lastDate": "2026-12-01"
+ },
+ "ING.WA": {
+  "name": "ING Bank Slaski S.A.",
+  "short": "ING C.XWAR PLN",
+  "currency": "PLN",
+  "exchange": "Warsaw",
+  "last": 455.6000061035156,
+  "lastDate": "2026-12-01"
+ },
+ "INGA.AS": {
+  "name": "ING Groep N.V.",
+  "short": "ING GROEP N.V.",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 27.809999465942383,
+  "lastDate": "2026-12-01"
+ },
+ "INVE-B.ST": {
+  "name": "Investor AB (publ)",
+  "short": "Investor AB ser. B",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 417.45001220703125,
+  "lastDate": "2026-12-01"
+ },
+ "INVP.L": {
+  "name": "Investec Group",
+  "short": "INVESTEC PLC ORD GBP0.0002",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 574.5,
+  "lastDate": "2026-12-01"
+ },
+ "IP.MI": {
+  "name": "Interpump Group S.p.A.",
+  "short": "INTERPUMP GROUP",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 38.63999938964844,
+  "lastDate": "2026-12-01"
+ },
+ "IPN.PA": {
+  "name": "Ipsen S.A.",
+  "short": "IPSEN",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 171.3000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "ISS.CO": {
+  "name": "ISS A/S",
+  "short": "ISS A/S",
+  "currency": "DKK",
+  "exchange": "Copenhagen",
+  "last": 306.3999938964844,
+  "lastDate": "2026-12-01"
+ },
+ "ISP.MI": {
+  "name": "Intesa Sanpaolo S.p.A.",
+  "short": "INTESA SANPAOLO",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 5.7769999504089355,
+  "lastDate": "2026-12-01"
+ },
+ "ITV.L": {
+  "name": "ITV plc",
+  "short": "ITV PLC ORD 10P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 61.650001525878906,
+  "lastDate": "2026-12-01"
+ },
+ "ITRK.L": {
+  "name": "Intertek Group plc",
+  "short": "INTERTEK GROUP PLC ORD 1P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 5902.5,
+  "lastDate": "2026-12-01"
+ },
+ "ITX.MC": {
+  "name": "Industria de Diseño Textil, S.A.",
+  "short": "",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 57.439998626708984,
+  "lastDate": "2026-12-01"
+ },
+ "JMAT.L": {
+  "name": "Johnson Matthey Plc",
+  "short": "JOHNSON MATTHEY PLC ORD 147 143",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 2530.699951171875,
+  "lastDate": "2026-12-01"
+ },
+ "JMT.LS": {
+  "name": "Jerónimo Martins, SGPS, S.A.",
+  "short": "J.MARTINS,SGPS",
+  "currency": "EUR",
+  "exchange": "Lisbon",
+  "last": 19.540000915527344,
+  "lastDate": "2026-12-01"
+ },
+ "JYSK.CO": {
+  "name": "Jyske Bank A/S",
+  "short": "Jyske Bank A/S",
+  "currency": "DKK",
+  "exchange": "Copenhagen",
+  "last": 1071,
+  "lastDate": "2026-12-01"
+ },
+ "KBC.BR": {
+  "name": "KBC Group NV",
+  "short": "KBC",
+  "currency": "EUR",
+  "exchange": "Brussels",
+  "last": 110.9000015258789,
+  "lastDate": "2026-12-01"
+ },
+ "KBCA.BR": {
+  "name": "KBC Ancora SA",
+  "short": "KBC ANCORA ord",
+  "currency": "EUR",
+  "exchange": "Brussels",
+  "last": 90.30000305175781,
+  "lastDate": "2026-12-01"
+ },
+ "KBX.DE": {
+  "name": "Knorr-Bremse AG",
+  "short": "Knorr-Bremse AG               I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 97.1500015258789,
+  "lastDate": "2026-12-01"
+ },
+ "KCR.HE": {
+  "name": "Konecranes Plc",
+  "short": "Konecranes Plc",
+  "currency": "EUR",
+  "exchange": "Helsinki",
+  "last": 28.739999771118164,
+  "lastDate": "2026-12-01"
+ },
+ "KER.PA": {
+  "name": "Kering SA",
+  "short": "KERING",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 171.75999450683594,
+  "lastDate": "2026-12-01"
+ },
+ "KESKOB.HE": {
+  "name": "Kesko Oyj",
+  "short": "Kesko Corporation B",
+  "currency": "EUR",
+  "exchange": "Helsinki",
+  "last": 25.079999923706055,
+  "lastDate": "2026-12-01"
+ },
+ "KGH.WA": {
+  "name": "KGHM Polska Miedz S.A.",
+  "short": "KGH C.XWAR PLN",
+  "currency": "PLN",
+  "exchange": "Warsaw",
+  "last": 257.8500061035156,
+  "lastDate": "2026-12-01"
+ },
+ "KGF.L": {
+  "name": "Kingfisher plc",
+  "short": "KINGFISHER PLC ORD 15 5/7P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 366,
+  "lastDate": "2026-12-01"
+ },
+ "KGX.DE": {
+  "name": "KION GROUP AG",
+  "short": "KION GROUP AG                 I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 30.610000610351562,
+  "lastDate": "2026-12-01"
+ },
+ "KNEBV.HE": {
+  "name": "KONE Oyj",
+  "short": "KONE Corporation",
+  "currency": "EUR",
+  "exchange": "Helsinki",
+  "last": 59.619998931884766,
+  "lastDate": "2026-12-01"
+ },
+ "KNIN.SW": {
+  "name": "Kuehne + Nagel International AG",
+  "short": "KUEHNE+NAGEL INT N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 221.60000610351562,
+  "lastDate": "2026-12-01"
+ },
+ "KOG.OL": {
+  "name": "Kongsberg Gruppen ASA",
+  "short": "KONGSBERG GRUPPEN",
+  "currency": "NOK",
+  "exchange": "Oslo",
+  "last": 364.29998779296875,
+  "lastDate": "2026-12-01"
+ },
+ "KPN.AS": {
+  "name": "Koninklijke KPN N.V.",
+  "short": "KPN KON",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 4.355999946594238,
+  "lastDate": "2026-12-01"
+ },
+ "KRX.IR": {
+  "name": "Kingspan Group plc",
+  "short": "KINGSPAN GROUP PLC",
+  "currency": "EUR",
+  "exchange": "Irish",
+  "last": 90.3499984741211,
+  "lastDate": "2026-12-01"
+ },
+ "KRZ.IR": {
+  "name": "Kerry Group plc",
+  "short": "KERRY GROUP PLC",
+  "currency": "EUR",
+  "exchange": "Irish",
+  "last": 104.0999984741211,
+  "lastDate": "2026-12-01"
+ },
+ "KTY.WA": {
+  "name": "Grupa Kety S.A.",
+  "short": "KTY C.XWAR PLN",
+  "currency": "PLN",
+  "exchange": "Warsaw",
+  "last": 1288,
+  "lastDate": "2026-12-01"
+ },
+ "LAGR-B.ST": {
+  "name": "Lagercrantz Group AB (publ)",
+  "short": "Lagercrantz Group AB ser B",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 237.39999389648438,
+  "lastDate": "2026-12-01"
+ },
+ "LAND.L": {
+  "name": "Land Securities Group Plc",
+  "short": "LAND SECURITIES GROUP PLC ORD 1",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 682,
+  "lastDate": "2026-12-01"
+ },
+ "LATO-B.ST": {
+  "name": "Investment AB Latour (publ)",
+  "short": "Latour, Investmentab. ser. B",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 216.8000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "LDO.MI": {
+  "name": "Leonardo S.p.a.",
+  "short": "LEONARDO",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 52.470001220703125,
+  "lastDate": "2026-12-01"
+ },
+ "LEG.DE": {
+  "name": "LEG Immobilien SE",
+  "short": "LEG Immobilien SE             N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 53.04999923706055,
+  "lastDate": "2026-12-01"
+ },
+ "LGEN.L": {
+  "name": "Legal & General Group Plc",
+  "short": "LEGAL & GENERAL GROUP PLC ORD 2",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 300.1000061035156,
+  "lastDate": "2026-12-01"
+ },
+ "LI.PA": {
+  "name": "Klépierre SA",
+  "short": "KLEPIERRE",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 38.119998931884766,
+  "lastDate": "2026-12-01"
+ },
+ "LIFCO-B.ST": {
+  "name": "Lifco AB (publ)",
+  "short": "Lifco AB ser.B",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 283.3999938964844,
+  "lastDate": "2026-12-01"
+ },
+ "LHA.DE": {
+  "name": "Deutsche Lufthansa AG",
+  "short": "DEUTSCHE LUFTHANSA AG         V",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 8.562000274658203,
+  "lastDate": "2026-12-01"
+ },
+ "LISP.SW": {
+  "name": "Chocoladefabriken Lindt & Sprüngli AG",
+  "short": "LINDT PS",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 8020,
+  "lastDate": "2026-12-01"
+ },
+ "LMP.L": {
+  "name": "LondonMetric Property Plc",
+  "short": "LONDONMETRIC PROPERTY PLC ORD 1",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 184.6999969482422,
+  "lastDate": "2026-12-01"
+ },
+ "LLOY.L": {
+  "name": "Lloyds Banking Group plc",
+  "short": "LLOYDS BANKING GROUP PLC ORD 10",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 95.69999694824219,
+  "lastDate": "2026-12-01"
+ },
+ "LOGN.SW": {
+  "name": "Logitech International S.A.",
+  "short": "LOGITECH N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 81.80000305175781,
+  "lastDate": "2026-12-01"
+ },
+ "LONN.SW": {
+  "name": "Lonza Group AG",
+  "short": "LONZA N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 667.4000244140625,
+  "lastDate": "2026-12-01"
+ },
+ "LOOMIS.ST": {
+  "name": "Loomis AB (publ)",
+  "short": "Loomis AB",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 556.5,
+  "lastDate": "2026-12-01"
+ },
+ "LOTB.BR": {
+  "name": "Lotus Bakeries NV",
+  "short": "LOTUS BAKERIES",
+  "currency": "EUR",
+  "exchange": "Brussels",
+  "last": 14160,
+  "lastDate": "2026-12-01"
+ },
+ "LPP.WA": {
+  "name": "LPP SA",
+  "short": "LPP C.XWAR PLN",
+  "currency": "PLN",
+  "exchange": "Warsaw",
+  "last": 28180,
+  "lastDate": "2026-12-01"
+ },
+ "LR.PA": {
+  "name": "Legrand SA",
+  "short": "LEGRAND",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 127.80000305175781,
+  "lastDate": "2026-12-01"
+ },
+ "LSEG.L": {
+  "name": "London Stock Exchange Group plc",
+  "short": "LONDON STOCK EXCHANGE GROUP PLC",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 10520,
+  "lastDate": "2026-12-01"
+ },
+ "LTMC.MI": {
+  "name": "Lottomatica Group S.p.A.",
+  "short": "LOTTOMATICA GROUP",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 27.18000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "LUND-B.ST": {
+  "name": "L E Lundbergföretagen AB (publ)",
+  "short": "Lundbergföretagen AB, L E ser.",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 577,
+  "lastDate": "2026-12-01"
+ },
+ "MANTA.HE": {
+  "name": "Mandatum Oyj",
+  "short": "Mandatum Oyj",
+  "currency": "EUR",
+  "exchange": "Helsinki",
+  "last": 5.965000152587891,
+  "lastDate": "2026-12-01"
+ },
+ "MAERSK-B.CO": {
+  "name": "A.P. Møller - Mærsk A/S",
+  "short": "A.P. Møller - Mærsk B A/S",
+  "currency": "DKK",
+  "exchange": "Copenhagen",
+  "last": 20300,
+  "lastDate": "2026-12-01"
+ },
+ "MAP.MC": {
+  "name": "Mapfre, S.A.",
+  "short": "MAPFRE, S.A.",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 4.0920000076293945,
+  "lastDate": "2026-12-01"
+ },
+ "MBG.DE": {
+  "name": "Mercedes-Benz Group AG",
+  "short": "Mercedes-Benz Group AG        N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 38.59000015258789,
+  "lastDate": "2026-12-01"
+ },
+ "MBK.WA": {
+  "name": "mBank S.A.",
+  "short": "MBK C.XWAR PLN",
+  "currency": "PLN",
+  "exchange": "Warsaw",
+  "last": 1647.5,
+  "lastDate": "2026-12-01"
+ },
+ "MC.PA": {
+  "name": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
+  "short": "LVMH",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 391.8999938964844,
+  "lastDate": "2026-12-01"
+ },
+ "METSO.HE": {
+  "name": "Metso Oyj",
+  "short": "Metso Oyj",
+  "currency": "EUR",
+  "exchange": "Helsinki",
+  "last": 15.470000267028809,
+  "lastDate": "2026-12-01"
+ },
+ "MIL.WA": {
+  "name": "Bank Millennium S.A.",
+  "short": "MIL C.XWAR PLN",
+  "currency": "PLN",
+  "exchange": "Warsaw",
+  "last": 22.56999969482422,
+  "lastDate": "2026-12-01"
+ },
+ "MICC.AS": {
+  "name": "The Magnum Ice Cream Company N.V.",
+  "short": "THE MAGNUM ICE CREAM COMPANY N.",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 17.643999099731445,
+  "lastDate": "2026-12-01"
+ },
+ "MKS.L": {
+  "name": "Marks and Spencer Group plc",
+  "short": "MARKS AND SPENCER GROUP PLC ORD",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 436.7699890136719,
+  "lastDate": "2026-12-01"
+ },
+ "ML.PA": {
+  "name": "Compagnie Générale des Établissements Michelin Société en commandite par actions",
+  "short": "MICHELIN",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 31.110000610351562,
+  "lastDate": "2026-12-01"
+ },
+ "MNDI.L": {
+  "name": "Mondi plc",
+  "short": "MONDI PLC ORD EUR 0.22",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 777.7999877929688,
+  "lastDate": "2026-12-01"
+ },
+ "MNG.L": {
+  "name": "M&G plc",
+  "short": "M&G PLC",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 321.3999938964844,
+  "lastDate": "2026-12-01"
+ },
+ "MOBN.SW": {
+  "name": "Mobimo Holding AG",
+  "short": "MOBIMO N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 342,
+  "lastDate": "2026-12-01"
+ },
+ "MOH.AT": {
+  "name": "Motor Oil (Hellas) Corinth Refineries S.A.",
+  "short": "MOTOR OIL S.A.",
+  "currency": "EUR",
+  "exchange": "Athens",
+  "last": 57.650001525878906,
+  "lastDate": "2026-12-01"
+ },
+ "MONC.MI": {
+  "name": "Moncler S.p.A.",
+  "short": "MONCLER",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 39.11000061035156,
+  "lastDate": "2026-12-01"
+ },
+ "MOWI.OL": {
+  "name": "Mowi ASA",
+  "short": "MOWI",
+  "currency": "NOK",
+  "exchange": "Oslo",
+  "last": 223.8000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "MRK.DE": {
+  "name": "Merck KGaA",
+  "short": "MERCK KGAA                    I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 151.25,
+  "lastDate": "2026-12-01"
+ },
+ "MRL.MC": {
+  "name": "MERLIN Properties SOCIMI, S.A.",
+  "short": "MERLIN PROPERTIES SOCIMI, S.A.",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 11.859999656677246,
+  "lastDate": "2026-12-01"
+ },
+ "MRO.L": {
+  "name": "Melrose Industries PLC",
+  "short": "MELROSE INDUSTRIES PLC ORD GBP0",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 500.3999938964844,
+  "lastDate": "2026-12-01"
+ },
+ "MTLN.AT": {
+  "name": "Metlen Energy & Metals PLC",
+  "short": "METLEN ENERGY & METALS PLC",
+  "currency": "EUR",
+  "exchange": "Athens",
+  "last": 43.2400016784668,
+  "lastDate": "2026-12-01"
+ },
+ "MT.AS": {
+  "name": "ArcelorMittal S.A.",
+  "short": "ARCELORMITTAL SA",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 56,
+  "lastDate": "2026-12-01"
+ },
+ "MTX.DE": {
+  "name": "MTU Aero Engines AG",
+  "short": "MTU Aero Engines AG           N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 342.29998779296875,
+  "lastDate": "2026-12-01"
+ },
+ "MTO.L": {
+  "name": "Mitie Group plc",
+  "short": "MITIE GROUP PLC ORD 2.5P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 209.1999969482422,
+  "lastDate": "2026-12-01"
+ },
+ "MUV2.DE": {
+  "name": "Münchener Rückversicherungs-Gesellschaft Aktiengesellschaft in München",
+  "short": "MUENCHENER RUECKVERS.-GES. AG N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 586,
+  "lastDate": "2026-12-01"
+ },
+ "MYCR.ST": {
+  "name": "Mycronic AB (publ)",
+  "short": "Mycronic AB",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 299.6000061035156,
+  "lastDate": "2026-12-01"
+ },
+ "NDA.DE": {
+  "name": "Aurubis AG",
+  "short": "Aurubis AG                    I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 118.19999694824219,
+  "lastDate": "2026-12-01"
+ },
+ "NDA-FI.HE": {
+  "name": "Nordea Bank Abp",
+  "short": "Nordea Bank Abp",
+  "currency": "EUR",
+  "exchange": "Helsinki",
+  "last": 16.209999084472656,
+  "lastDate": "2026-12-01"
+ },
+ "NDX1.DE": {
+  "name": "Nordex SE",
+  "short": "Nordex SE                     I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 37.34000015258789,
+  "lastDate": "2026-12-01"
+ },
+ "NEM.DE": {
+  "name": "Nemetschek SE",
+  "short": "Nemetschek SE                 I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 53.849998474121094,
+  "lastDate": "2026-12-01"
+ },
+ "NESTE.HE": {
+  "name": "Neste Oyj",
+  "short": "Neste Corporation",
+  "currency": "EUR",
+  "exchange": "Helsinki",
+  "last": 24.75,
+  "lastDate": "2026-12-01"
+ },
+ "NEX.PA": {
+  "name": "Nexans S.A.",
+  "short": "NEXANS",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 122.5999984741211,
+  "lastDate": "2026-12-01"
+ },
+ "NESN.SW": {
+  "name": "Nestlé S.A.",
+  "short": "NESTLE N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 85.8499984741211,
+  "lastDate": "2026-12-01"
+ },
+ "NEXI.MI": {
+  "name": "Nexi S.p.A.",
+  "short": "NEXI",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 4.52400016784668,
+  "lastDate": "2026-12-01"
+ },
+ "NG.L": {
+  "name": "National Grid plc",
+  "short": "NATIONAL GRID PLC ORD 12 204/47",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 1249.5,
+  "lastDate": "2026-12-01"
+ },
+ "NIBE-B.ST": {
+  "name": "NIBE Industrier AB (publ)",
+  "short": "NIBE Industrier AB ser. B",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 45.81999969482422,
+  "lastDate": "2026-12-01"
+ },
+ "NHY.OL": {
+  "name": "Norsk Hydro ASA",
+  "short": "NORSK HYDRO",
+  "currency": "NOK",
+  "exchange": "Oslo",
+  "last": 67.5199966430664,
+  "lastDate": "2026-12-01"
+ },
+ "NKT.CO": {
+  "name": "NKT A/S",
+  "short": "NKT A/S",
+  "currency": "DKK",
+  "exchange": "Copenhagen",
+  "last": 785,
+  "lastDate": "2026-12-01"
+ },
+ "NN.AS": {
+  "name": "NN Group N.V.",
+  "short": "NN GROUP",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 81.33999633789062,
+  "lastDate": "2026-12-01"
+ },
+ "NOD.OL": {
+  "name": "Nordic Semiconductor ASA",
+  "short": "NORDIC SEMICONDUCTOR",
+  "currency": "NOK",
+  "exchange": "Oslo",
+  "last": 176.1999969482422,
+  "lastDate": "2026-12-01"
+ },
+ "NOVN.SW": {
+  "name": "Novartis AG",
+  "short": "NOVARTIS N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 125.77999877929688,
+  "lastDate": "2026-12-01"
+ },
+ "NOKIA.HE": {
+  "name": "Nokia Oyj",
+  "short": "Nokia Corporation",
+  "currency": "EUR",
+  "exchange": "Helsinki",
+  "last": 7.420000076293945,
+  "lastDate": "2026-12-01"
+ },
+ "NOVO-B.CO": {
+  "name": "Novo Nordisk A/S",
+  "short": "Novo Nordisk B A/S",
+  "currency": "DKK",
+  "exchange": "Copenhagen",
+  "last": 280.6000061035156,
+  "lastDate": "2026-12-01"
+ },
+ "NSIS-B.CO": {
+  "name": "Novozymes A/S",
+  "short": "Novonesis (Novozymes A/S) B",
+  "currency": "DKK",
+  "exchange": "Copenhagen",
+  "last": 447.8999938964844,
+  "lastDate": "2026-12-01"
+ },
+ "NTGY.MC": {
+  "name": "Naturgy Energy Group, S.A.",
+  "short": "NATURGY ENERGY GROUP, S.A.",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 31.059999465942383,
+  "lastDate": "2026-12-01"
+ },
+ "NWG.L": {
+  "name": "NatWest Group plc",
+  "short": "NATWEST GROUP PLC ORD 107.69P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 593.3189697265625,
+  "lastDate": "2026-12-01"
+ },
+ "OCTV-SDB.ST": {
+  "name": "Octave Intelligence plc",
+  "short": "Octave Intelligence Plc SDB",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 225.1999969482422,
+  "lastDate": "2026-12-01"
+ },
+ "NXT.L": {
+  "name": "NEXT plc",
+  "short": "NEXT PLC ORD 10P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 15750,
+  "lastDate": "2026-12-01"
+ },
+ "OMV.VI": {
+  "name": "OMV Aktiengesellschaft",
+  "short": "OMV AG",
+  "currency": "EUR",
+  "exchange": "Vienna",
+  "last": 69.69999694824219,
+  "lastDate": "2026-12-01"
+ },
+ "OR.PA": {
+  "name": "L'Oréal S.A.",
+  "short": "L'OREAL",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 445.1000061035156,
+  "lastDate": "2026-12-01"
+ },
+ "ORA.PA": {
+  "name": "Orange S.A.",
+  "short": "ORANGE",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 15.029999732971191,
+  "lastDate": "2026-12-01"
+ },
+ "ORK.OL": {
+  "name": "Orkla ASA",
+  "short": "ORKLA",
+  "currency": "NOK",
+  "exchange": "Oslo",
+  "last": 104.30000305175781,
+  "lastDate": "2026-12-01"
+ },
+ "ORNBV.HE": {
+  "name": "Orion Oyj",
+  "short": "Orion Corporation B",
+  "currency": "EUR",
+  "exchange": "Helsinki",
+  "last": 99.94999694824219,
+  "lastDate": "2026-12-01"
+ },
+ "ORSTED.CO": {
+  "name": "Ørsted A/S",
+  "short": "Ørsted A/S",
+  "currency": "DKK",
+  "exchange": "Copenhagen",
+  "last": 140.60000610351562,
+  "lastDate": "2026-12-01"
+ },
+ "P911.DE": {
+  "name": "Dr. Ing. h.c. F. Porsche AG",
+  "short": "Dr. Ing. h.c. F. Porsche AG   I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 45.209999084472656,
+  "lastDate": "2026-12-01"
+ },
+ "PAF.L": {
+  "name": "Pan African Resources PLC",
+  "short": "PAN AFRICAN RESOURCES PLC ORD 1",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 100.93379974365234,
+  "lastDate": "2026-12-01"
+ },
+ "PAH3.DE": {
+  "name": "Porsche Automobil Holding SE",
+  "short": "Porsche Automobil Holding SE  I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 24.18000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "PEO.WA": {
+  "name": "Bank Polska Kasa Opieki S.A.",
+  "short": "PEO C.XWAR PLN",
+  "currency": "PLN",
+  "exchange": "Warsaw",
+  "last": 253.8000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "PGHN.SW": {
+  "name": "Partners Group Holding AG",
+  "short": "PARTNERS GROUP N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 650.4000244140625,
+  "lastDate": "2026-12-01"
+ },
+ "PHIA.AS": {
+  "name": "Koninklijke Philips N.V.",
+  "short": "KON.PHILIPS N.V.",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 26.899999618530273,
+  "lastDate": "2026-12-01"
+ },
+ "PIRC.MI": {
+  "name": "Pirelli & C. S.p.A.",
+  "short": "PIRELLI & C",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 6.320000171661377,
+  "lastDate": "2026-12-01"
+ },
+ "PHP.L": {
+  "name": "Primary Health Properties Plc",
+  "short": "PRIMARY HEALTH PROPERTIES PLC O",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 97.19999694824219,
+  "lastDate": "2026-12-01"
+ },
+ "PKN.WA": {
+  "name": "Orlen S.A.",
+  "short": "PKN C.XWAR PLN",
+  "currency": "PLN",
+  "exchange": "Warsaw",
+  "last": 125.23999786376953,
+  "lastDate": "2026-12-01"
+ },
+ "PLUS.L": {
+  "name": "Plus500 Ltd.",
+  "short": "PLUS500 LTD ORD ILS0.01 (DI)",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 3414,
+  "lastDate": "2026-12-01"
+ },
+ "PNDORA.CO": {
+  "name": "Pandora A/S",
+  "short": "Pandora A/S",
+  "currency": "DKK",
+  "exchange": "Copenhagen",
+  "last": 935,
+  "lastDate": "2026-12-01"
+ },
+ "PKO.WA": {
+  "name": "Powszechna Kasa Oszczednosci Bank Polski Spólka Akcyjna",
+  "short": "PKO C.XWAR PLN",
+  "currency": "PLN",
+  "exchange": "Warsaw",
+  "last": 113.91999816894531,
+  "lastDate": "2026-12-01"
+ },
+ "PNN.L": {
+  "name": "Pennon Group Plc",
+  "short": "PENNON GROUP PLC ORD 61 1/20P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 348.6000061035156,
+  "lastDate": "2026-12-01"
+ },
+ "PPC.AT": {
+  "name": "Public Power Corporation S.A.",
+  "short": "P.P.C. S.A.",
+  "currency": "EUR",
+  "exchange": "Athens",
+  "last": 22.6200008392334,
+  "lastDate": "2026-12-01"
+ },
+ "PRU.L": {
+  "name": "Prudential plc",
+  "short": "PRUDENTIAL PLC ORD 5P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 965.5999755859375,
+  "lastDate": "2026-12-01"
+ },
+ "PRX.AS": {
+  "name": "Prosus N.V.",
+  "short": "PROSUS",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 30.979999542236328,
+  "lastDate": "2026-12-01"
+ },
+ "PRY.MI": {
+  "name": "Prysmian S.p.A.",
+  "short": "PRYSMIAN",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 107.75,
+  "lastDate": "2026-12-01"
+ },
+ "PSN.L": {
+  "name": "Persimmon Plc",
+  "short": "PERSIMMON PLC ORD 10P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 1215,
+  "lastDate": "2026-12-01"
+ },
+ "PSPN.SW": {
+  "name": "PSP Swiss Property AG",
+  "short": "PSP N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 148,
+  "lastDate": "2026-12-01"
+ },
+ "PSON.L": {
+  "name": "Pearson plc",
+  "short": "PEARSON PLC ORD 25P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 1278.5,
+  "lastDate": "2026-12-01"
+ },
+ "PUIG.MC": {
+  "name": "Puig Brands, S.A.",
+  "short": "PUIG BRANDS, S.A. CLASE B",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 22.15999984741211,
+  "lastDate": "2026-12-01"
+ },
+ "PST.MI": {
+  "name": "Poste Italiane S.p.A.",
+  "short": "POSTE ITALIANE",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 24.530000686645508,
+  "lastDate": "2026-12-01"
+ },
+ "PUB.PA": {
+  "name": "Publicis Groupe S.A.",
+  "short": "PUBLICIS GROUPE SA",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 101.05000305175781,
+  "lastDate": "2026-12-01"
+ },
+ "PUM.DE": {
+  "name": "PUMA SE",
+  "short": "PUMA SE                       I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 22.850000381469727,
+  "lastDate": "2026-12-01"
+ },
+ "QIA.DE": {
+  "name": "Qiagen N.V.",
+  "short": "Qiagen N.V.                   A",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 45.19499969482422,
+  "lastDate": "2026-12-01"
+ },
+ "PZU.WA": {
+  "name": "Powszechny Zaklad Ubezpieczen SA",
+  "short": "PZU C.XWAR PLN",
+  "currency": "PLN",
+  "exchange": "Warsaw",
+  "last": 69.77999877929688,
+  "lastDate": "2026-12-01"
+ },
+ "QLT.L": {
+  "name": "Quilter plc",
+  "short": "QUILTER PLC ORD 8 1/6P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 189.6999969482422,
+  "lastDate": "2026-12-01"
+ },
+ "QQ.L": {
+  "name": "QinetiQ Group plc",
+  "short": "QINETIQ GROUP PLC ORD 1P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 479.6000061035156,
+  "lastDate": "2026-12-01"
+ },
+ "R3NK.DE": {
+  "name": "RENK Group AG",
+  "short": "RENK Group AG                 I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 34.78499984741211,
+  "lastDate": "2026-12-01"
+ },
+ "RACE.MI": {
+  "name": "Ferrari N.V.",
+  "short": "FERRARI",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 368,
+  "lastDate": "2026-12-01"
+ },
+ "RBI.VI": {
+  "name": "Raiffeisen Bank International AG",
+  "short": "Raiffeisen Bank Internat. AG",
+  "currency": "EUR",
+  "exchange": "Vienna",
+  "last": 59.150001525878906,
+  "lastDate": "2026-12-01"
+ },
+ "RAND.AS": {
+  "name": "Randstad N.V.",
+  "short": "Randstad N.V.",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 41.33000183105469,
+  "lastDate": "2026-12-01"
+ },
+ "RBREW.CO": {
+  "name": "Royal Unibrew A/S",
+  "short": "Royal UNIBREW A/S",
+  "currency": "DKK",
+  "exchange": "Copenhagen",
+  "last": 479,
+  "lastDate": "2026-12-01"
+ },
+ "RED.MC": {
+  "name": "Redeia Corporación, S.A.",
+  "short": "REDEIA CORPORACION, S.A.",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 16.93000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "REL.L": {
+  "name": "RELX PLC",
+  "short": "RELX PLC ORD 14 51/116P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 3048,
+  "lastDate": "2026-12-01"
+ },
+ "REP.MC": {
+  "name": "Repsol, S.A.",
+  "short": "REPSOL,  S.A.",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 28.790000915527344,
+  "lastDate": "2026-12-01"
+ },
+ "REY.MI": {
+  "name": "Reply S.p.A.",
+  "short": "REPLY",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 130.8000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "RAA.DE": {
+  "name": "RATIONAL Aktiengesellschaft",
+  "short": "RATIONAL AG                   I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 612.5,
+  "lastDate": "2026-12-01"
+ },
+ "RHM.DE": {
+  "name": "Rheinmetall AG",
+  "short": "RHEINMETALL AG                I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 770.0999755859375,
+  "lastDate": "2026-12-01"
+ },
+ "RI.PA": {
+  "name": "Pernod Ricard SA",
+  "short": "PERNOD RICARD",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 68.83999633789062,
+  "lastDate": "2026-12-01"
+ },
+ "RILBA.CO": {
+  "name": "Ringkjøbing Landbobank A/S",
+  "short": "Ringkjøbing Landbobank A/S",
+  "currency": "DKK",
+  "exchange": "Copenhagen",
+  "last": 1760,
+  "lastDate": "2026-12-01"
+ },
+ "RIO.L": {
+  "name": "Rio Tinto Group",
+  "short": "RIO TINTO PLC ORD 10P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 5985,
+  "lastDate": "2026-12-01"
+ },
+ "RKT.L": {
+  "name": "Reckitt Benckiser Group plc",
+  "short": "RECKITT BENCKISER GROUP PLC ORD",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 5736,
+  "lastDate": "2026-12-01"
+ },
+ "RMS.PA": {
+  "name": "Hermès International Société en commandite par actions",
+  "short": "HERMES INTL",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 1253,
+  "lastDate": "2026-12-01"
+ },
+ "RMV.L": {
+  "name": "Rightmove plc",
+  "short": "RIGHTMOVE PLC ORD 0.1P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 528,
+  "lastDate": "2026-12-01"
+ },
+ "RNO.PA": {
+  "name": "Renault SA",
+  "short": "RENAULT",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 28.670000076293945,
+  "lastDate": "2026-12-01"
+ },
+ "ROCK-B.CO": {
+  "name": "Rockwool A/S",
+  "short": "Rockwool A/S ser. B",
+  "currency": "DKK",
+  "exchange": "Copenhagen",
+  "last": 170.5,
+  "lastDate": "2026-12-01"
+ },
+ "ROP.SW": {
+  "name": "Roche Holding AG",
+  "short": "ROCHE PS",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 399.20001220703125,
+  "lastDate": "2026-12-01"
+ },
+ "ROSE.L": {
+  "name": "Rosebank Industries plc",
+  "short": "ROSEBANK INDUSTRIES PLC ORD NPV",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 325.3559875488281,
+  "lastDate": "2026-12-01"
+ },
+ "ROR.L": {
+  "name": "Rotork plc",
+  "short": "ROTORK PLC ORD 0.5P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 495,
+  "lastDate": "2026-12-01"
+ },
+ "RR.L": {
+  "name": "Rolls-Royce Holdings plc",
+  "short": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 1332.199951171875,
+  "lastDate": "2026-12-01"
+ },
+ "RTO.L": {
+  "name": "Rentokil Initial plc",
+  "short": "RENTOKIL INITIAL PLC ORD 1P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 379.3999938964844,
+  "lastDate": "2026-12-01"
+ },
+ "RUI.PA": {
+  "name": "Rubis",
+  "short": "RUBIS",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 35.599998474121094,
+  "lastDate": "2026-12-01"
+ },
+ "RS1.L": {
+  "name": "RS Group plc",
+  "short": "RS GROUP PLC ORD 10P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 773.5,
+  "lastDate": "2026-12-01"
+ },
+ "RWE.DE": {
+  "name": "RWE Aktiengesellschaft",
+  "short": "RWE AG                        I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 59.220001220703125,
+  "lastDate": "2026-12-01"
+ },
+ "RXL.PA": {
+  "name": "Rexel S.A.",
+  "short": "REXEL",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 33.68000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "RYA.IR": {
+  "name": "Ryanair Holdings plc",
+  "short": "RYANAIR HOLDINGS PLC",
+  "currency": "EUR",
+  "exchange": "Irish",
+  "last": 25.139999389648438,
+  "lastDate": "2026-12-01"
+ },
+ "SAB.MC": {
+  "name": "Banco de Sabadell, S.A.",
+  "short": "BANCO DE SABADELL",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 3.5869998931884766,
+  "lastDate": "2026-12-01"
+ },
+ "SAAB-B.ST": {
+  "name": "Saab AB (publ)",
+  "short": "SAAB AB ser. B",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 642.5999755859375,
+  "lastDate": "2026-12-01"
+ },
+ "SAGA-B.ST": {
+  "name": "AB Sagax (publ)",
+  "short": "Sagax AB B",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 192.8000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "SAF.PA": {
+  "name": "Safran SA",
+  "short": "SAFRAN",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 305.6000061035156,
+  "lastDate": "2026-12-01"
+ },
+ "SALM.OL": {
+  "name": "SalMar ASA",
+  "short": "SALMAR",
+  "currency": "NOK",
+  "exchange": "Oslo",
+  "last": 568.5,
+  "lastDate": "2026-12-01"
+ },
+ "SAMPO.HE": {
+  "name": "Sampo Oyj",
+  "short": "Sampo Plc A",
+  "currency": "EUR",
+  "exchange": "Helsinki",
+  "last": 10.100000381469727,
+  "lastDate": "2026-12-01"
+ },
+ "SAN.MC": {
+  "name": "Banco Santander, S.A.",
+  "short": "BANCO SANTANDER S.A.",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 10.95199966430664,
+  "lastDate": "2026-12-01"
+ },
+ "SAND.ST": {
+  "name": "Sandvik AB (publ)",
+  "short": "Sandvik AB",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 341,
+  "lastDate": "2026-12-01"
+ },
+ "SAN.PA": {
+  "name": "Sanofi",
+  "short": "SANOFI",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 98.63999938964844,
+  "lastDate": "2026-12-01"
+ },
+ "SAP.DE": {
+  "name": "SAP SE",
+  "short": "SAP SE                        I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 190.22000122070312,
+  "lastDate": "2026-12-01"
+ },
+ "SAVE.ST": {
+  "name": "Nordnet AB (publ)",
+  "short": "Nordnet AB",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 364.20001220703125,
+  "lastDate": "2026-12-01"
+ },
+ "SB1NO.OL": {
+  "name": "SpareBank 1 Sør-Norge ASA",
+  "short": "",
+  "currency": "NOK",
+  "exchange": "Oslo",
+  "last": 233,
+  "lastDate": "2026-12-01"
+ },
+ "SBMO.AS": {
+  "name": "SBM Offshore N.V.",
+  "short": "SBM OFFSHORE",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 36.84000015258789,
+  "lastDate": "2026-12-01"
+ },
+ "SBNOR.OL": {
+  "name": "Sparebanken Norge",
+  "short": "SPAREBANKEN NORGE",
+  "currency": "NOK",
+  "exchange": "Oslo",
+  "last": 202.89999389648438,
+  "lastDate": "2026-12-01"
+ },
+ "SBRY.L": {
+  "name": "J Sainsbury plc",
+  "short": "SAINSBURY (J) PLC ORD 28 4/7P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 335.5,
+  "lastDate": "2026-12-01"
+ },
+ "SCHP.SW": {
+  "name": "Schindler Holding AG",
+  "short": "SCHINDLER PS",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 295,
+  "lastDate": "2026-12-01"
+ },
+ "SCA-B.ST": {
+  "name": "Svenska Cellulosa Aktiebolaget SCA (publ)",
+  "short": "Svenska Cellulosa AB SCA ser. B",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 112,
+  "lastDate": "2026-12-01"
+ },
+ "SCMN.SW": {
+  "name": "Swisscom AG",
+  "short": "SWISSCOM N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 686.5,
+  "lastDate": "2026-12-01"
+ },
+ "SCR.PA": {
+  "name": "SCOR SE",
+  "short": "SCOR SE",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 36.2400016784668,
+  "lastDate": "2026-12-01"
+ },
+ "SCT.L": {
+  "name": "Softcat plc",
+  "short": "SOFTCAT PLC",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 1553,
+  "lastDate": "2026-12-01"
+ },
+ "SCYR.MC": {
+  "name": "Sacyr, S.A.",
+  "short": "SACYR, S.A.",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 4.260000228881836,
+  "lastDate": "2026-12-01"
+ },
+ "SDLF.L": {
+  "name": "Standard Life plc",
+  "short": "STANDARD LIFE PLC ORD 10P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 866,
+  "lastDate": "2026-12-01"
+ },
+ "SDF.DE": {
+  "name": "K+S Aktiengesellschaft",
+  "short": "K+S Aktiengesellschaft        N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 12.15999984741211,
+  "lastDate": "2026-12-01"
+ },
+ "SDZ.SW": {
+  "name": "Sandoz Group AG",
+  "short": "SANDOZ GROUP N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 81.72000122070312,
+  "lastDate": "2026-12-01"
+ },
+ "SEB-A.ST": {
+  "name": "Skandinaviska Enskilda Banken AB (publ)",
+  "short": "Skandinaviska Enskilda Banken s",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 212.8000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "SECT-B.ST": {
+  "name": "Sectra AB (publ)",
+  "short": "SECTRA AB ser B",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 403.6000061035156,
+  "lastDate": "2026-12-01"
+ },
+ "SFSN.SW": {
+  "name": "SFS Group AG",
+  "short": "SFS GROUP N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 145.8000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "SECU-B.ST": {
+  "name": "Securitas AB (publ)",
+  "short": "Securitas AB ser. B",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 164.39999389648438,
+  "lastDate": "2026-12-01"
+ },
+ "SFZN.SW": {
+  "name": "Siegfried Holding AG",
+  "short": "SIEGFRIED N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 67.55000305175781,
+  "lastDate": "2026-12-01"
+ },
+ "SGO.PA": {
+  "name": "Compagnie de Saint-Gobain S.A.",
+  "short": "SAINT GOBAIN",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 73.19999694824219,
+  "lastDate": "2026-12-01"
+ },
+ "SGRO.L": {
+  "name": "SEGRO Plc",
+  "short": "SEGRO PLC ORD 10P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 915.5999755859375,
+  "lastDate": "2026-12-01"
+ },
+ "SGE.L": {
+  "name": "The Sage Group plc",
+  "short": "THE SAGE GROUP PLC ORD 1 4/77P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 1150,
+  "lastDate": "2026-12-01"
+ },
+ "SHB-A.ST": {
+  "name": "Svenska Handelsbanken AB (publ)",
+  "short": "Svenska Handelsbanken ser. A",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 161.3000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "SHC.L": {
+  "name": "Shaftesbury Capital PLC",
+  "short": "SHAFTESBURY CAPITAL PLC ORD 25P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 148.6999969482422,
+  "lastDate": "2026-12-01"
+ },
+ "SGSN.SW": {
+  "name": "SGS SA",
+  "short": "SGS N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 102.75,
+  "lastDate": "2026-12-01"
+ },
+ "SHELL.AS": {
+  "name": "Shell plc",
+  "short": "SHELL PLC",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 44.584999084472656,
+  "lastDate": "2026-12-01"
+ },
+ "SIGN.SW": {
+  "name": "SIG Group AG",
+  "short": "SIG GROUP N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 15.789999961853027,
+  "lastDate": "2026-12-01"
+ },
+ "SIE.DE": {
+  "name": "Siemens Aktiengesellschaft",
+  "short": "SIEMENS AG                    N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 257.3999938964844,
+  "lastDate": "2026-12-01"
+ },
+ "SHL.DE": {
+  "name": "Siemens Healthineers AG",
+  "short": "Siemens Healthineers AG       N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 42.900001525878906,
+  "lastDate": "2026-12-01"
+ },
+ "SIKA.SW": {
+  "name": "Sika AG",
+  "short": "SIKA N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 192.35000610351562,
+  "lastDate": "2026-12-01"
+ },
+ "SKF-B.ST": {
+  "name": "AB SKF (publ)",
+  "short": "SKF, AB ser. B",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 266.6000061035156,
+  "lastDate": "2026-12-01"
+ },
+ "SLHN.SW": {
+  "name": "Swiss Life Holding AG",
+  "short": "SWISS LIFE HOLDING AG N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 978,
+  "lastDate": "2026-12-01"
+ },
+ "SMIN.L": {
+  "name": "Smiths Group plc",
+  "short": "SMITHS GROUP PLC ORD 37.5P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 2675,
+  "lastDate": "2026-12-01"
+ },
+ "SOBI.ST": {
+  "name": "Swedish Orphan Biovitrum AB (publ)",
+  "short": "Swedish Orphan Biovitrum AB",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 507.5,
+  "lastDate": "2026-12-01"
+ },
+ "SN.L": {
+  "name": "Smith & Nephew plc",
+  "short": "SMITH & NEPHEW PLC ORD USD0.20",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 1181.5,
+  "lastDate": "2026-12-01"
+ },
+ "SOF.BR": {
+  "name": "Sofina Société Anonyme",
+  "short": "SOFINA",
+  "currency": "EUR",
+  "exchange": "Brussels",
+  "last": 274.20001220703125,
+  "lastDate": "2026-12-01"
+ },
+ "SKA-B.ST": {
+  "name": "Skanska AB (publ)",
+  "short": "Skanska AB ser. B",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 311.3999938964844,
+  "lastDate": "2026-12-01"
+ },
+ "SOI.PA": {
+  "name": "Soitec SA",
+  "short": "SOITEC",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 104.19999694824219,
+  "lastDate": "2026-12-01"
+ },
+ "SPIE.PA": {
+  "name": "SPIE SA",
+  "short": "SPIE",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 46.18000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "SOON.SW": {
+  "name": "Sonova Holding AG",
+  "short": "SONOVA N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 294.6000061035156,
+  "lastDate": "2026-12-01"
+ },
+ "SOP.PA": {
+  "name": "Sopra Steria Group SA",
+  "short": "SOPRA STERIA GROUP",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 190.89999389648438,
+  "lastDate": "2026-12-01"
+ },
+ "SPM.MI": {
+  "name": "Saipem SpA",
+  "short": "SAIPEM",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 4.923999786376953,
+  "lastDate": "2026-12-01"
+ },
+ "SPSN.SW": {
+  "name": "Swiss Prime Site AG",
+  "short": "SWISS PRIME SITE N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 132.1999969482422,
+  "lastDate": "2026-12-01"
+ },
+ "SPX.L": {
+  "name": "Spirax Group plc",
+  "short": "SPIRAX GROUP PLC ORD 26 12/13P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 7745,
+  "lastDate": "2026-12-01"
+ },
+ "SQN.SW": {
+  "name": "Swissquote Group Holding SA",
+  "short": "SWISSQUOTE N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 34.220001220703125,
+  "lastDate": "2026-12-01"
+ },
+ "SREN.SW": {
+  "name": "Swiss Re AG",
+  "short": "SWISS RE N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 154.9499969482422,
+  "lastDate": "2026-12-01"
+ },
+ "SRG.MI": {
+  "name": "Snam S.p.A.",
+  "short": "SNAM",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 6.165999889373779,
+  "lastDate": "2026-12-01"
+ },
+ "SRT3.DE": {
+  "name": "Sartorius Aktiengesellschaft",
+  "short": "SARTORIUS AG                  V",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 296.29998779296875,
+  "lastDate": "2026-12-01"
+ },
+ "SRP.L": {
+  "name": "Serco Group plc",
+  "short": "SERCO GROUP PLC ORD 2P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 274.79998779296875,
+  "lastDate": "2026-12-01"
+ },
+ "SSAB-B.ST": {
+  "name": "SSAB AB (publ)",
+  "short": "SSAB AB ser. B",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 95.0999984741211,
+  "lastDate": "2026-12-01"
+ },
+ "SSE.L": {
+  "name": "SSE plc",
+  "short": "SSE PLC ORD 50P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 2670,
+  "lastDate": "2026-12-01"
+ },
+ "STAN.L": {
+  "name": "Standard Chartered PLC",
+  "short": "STANDARD CHARTERED PLC ORD USD0",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 1961,
+  "lastDate": "2026-12-01"
+ },
+ "STB.OL": {
+  "name": "Storebrand ASA",
+  "short": "STOREBRAND",
+  "currency": "NOK",
+  "exchange": "Oslo",
+  "last": 201.39999389648438,
+  "lastDate": "2026-12-01"
+ },
+ "STERV.HE": {
+  "name": "Stora Enso Oyj",
+  "short": "Stora Enso Oyj R",
+  "currency": "EUR",
+  "exchange": "Helsinki",
+  "last": 9.246000289916992,
+  "lastDate": "2026-12-01"
+ },
+ "STJ.L": {
+  "name": "St. James's Place plc",
+  "short": "ST. JAMES'S PLACE PLC ORD 15P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 1036,
+  "lastDate": "2026-12-01"
+ },
+ "STLAM.MI": {
+  "name": "Stellantis N.V.",
+  "short": "STELLANTIS",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 3.381500005722046,
+  "lastDate": "2026-12-01"
+ },
+ "STMMI.MI": {
+  "name": "STMicroelectronics N.V.",
+  "short": "STMICROELECTRONICS",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 39.314998626708984,
+  "lastDate": "2026-12-01"
+ },
+ "STMN.SW": {
+  "name": "Straumann Holding AG",
+  "short": "STRAUMANN N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 112.5999984741211,
+  "lastDate": "2026-12-01"
+ },
+ "SU.PA": {
+  "name": "Schneider Electric S.E.",
+  "short": "SCHNEIDER ELECTRIC SE",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 229.10000610351562,
+  "lastDate": "2026-12-01"
+ },
+ "SUNN.SW": {
+  "name": "Sunrise Communications AG",
+  "short": "SUNRISE N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 39.97999954223633,
+  "lastDate": "2026-12-01"
+ },
+ "SUN.SW": {
+  "name": "Sulzer AG",
+  "short": "SULZER N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 184.10000610351562,
+  "lastDate": "2026-12-01"
+ },
+ "SUBC.OL": {
+  "name": "Subsea 7 S.A.",
+  "short": "SUBSEA 7",
+  "currency": "NOK",
+  "exchange": "Oslo",
+  "last": 370,
+  "lastDate": "2026-12-01"
+ },
+ "SW.PA": {
+  "name": "Sodexo S.A.",
+  "short": "SODEXO",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 61.75,
+  "lastDate": "2026-12-01"
+ },
+ "SWEC-B.ST": {
+  "name": "Sweco AB (publ)",
+  "short": "SWECO AB ser. B",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 140.1999969482422,
+  "lastDate": "2026-12-01"
+ },
+ "SVT.L": {
+  "name": "Severn Trent PLC",
+  "short": "SEVERN TRENT PLC ORD 97 17/19P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 3266,
+  "lastDate": "2026-12-01"
+ },
+ "SWED-A.ST": {
+  "name": "Swedbank AB (publ)",
+  "short": "Swedbank AB ser A",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 412.8999938964844,
+  "lastDate": "2026-12-01"
+ },
+ "SYENS.BR": {
+  "name": "Syensqo SA/NV",
+  "short": "SYENSQO",
+  "currency": "EUR",
+  "exchange": "Brussels",
+  "last": 77.69999694824219,
+  "lastDate": "2026-12-01"
+ },
+ "SY1.DE": {
+  "name": "Symrise AG",
+  "short": "Symrise AG                    I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 97.58000183105469,
+  "lastDate": "2026-12-01"
+ },
+ "TBCG.L": {
+  "name": "TBC Bank Group PLC",
+  "short": "TBC BANK GROUP PLC ORD GBP0.01",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 5235,
+  "lastDate": "2026-12-01"
+ },
+ "TE.PA": {
+  "name": "Technip Energies N.V.",
+  "short": "TECHNIP ENERGIES N.V.",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 34.68000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "TCAP.L": {
+  "name": "TP ICAP Group PLC",
+  "short": "TP ICAP GROUP PLC ORD 25P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 315,
+  "lastDate": "2026-12-01"
+ },
+ "TECN.SW": {
+  "name": "Tecan Group AG",
+  "short": "TECAN GROUP AG N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 248.1999969482422,
+  "lastDate": "2026-12-01"
+ },
+ "TEF.MC": {
+  "name": "Telefónica, S.A.",
+  "short": "TELEFONICA,S.A.",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 3.4100000858306885,
+  "lastDate": "2026-12-01"
+ },
+ "TEG.DE": {
+  "name": "TAG Immobilien AG",
+  "short": "TAG Immobilien AG             I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 11.850000381469727,
+  "lastDate": "2026-12-01"
+ },
+ "TEL.OL": {
+  "name": "Telenor ASA",
+  "short": "TELENOR",
+  "currency": "NOK",
+  "exchange": "Oslo",
+  "last": 132.89999389648438,
+  "lastDate": "2026-12-01"
+ },
+ "TEL2-B.ST": {
+  "name": "Tele2 AB (publ)",
+  "short": "Tele2 AB ser. B",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 162.25,
+  "lastDate": "2026-12-01"
+ },
+ "TELIA.ST": {
+  "name": "Telia Company AB (publ)",
+  "short": "Telia Company AB",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 51,
+  "lastDate": "2026-12-01"
+ },
+ "TEMN.SW": {
+  "name": "Temenos AG",
+  "short": "TEMENOS N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 77,
+  "lastDate": "2026-12-01"
+ },
+ "TEN.MI": {
+  "name": "Tenaris S.A.",
+  "short": "TENARIS",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 27.149999618530273,
+  "lastDate": "2026-12-01"
+ },
+ "TEP.PA": {
+  "name": "Teleperformance SE",
+  "short": "TELEPERFORMANCE",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 64.30000305175781,
+  "lastDate": "2026-12-01"
+ },
+ "TGS.OL": {
+  "name": "TGS ASA",
+  "short": "TGS ASA",
+  "currency": "NOK",
+  "exchange": "Oslo",
+  "last": 138.10000610351562,
+  "lastDate": "2026-12-01"
+ },
+ "TKA.DE": {
+  "name": "thyssenkrupp AG",
+  "short": "thyssenkrupp AG               I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 11.274999618530273,
+  "lastDate": "2026-12-01"
+ },
+ "TLX.DE": {
+  "name": "Talanx AG",
+  "short": "Talanx AG                     N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 136.89999389648438,
+  "lastDate": "2026-12-01"
+ },
+ "TPRO.MI": {
+  "name": "Technoprobe S.p.A.",
+  "short": "TECHNOPROBE",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 19.34000015258789,
+  "lastDate": "2026-12-01"
+ },
+ "TPEIR.AT": {
+  "name": "Piraeus Bank S.A.",
+  "short": "PIRAEUS BANK S.A.",
+  "currency": "EUR",
+  "exchange": "Athens",
+  "last": 9.76200008392334,
+  "lastDate": "2026-12-01"
+ },
+ "TOM.OL": {
+  "name": "Tomra Systems ASA",
+  "short": "TOMRA SYSTEMS",
+  "currency": "NOK",
+  "exchange": "Oslo",
+  "last": 82.9000015258789,
+  "lastDate": "2026-12-01"
+ },
+ "TREL-B.ST": {
+  "name": "Trelleborg AB (publ)",
+  "short": "Trelleborg AB ser. B",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 476.6000061035156,
+  "lastDate": "2026-12-01"
+ },
+ "TRN.MI": {
+  "name": "Terna S.p.A.",
+  "short": "TERNA",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 9.545999526977539,
+  "lastDate": "2026-12-01"
+ },
+ "TRYG.CO": {
+  "name": "Tryg A/S",
+  "short": "Tryg A/S",
+  "currency": "DKK",
+  "exchange": "Copenhagen",
+  "last": 167.1999969482422,
+  "lastDate": "2026-12-01"
+ },
+ "TSCO.L": {
+  "name": "Tesco PLC",
+  "short": "TESCO PLC ORD 6 1/3P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 535.2000122070312,
+  "lastDate": "2026-12-01"
+ },
+ "TTE.PA": {
+  "name": "TotalEnergies SE",
+  "short": "TOTALENERGIES",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 79.94999694824219,
+  "lastDate": "2026-12-01"
+ },
+ "TUB.BR": {
+  "name": "Financière de Tubize SA",
+  "short": "TUBIZE-FIN",
+  "currency": "EUR",
+  "exchange": "Brussels",
+  "last": 246,
+  "lastDate": "2026-12-01"
+ },
+ "TUI1.DE": {
+  "name": "TUI AG",
+  "short": "TUI AG                        N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 6.96999979019165,
+  "lastDate": "2026-12-01"
+ },
+ "UBSG.SW": {
+  "name": "UBS Group AG",
+  "short": "UBS GROUP N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 38.77000045776367,
+  "lastDate": "2026-12-01"
+ },
+ "TW.L": {
+  "name": "Taylor Wimpey plc",
+  "short": "TAYLOR WIMPEY PLC ORD 1P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 72.35700225830078,
+  "lastDate": "2026-12-01"
+ },
+ "UCB.BR": {
+  "name": "UCB SA",
+  "short": "UCB",
+  "currency": "EUR",
+  "exchange": "Brussels",
+  "last": 301.5,
+  "lastDate": "2026-12-01"
+ },
+ "UCG.MI": {
+  "name": "UniCredit S.p.A.",
+  "short": "UNICREDIT",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 76.87000274658203,
+  "lastDate": "2026-12-01"
+ },
+ "UHR.SW": {
+  "name": "The Swatch Group AG",
+  "short": "SWATCH GROUP I",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 210,
+  "lastDate": "2026-12-01"
+ },
+ "ULVR.L": {
+  "name": "Unilever PLC",
+  "short": "UNILEVER PLC ORD 3.5P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 4938,
+  "lastDate": "2026-12-01"
+ },
+ "UMI.BR": {
+  "name": "Umicore SA",
+  "short": "UMICORE",
+  "currency": "EUR",
+  "exchange": "Brussels",
+  "last": 16.959999084472656,
+  "lastDate": "2026-12-01"
+ },
+ "UMG.AS": {
+  "name": "Universal Music Group N.V.",
+  "short": "UNIVERSAL MUSIC GROUP",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 17.18000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "UNI.MC": {
+  "name": "Unicaja Banco, S.A.",
+  "short": "UNICAJA BANCO, S.A.",
+  "currency": "EUR",
+  "exchange": "MCE",
+  "last": 3.315999984741211,
+  "lastDate": "2026-12-01"
+ },
+ "UNI.MI": {
+  "name": "Unipol Assicurazioni S.p.A.",
+  "short": "UNIPOL",
+  "currency": "EUR",
+  "exchange": "Milan",
+  "last": 25.770000457763672,
+  "lastDate": "2026-12-01"
+ },
+ "UPM.HE": {
+  "name": "UPM-Kymmene Oyj",
+  "short": "UPM-Kymmene Corporation",
+  "currency": "EUR",
+  "exchange": "Helsinki",
+  "last": 21.3700008392334,
+  "lastDate": "2026-12-01"
+ },
+ "URW.PA": {
+  "name": "Unibail-Rodamco-Westfield SE",
+  "short": "UNIBAIL-RODAMCO-WESTFIELD",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 92.9000015258789,
+  "lastDate": "2026-12-01"
+ },
+ "UTG.L": {
+  "name": "Unite Group PLC",
+  "short": "UNITE GROUP PLC ORD 25P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 465.3999938964844,
+  "lastDate": "2026-12-01"
+ },
+ "UU.L": {
+  "name": "United Utilities Group PLC",
+  "short": "UNITED UTILITIES GROUP PLC ORD ",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 1579,
+  "lastDate": "2026-12-01"
+ },
+ "VACN.SW": {
+  "name": "VAT Group AG",
+  "short": "VAT GROUP N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 497.8999938964844,
+  "lastDate": "2026-12-01"
+ },
+ "VAR.OL": {
+  "name": "Vår Energi ASA",
+  "short": "",
+  "currency": "NOK",
+  "exchange": "Oslo",
+  "last": 44.369998931884766,
+  "lastDate": "2026-12-01"
+ },
+ "VALMT.HE": {
+  "name": "Valmet Oyj",
+  "short": "Valmet Corporation",
+  "currency": "EUR",
+  "exchange": "Helsinki",
+  "last": 28.559999465942383,
+  "lastDate": "2026-12-01"
+ },
+ "VATN.SW": {
+  "name": "Valiant Holding AG",
+  "short": "VALIANT N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 149.39999389648438,
+  "lastDate": "2026-12-01"
+ },
+ "VEND.OL": {
+  "name": "Vend Marketplaces ASA",
+  "short": "VEND MARKETPLACES ASA",
+  "currency": "NOK",
+  "exchange": "Oslo",
+  "last": 221.8000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "VER.VI": {
+  "name": "VERBUND AG",
+  "short": "VERBUND AG Kat. A",
+  "currency": "EUR",
+  "exchange": "Vienna",
+  "last": 71.30000305175781,
+  "lastDate": "2026-12-01"
+ },
+ "VIE.PA": {
+  "name": "Veolia Environnement SA",
+  "short": "VEOLIA ENVIRON.",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 35.45000076293945,
+  "lastDate": "2026-12-01"
+ },
+ "VNA.DE": {
+  "name": "Vonovia SE",
+  "short": "Vonovia SE                    N",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 17.545000076293945,
+  "lastDate": "2026-12-01"
+ },
+ "VK.PA": {
+  "name": "Vallourec S.A.",
+  "short": "VALLOUREC",
+  "currency": "EUR",
+  "exchange": "Paris",
+  "last": 15.765000343322754,
+  "lastDate": "2026-12-01"
+ },
+ "VOD.L": {
+  "name": "Vodafone Group Public Limited Company",
+  "short": "VODAFONE GROUP PLC ORD USD0.20 ",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 105.5999984741211,
+  "lastDate": "2026-12-01"
+ },
+ "VOE.VI": {
+  "name": "Voestalpine AG",
+  "short": "voestalpine AG",
+  "currency": "EUR",
+  "exchange": "Vienna",
+  "last": 34.68000030517578,
+  "lastDate": "2026-12-01"
+ },
+ "VONN.SW": {
+  "name": "Vontobel Holding AG",
+  "short": "VONTOBEL N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 88.80000305175781,
+  "lastDate": "2026-12-01"
+ },
+ "VOLV-B.ST": {
+  "name": "AB Volvo (publ)",
+  "short": "Volvo, AB ser. B",
+  "currency": "SEK",
+  "exchange": "Stockholm",
+  "last": 329.1000061035156,
+  "lastDate": "2026-12-01"
+ },
+ "VPK.AS": {
+  "name": "Koninklijke Vopak N.V.",
+  "short": "VOPAK",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 54.45000076293945,
+  "lastDate": "2026-12-01"
+ },
+ "VOW3.DE": {
+  "name": "Volkswagen AG",
+  "short": "VOLKSWAGEN AG                 V",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 68.4800033569336,
+  "lastDate": "2026-12-01"
+ },
+ "VSURE.ST": {
+  "name": "Verisure plc",
+  "short": "Verisure plc",
+  "currency": "EUR",
+  "exchange": "Stockholm",
+  "last": 11.164999961853027,
+  "lastDate": "2026-12-01"
+ },
+ "VZN.SW": {
+  "name": "VZ Holding AG",
+  "short": "VZ HOLDING N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 177.60000610351562,
+  "lastDate": "2026-12-01"
+ },
+ "WDP.BR": {
+  "name": "Warehouses De Pauw SA",
+  "short": "WAREHOUSES DE PAUW",
+  "currency": "EUR",
+  "exchange": "Brussels",
+  "last": 19.440000534057617,
+  "lastDate": "2026-12-01"
+ },
+ "VWS.CO": {
+  "name": "Vestas Wind Systems A/S",
+  "short": "Vestas Wind Systems A/S",
+  "currency": "DKK",
+  "exchange": "Copenhagen",
+  "last": 175.60000610351562,
+  "lastDate": "2026-12-01"
+ },
+ "WEIR.L": {
+  "name": "Weir PLC",
+  "short": "WEIR PLC ORD 12.5P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 2230,
+  "lastDate": "2026-12-01"
+ },
+ "WISE.L": {
+  "name": "Wise Group plc",
+  "short": "WISE GROUP PLC CLS A ORD USD0.0",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 896.4000244140625,
+  "lastDate": "2026-12-01"
+ },
+ "WKL.AS": {
+  "name": "Wolters Kluwer N.V.",
+  "short": "WOLTERS KLUWER",
+  "currency": "EUR",
+  "exchange": "Amsterdam",
+  "last": 87.69999694824219,
+  "lastDate": "2026-12-01"
+ },
+ "WPP.L": {
+  "name": "WPP plc",
+  "short": "WPP PLC ORD 10P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 395.7799987792969,
+  "lastDate": "2026-12-01"
+ },
+ "WRT1V.HE": {
+  "name": "Wärtsilä Oyj Abp",
+  "short": "Wärtsilä Corporation",
+  "currency": "EUR",
+  "exchange": "Helsinki",
+  "last": 25.34000015258789,
+  "lastDate": "2026-12-01"
+ },
+ "WTB.L": {
+  "name": "Whitbread plc",
+  "short": "WHITBREAD PLC ORD 76 122/153P",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 2785,
+  "lastDate": "2026-12-01"
+ },
+ "XTB.WA": {
+  "name": "XTB S.A.",
+  "short": "XTB C.XWAR PLN",
+  "currency": "PLN",
+  "exchange": "Warsaw",
+  "last": 113.87999725341797,
+  "lastDate": "2026-12-01"
+ },
+ "YAR.OL": {
+  "name": "Yara International ASA",
+  "short": "YARA INTERNATIONAL",
+  "currency": "NOK",
+  "exchange": "Oslo",
+  "last": 380.6000061035156,
+  "lastDate": "2026-12-01"
+ },
+ "ZAL.DE": {
+  "name": "Zalando SE",
+  "short": "Zalando SE                    I",
+  "currency": "EUR",
+  "exchange": "XETRA",
+  "last": 28.84000015258789,
+  "lastDate": "2026-12-01"
+ },
+ "ZAB.WA": {
+  "name": "Zabka Group S.A.",
+  "short": "ZAB C.XWAR PLN",
+  "currency": "PLN",
+  "exchange": "Warsaw",
+  "last": 31.799999237060547,
+  "lastDate": "2026-12-01"
+ },
+ "ZEAL.CO": {
+  "name": "Zealand Pharma A/S",
+  "short": "Zealand Pharma A/S",
+  "currency": "DKK",
+  "exchange": "Copenhagen",
+  "last": 233.39999389648438,
+  "lastDate": "2026-12-01"
+ },
+ "ZEG.L": {
+  "name": "Zegona Communications plc",
+  "short": "ZEGONA COMMUNICATIONS PLC",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "last": 1750,
+  "lastDate": "2026-12-01"
+ },
+ "ZURN.SW": {
+  "name": "Zurich Insurance Group AG",
+  "short": "ZURICH INSURANCE N",
+  "currency": "CHF",
+  "exchange": "Swiss",
+  "last": 655.7999877929688,
+  "lastDate": "2026-12-01"
+ }
+}
