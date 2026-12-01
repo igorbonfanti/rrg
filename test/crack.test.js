@@ -4,7 +4,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { crack321, crackSeries, midPercentile, lag3m, buildCrack, emptyCrack } from '../scripts/lib/crack.js';
-import { staleData } from '../scripts/check_fresh.js';
+import { staleData, crackWarning } from '../scripts/check_fresh.js';
 import { decodeDates, deltaDecode } from '../js/indexdata.js';
 
 test('formula: 14 × (2 × RB + HO) − CL in $/barile', () => {
@@ -86,12 +86,14 @@ test('future mancante o fermo: campi a null e motivo, nessun valore riempito', (
   assert.deepEqual(Object.keys(emptyCrack('x')).sort(), Object.keys(buildCrack(s)).sort()); // stessi campi nei due casi
 });
 
-test('check_fresh: crack fermo o senza data segnalato, assente non controllato', () => {
+test('check_fresh: crack fermo o senza data è un avviso (crackWarning), mai un errore; assente non controllato', () => {
   const base = { breadth: { asOf: '2026-11-30' } };
   const m = [{ id: 'WTI', stats: { lastDate: '2026-11-30' } }];
-  const p = (crack) => staleData({ ...base, ath: { markets: m, ...(crack === undefined ? {} : { crack }) }, athMaxAge: { WTI: 4 } }, '2026-12-01').filter((x) => /crack/.test(x));
-  assert.deepEqual(p(undefined), []);
-  assert.deepEqual(p({ asOf: '2026-11-27' }), []);
-  assert.equal(p({ asOf: '2026-11-25' }).length, 1); // 5 giorni
-  assert.match(p(emptyCrack('RB=F non arrivato'))[0], /crack spread.*senza data/);
+  const ath = (crack) => ({ markets: m, ...(crack === undefined ? {} : { crack }) });
+  const p = (crack) => staleData({ ...base, ath: ath(crack), athMaxAge: { WTI: 4 } }, '2026-12-01').filter((x) => /crack/.test(x));
+  for (const c of [undefined, { asOf: '2026-11-27' }, { asOf: '2026-11-25' }, emptyCrack('RB=F non arrivato')]) assert.deepEqual(p(c), []);
+  assert.equal(crackWarning(ath(undefined), '2026-11-30'), null);
+  assert.equal(crackWarning(ath({ asOf: '2026-11-27' }), '2026-11-30'), null);
+  assert.match(crackWarning(ath({ asOf: '2026-11-25' }), '2026-11-30'), /fermo al 2026-11-25 \(5 giorni\)/);
+  assert.match(crackWarning(ath(emptyCrack('RB=F non arrivato')), '2026-11-30'), /crack spread.*senza dati \(RB=F non arrivato\)/);
 });
