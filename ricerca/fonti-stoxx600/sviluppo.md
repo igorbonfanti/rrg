@@ -23,6 +23,18 @@ Ricerca di partenza: `sintesi.md` (fonti esaminate) e `manuale/nota.md` (selecti
 
 Commit sul ramo di sviluppo dopo ogni passo, mai `data/` né file di STOXX; niente pubblicazione su `main`.
 
-## Esiti
+## Esiti (01/12/2026)
 
-(da completare)
+**Tabella delle eccezioni** (`manuale/tabella_eccezioni.mjs` sull'abbinamento del 02/11/2026): dei 600 membri, 387 si convertono con la regola e 213 vanno in `config/sxxp_ric_yahoo.json` (comprese le 4 righe di `abbinamenti_manuali.json`); 213 simboli diversi.
+
+**Prima lista** (`manuale/prima_lista.mjs 2026-12-01`, risultato in `manuale/risultati/prima_lista.txt` e `.json`; ripetuta con `loadMembers('SXXP')` di `scripts/fetch_indices.js`, stesso esito, senza scrivere `data/`):
+- selection list trovata: 02/11/2026 (quella di dicembre, `…/2026/December/slpublic_sxxp_20261201.csv`, alle 11 UTC del 01/12 risponde 404); 600 membri, 600 simboli, 0 non convertiti, nessun problema per `checkList` (580-620, 80% in comune);
+- contro `data/index_members/SXXP.json` (602, asOf 12/11/2026): **escono IVG.MI e KESK0BU0.HE**, non entra nessuno. IVG.MI: Iveco, «to be deleted» il 27/10, non è più nella selection list del 02/11 (era nel file iShares perché il fondo teneva le azioni). KESK0BU0.HE: codice di una riga provvisoria del file iShares («KESKO OYJ INTERIM»), Yahoo 404; Kesko B (KESKOB.HE) è già nella lista;
+- contro `manuale/risultati/sxxp_proposta_oggi.json` (600): la pipeline ha **REC.MI al posto di HBR.L**. La proposta applicava a mano il cambio annunciato il 16/11 (Recordati fuori, Harbour Energy dentro, dedotto dalla regola della guida STOXX); la selection list del 02/11 ha ancora Recordati tra i membri e Harbour come primo non membro. Atteso: con la selection list di dicembre REC.MI esce e (se la deduzione è giusta) HBR.L entra, da soli, la notte dopo l'uscita del file;
+- prezzi su Yahoo (`fetchDaily`, 1 mese): 599 simboli con l'ultima chiusura al 30/11/2026; **REC.MI ferma al 24/11/2026** (revocata da Borsa Italiana dal 24/11). Nella breadth REC.MI esce dal conteggio dopo 5 giorni senza prezzi (`countDay`); la copertura mostra 599 su 600.
+
+**Test**: `test/members_stoxx.test.js`, 9 test (CSV finto scritto a mano); `npm test` 223 su 223.
+
+**Browser** (`ricerca/qa/browser/v1141.cjs`, server `gzserve.mjs` sulla cartella di lavoro con i dati di oggi): 109 controlli su 109 a 1440, 1280, 390 e 360 px, chiaro e scuro, più la guida; sulla 1.14.0 (commit 79c20c2, 1440 e 390) 24 falliti su 53, come deve. Regressione: `v1130.cjs` 1.354 su 1.354; `v1140.cjs` 209 su 211, i 2 falliti sono solo il controllo del numero di versione (si aspetta 1.14.0). Immagini in `ricerca/qa/1.14.1/shots/`.
+
+**Controlli fatti da me, non da agenti indipendenti.** Il confronto con la proposta della ricerca è un secondo percorso solo in parte: la tabella delle eccezioni viene dallo stesso abbinamento per nome della ricerca (`abbina_ric.py`), mentre i 387 simboli della regola sono confermati da quell'abbinamento in modo indipendente.
