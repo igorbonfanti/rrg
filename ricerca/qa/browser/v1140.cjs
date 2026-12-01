@@ -155,9 +155,9 @@ const state = (p) => p.evaluate(() => {
     for (const n of ['7 casi su 18', '18 casi su 33 (54,5%)', '49,4%', '7 su 16, 43,8%', '6 su 11, 54,5%', '0,13 di R²', '0,97 $', '0,967', '23,86 $', 'ricerca/crack-spread/']) ok(t.s.includes(n), `guida: «${n}» in #credito-petrolio`);
     ok(/RB=F/.test(t.fonti) && /HO=F/.test(t.fonti) && /ricerca\/crack-spread\//.test(t.fonti), 'guida: #fonti-ath con i future del crack');
     await p.goto(BASE + 'version.json'); const v = JSON.parse(await p.evaluate(() => document.body.innerText));
-    ok(v.version === '1.14.0', `version.json ${v.version}`);
+    ok(/^1\.14\.\d+$/.test(v.version), `version.json ${v.version} (1.14.x)`);
     const jsv = fs.readFileSync(path.join(__dirname, '..', '..', '..', 'js', 'version.js'), 'utf8');
-    ok(jsv.includes("'1.14.0'") || jsv.includes('"1.14.0"'), 'js/version.js 1.14.0');
+    ok(jsv.includes(`'${v.version}'`) || jsv.includes(`"${v.version}"`), `js/version.js uguale a version.json (${v.version})`);
     await c.close();
   }
   await b.close();
