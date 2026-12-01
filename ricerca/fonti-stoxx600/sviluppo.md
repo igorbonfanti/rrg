@@ -50,3 +50,5 @@ Rapporto: `ricerca/qa/1.14.1/controllo/rapporto.md` (NO-GO solo per i testi).
 - **R6**: avviso se i membri segnati non sono 600 (`members` in `SOURCES.SXXP`).
 - **R7**: giorni feriali fino al 12 di due mesi, al massimo 20 richieste (`SL_MAX_TRIES`, verificato nel test su ogni giorno di due anni).
 - **R2** (file grezzi di STOXX nella storia del ramo): decide l'utente, non toccato.
+
+Esiti dopo le correzioni: `npm test` 226 su 226 (`test/members_stoxx.test.js` 12 test, 3 nuovi: mese di revisione e file illeggibile, membri attesi, virgolette e righe troncate); `v1141.cjs` 163 su 163 sulla 1.14.1 corretta (tutte le larghezze e i temi, più la guida), 43 falliti su 87 sulla 1.14.0 e 22 falliti su 49 sulla prima stesura della 1.14.1 (`1b4c940`, 1440 px), come deve; regressione `v1140.cjs` 211 su 211 e `v1130.cjs` 1.354 su 1.354. Prova reale di `loadMembers('SXXP')` dopo le correzioni: stessa lista di prima (selection list del 02/11/2026, 600 simboli, −IVG.MI −KESK0BU0.HE), nessun avviso.
