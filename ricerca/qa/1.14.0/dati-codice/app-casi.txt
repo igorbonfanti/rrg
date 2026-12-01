@@ -1,0 +1,216 @@
+OK   corsa vera · 1440 · dark: nessun errore ()
+OK   corsa vera · 1440 · dark: nessun NaN/undefined/Infinity nel riquadro
+OK   corsa vera · 1440 · dark: nessuno scorrimento orizzontale (1440/1440)
+OK   corsa vera · 1440 · dark: tabella dei mercati disegnata (9 righe)
+OK   corsa vera · 1440 · dark: valore «36,80 $/barile» = ricalcolo 36.8
+OK   corsa vera · 1440 · dark: data «al 30/11/2026»
+OK   corsa vera · 1440 · dark: percentile 93.8 dal 2000-11-01
+OK   corsa vera · 1440 · dark: distanza -51.1 da 75.31 il 2026-08-28
+OK   corsa vera · 1440 · dark: 3 mesi -36.61 (-49.9%) dal 2026-08-31
+OK   corsa vera · 1440 · dark: minigrafico con 251 punti (attesi 251), nessun messaggio
+OK   corsa vera · 1440 · dark: riquadro al passaggio a 0.02 («08/12/2025crack 3-2-1Future23,64 $/barile»)
+OK   corsa vera · 1440 · dark: 2025-12-08 23,64 = ricalcolo 23.64
+OK   corsa vera · 1440 · dark: riquadro al passaggio a 0.25 («02/03/2026crack 3-2-1Future35,75 $/barile»)
+OK   corsa vera · 1440 · dark: 2026-03-02 35,75 = ricalcolo 35.75
+OK   corsa vera · 1440 · dark: riquadro al passaggio a 0.5 («01/06/2026crack 3-2-1Future45,16 $/barile»)
+OK   corsa vera · 1440 · dark: 2026-06-01 45,16 = ricalcolo 45.16
+OK   corsa vera · 1440 · dark: riquadro al passaggio a 0.75 («31/08/2026crack 3-2-1Future73,41 $/barile»)
+OK   corsa vera · 1440 · dark: 2026-08-31 73,41 = ricalcolo 73.41
+OK   corsa vera · 1440 · dark: riquadro al passaggio a 0.99 («27/11/2026crack 3-2-1Future37,35 $/barile»)
+OK   corsa vera · 1440 · dark: 2026-11-27 37,35 = ricalcolo 37.35
+OK   corsa vera · 1440 · dark: «i» aperto con i numeri (×Il crack spread 3-2-1 è il margine teorico di una raffineri…)
+OK   corsa vera · 1440 · light: nessun errore ()
+OK   corsa vera · 1440 · light: nessun NaN/undefined/Infinity nel riquadro
+OK   corsa vera · 1440 · light: nessuno scorrimento orizzontale (1440/1440)
+OK   corsa vera · 1440 · light: tabella dei mercati disegnata (9 righe)
+OK   corsa vera · 1440 · light: valore «36,80 $/barile» = ricalcolo 36.8
+OK   corsa vera · 1440 · light: data «al 30/11/2026»
+OK   corsa vera · 1440 · light: percentile 93.8 dal 2000-11-01
+OK   corsa vera · 1440 · light: distanza -51.1 da 75.31 il 2026-08-28
+OK   corsa vera · 1440 · light: 3 mesi -36.61 (-49.9%) dal 2026-08-31
+OK   corsa vera · 1440 · light: minigrafico con 251 punti (attesi 251), nessun messaggio
+OK   corsa vera · 1440 · light: riquadro al passaggio a 0.02 («08/12/2025crack 3-2-1Future23,64 $/barile»)
+OK   corsa vera · 1440 · light: 2025-12-08 23,64 = ricalcolo 23.64
+OK   corsa vera · 1440 · light: riquadro al passaggio a 0.25 («02/03/2026crack 3-2-1Future35,75 $/barile»)
+OK   corsa vera · 1440 · light: 2026-03-02 35,75 = ricalcolo 35.75
+OK   corsa vera · 1440 · light: riquadro al passaggio a 0.5 («01/06/2026crack 3-2-1Future45,16 $/barile»)
+OK   corsa vera · 1440 · light: 2026-06-01 45,16 = ricalcolo 45.16
+OK   corsa vera · 1440 · light: riquadro al passaggio a 0.75 («31/08/2026crack 3-2-1Future73,41 $/barile»)
+OK   corsa vera · 1440 · light: 2026-08-31 73,41 = ricalcolo 73.41
+OK   corsa vera · 1440 · light: riquadro al passaggio a 0.99 («27/11/2026crack 3-2-1Future37,35 $/barile»)
+OK   corsa vera · 1440 · light: 2026-11-27 37,35 = ricalcolo 37.35
+OK   corsa vera · 1440 · light: «i» aperto con i numeri (×Il crack spread 3-2-1 è il margine teorico di una raffineri…)
+OK   corsa vera · 390 · dark: nessun errore ()
+OK   corsa vera · 390 · dark: nessun NaN/undefined/Infinity nel riquadro
+OK   corsa vera · 390 · dark: nessuno scorrimento orizzontale (390/390)
+OK   corsa vera · 390 · dark: tabella dei mercati disegnata (9 righe)
+OK   corsa vera · 390 · dark: valore «36,80 $/barile» = ricalcolo 36.8
+OK   corsa vera · 390 · dark: data «al 30/11/2026»
+OK   corsa vera · 390 · dark: percentile 93.8 dal 2000-11-01
+OK   corsa vera · 390 · dark: distanza -51.1 da 75.31 il 2026-08-28
+OK   corsa vera · 390 · dark: 3 mesi -36.61 (-49.9%) dal 2026-08-31
+OK   corsa vera · 390 · dark: minigrafico con 251 punti (attesi 251), nessun messaggio
+OK   corsa vera · 390 · dark: riquadro al passaggio a 0.02 («08/12/2025crack 3-2-1Future23,64 $/barile»)
+OK   corsa vera · 390 · dark: 2025-12-08 23,64 = ricalcolo 23.64
+OK   corsa vera · 390 · dark: riquadro al passaggio a 0.25 («02/03/2026crack 3-2-1Future35,75 $/barile»)
+OK   corsa vera · 390 · dark: 2026-03-02 35,75 = ricalcolo 35.75
+OK   corsa vera · 390 · dark: riquadro al passaggio a 0.5 («01/06/2026crack 3-2-1Future45,16 $/barile»)
+OK   corsa vera · 390 · dark: 2026-06-01 45,16 = ricalcolo 45.16
+OK   corsa vera · 390 · dark: riquadro al passaggio a 0.75 («31/08/2026crack 3-2-1Future73,41 $/barile»)
+OK   corsa vera · 390 · dark: 2026-08-31 73,41 = ricalcolo 73.41
+OK   corsa vera · 390 · dark: riquadro al passaggio a 0.99 («27/11/2026crack 3-2-1Future37,35 $/barile»)
+OK   corsa vera · 390 · dark: 2026-11-27 37,35 = ricalcolo 37.35
+OK   corsa vera · 390 · dark: «i» aperto con i numeri (×Il crack spread 3-2-1 è il margine teorico di una raffineri…)
+OK   corsa vera · 390 · light: nessun errore ()
+OK   corsa vera · 390 · light: nessun NaN/undefined/Infinity nel riquadro
+OK   corsa vera · 390 · light: nessuno scorrimento orizzontale (390/390)
+OK   corsa vera · 390 · light: tabella dei mercati disegnata (9 righe)
+OK   corsa vera · 390 · light: valore «36,80 $/barile» = ricalcolo 36.8
+OK   corsa vera · 390 · light: data «al 30/11/2026»
+OK   corsa vera · 390 · light: percentile 93.8 dal 2000-11-01
+OK   corsa vera · 390 · light: distanza -51.1 da 75.31 il 2026-08-28
+OK   corsa vera · 390 · light: 3 mesi -36.61 (-49.9%) dal 2026-08-31
+OK   corsa vera · 390 · light: minigrafico con 251 punti (attesi 251), nessun messaggio
+OK   corsa vera · 390 · light: riquadro al passaggio a 0.02 («08/12/2025crack 3-2-1Future23,64 $/barile»)
+OK   corsa vera · 390 · light: 2025-12-08 23,64 = ricalcolo 23.64
+OK   corsa vera · 390 · light: riquadro al passaggio a 0.25 («02/03/2026crack 3-2-1Future35,75 $/barile»)
+OK   corsa vera · 390 · light: 2026-03-02 35,75 = ricalcolo 35.75
+OK   corsa vera · 390 · light: riquadro al passaggio a 0.5 («01/06/2026crack 3-2-1Future45,16 $/barile»)
+OK   corsa vera · 390 · light: 2026-06-01 45,16 = ricalcolo 45.16
+OK   corsa vera · 390 · light: riquadro al passaggio a 0.75 («31/08/2026crack 3-2-1Future73,41 $/barile»)
+OK   corsa vera · 390 · light: 2026-08-31 73,41 = ricalcolo 73.41
+OK   corsa vera · 390 · light: riquadro al passaggio a 0.99 («27/11/2026crack 3-2-1Future37,35 $/barile»)
+OK   corsa vera · 390 · light: 2026-11-27 37,35 = ricalcolo 37.35
+OK   corsa vera · 390 · light: «i» aperto con i numeri (×Il crack spread 3-2-1 è il margine teorico di una raffineri…)
+OK   main (crack assente) · 1440 · dark: nessun errore ()
+OK   main (crack assente) · 1440 · dark: nessun NaN/undefined/Infinity nel riquadro
+OK   main (crack assente) · 1440 · dark: nessuno scorrimento orizzontale (1440/1440)
+OK   main (crack assente) · 1440 · dark: tabella dei mercati disegnata (9 righe)
+OK   main (crack assente) · 1440 · dark: «—» e messaggio («Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.»)
+OK   main (crack assente) · 1440 · light: nessun errore ()
+OK   main (crack assente) · 1440 · light: nessun NaN/undefined/Infinity nel riquadro
+OK   main (crack assente) · 1440 · light: nessuno scorrimento orizzontale (1440/1440)
+OK   main (crack assente) · 1440 · light: tabella dei mercati disegnata (9 righe)
+OK   main (crack assente) · 1440 · light: «—» e messaggio («Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.»)
+OK   main (crack assente) · 390 · dark: nessun errore ()
+OK   main (crack assente) · 390 · dark: nessun NaN/undefined/Infinity nel riquadro
+OK   main (crack assente) · 390 · dark: nessuno scorrimento orizzontale (390/390)
+OK   main (crack assente) · 390 · dark: tabella dei mercati disegnata (9 righe)
+OK   main (crack assente) · 390 · dark: «—» e messaggio («Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.»)
+OK   main (crack assente) · 390 · light: nessun errore ()
+OK   main (crack assente) · 390 · light: nessun NaN/undefined/Infinity nel riquadro
+OK   main (crack assente) · 390 · light: nessuno scorrimento orizzontale (390/390)
+OK   main (crack assente) · 390 · light: tabella dei mercati disegnata (9 righe)
+OK   main (crack assente) · 390 · light: «—» e messaggio («Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.»)
+OK   emptyCrack (future non arrivato) · 1440 · dark: nessun errore ()
+OK   emptyCrack (future non arrivato) · 1440 · dark: nessun NaN/undefined/Infinity nel riquadro
+OK   emptyCrack (future non arrivato) · 1440 · dark: nessuno scorrimento orizzontale (1440/1440)
+OK   emptyCrack (future non arrivato) · 1440 · dark: tabella dei mercati disegnata (9 righe)
+OK   emptyCrack (future non arrivato) · 1440 · dark: «—» e messaggio («Crack spread non disponibile (RB=F non arrivato da Yahoo): tornerà dopo il prossimo aggiornamento.»)
+OK   emptyCrack (future non arrivato) · 1440 · dark: motivo nel messaggio
+OK   emptyCrack (future non arrivato) · 390 · dark: nessun errore ()
+OK   emptyCrack (future non arrivato) · 390 · dark: nessun NaN/undefined/Infinity nel riquadro
+OK   emptyCrack (future non arrivato) · 390 · dark: nessuno scorrimento orizzontale (390/390)
+OK   emptyCrack (future non arrivato) · 390 · dark: tabella dei mercati disegnata (9 righe)
+OK   emptyCrack (future non arrivato) · 390 · dark: «—» e messaggio («Crack spread non disponibile (RB=F non arrivato da Yahoo): tornerà dopo il prossimo aggiornamento.»)
+OK   emptyCrack (future non arrivato) · 390 · dark: motivo nel messaggio
+OK   crack: null · 1440 · dark: nessun errore ()
+OK   crack: null · 1440 · dark: nessun NaN/undefined/Infinity nel riquadro
+OK   crack: null · 1440 · dark: nessuno scorrimento orizzontale (1440/1440)
+OK   crack: null · 1440 · dark: tabella dei mercati disegnata (9 righe)
+OK   crack: null · 1440 · dark: «—» e messaggio («Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.»)
+OK   crack: null · 390 · dark: nessun errore ()
+OK   crack: null · 390 · dark: nessun NaN/undefined/Infinity nel riquadro
+OK   crack: null · 390 · dark: nessuno scorrimento orizzontale (390/390)
+OK   crack: null · 390 · dark: tabella dei mercati disegnata (9 righe)
+OK   crack: null · 390 · dark: «—» e messaggio («Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.»)
+OK   crack: stringa · 1440 · dark: nessun errore ()
+OK   crack: stringa · 1440 · dark: nessun NaN/undefined/Infinity nel riquadro
+OK   crack: stringa · 1440 · dark: nessuno scorrimento orizzontale (1440/1440)
+OK   crack: stringa · 1440 · dark: tabella dei mercati disegnata (9 righe)
+OK   crack: stringa · 1440 · dark: «—» e messaggio («Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.»)
+OK   crack: stringa · 390 · dark: nessun errore ()
+OK   crack: stringa · 390 · dark: nessun NaN/undefined/Infinity nel riquadro
+OK   crack: stringa · 390 · dark: nessuno scorrimento orizzontale (390/390)
+OK   crack: stringa · 390 · dark: tabella dei mercati disegnata (9 righe)
+OK   crack: stringa · 390 · dark: «—» e messaggio («Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.»)
+OK   last come stringa · 1440 · dark: nessun errore ()
+OK   last come stringa · 1440 · dark: nessun NaN/undefined/Infinity nel riquadro
+OK   last come stringa · 1440 · dark: nessuno scorrimento orizzontale (1440/1440)
+OK   last come stringa · 1440 · dark: tabella dei mercati disegnata (9 righe)
+OK   last come stringa · 1440 · dark: «—» e messaggio («Crack spread non disponibile (dato incompleto): tornerà dopo il prossimo aggiornamento.»)
+OK   last come stringa · 390 · dark: nessun errore ()
+OK   last come stringa · 390 · dark: nessun NaN/undefined/Infinity nel riquadro
+OK   last come stringa · 390 · dark: nessuno scorrimento orizzontale (390/390)
+OK   last come stringa · 390 · dark: tabella dei mercati disegnata (9 righe)
+OK   last come stringa · 390 · dark: «—» e messaggio («Crack spread non disponibile (dato incompleto): tornerà dopo il prossimo aggiornamento.»)
+OK   campi null (pct, max12, distPct, chg3m, series) · 1440 · dark: nessun errore ()
+OK   campi null (pct, max12, distPct, chg3m, series) · 1440 · dark: nessun NaN/undefined/Infinity nel riquadro
+OK   campi null (pct, max12, distPct, chg3m, series) · 1440 · dark: nessuno scorrimento orizzontale (1440/1440)
+OK   campi null (pct, max12, distPct, chg3m, series) · 1440 · dark: tabella dei mercati disegnata (9 righe)
+OK   campi null (pct, max12, distPct, chg3m, series) · 1440 · dark: valore, «3 mesi: —», niente percentile, messaggio del minigrafico («3 mesi: —» / «Minigrafico non disponibile: manca la serie dell'ultimo anno.»)
+OK   campi null (pct, max12, distPct, chg3m, series) · 390 · dark: nessun errore ()
+OK   campi null (pct, max12, distPct, chg3m, series) · 390 · dark: nessun NaN/undefined/Infinity nel riquadro
+OK   campi null (pct, max12, distPct, chg3m, series) · 390 · dark: nessuno scorrimento orizzontale (390/390)
+OK   campi null (pct, max12, distPct, chg3m, series) · 390 · dark: tabella dei mercati disegnata (9 righe)
+OK   campi null (pct, max12, distPct, chg3m, series) · 390 · dark: valore, «3 mesi: —», niente percentile, messaggio del minigrafico («3 mesi: —» / «Minigrafico non disponibile: manca la serie dell'ultimo anno.»)
+OK   distPct null, chg3m.pct null · 1440 · dark: nessun errore ()
+OK   distPct null, chg3m.pct null · 1440 · dark: nessun NaN/undefined/Infinity nel riquadro
+OK   distPct null, chg3m.pct null · 1440 · dark: nessuno scorrimento orizzontale (1440/1440)
+OK   distPct null, chg3m.pct null · 1440 · dark: tabella dei mercati disegnata (9 righe)
+OK   distPct null, chg3m.pct null · 1440 · dark: «—» per la distanza, 3 mesi senza % («93,8° percentile della storia dal 01/11/2000— dal massimo dei 12 mesi (75,31 $ il 28/08/2026)3 mesi: −36,61 $ dal 31/08/2026»)
+OK   distPct null, chg3m.pct null · 390 · dark: nessun errore ()
+OK   distPct null, chg3m.pct null · 390 · dark: nessun NaN/undefined/Infinity nel riquadro
+OK   distPct null, chg3m.pct null · 390 · dark: nessuno scorrimento orizzontale (390/390)
+OK   distPct null, chg3m.pct null · 390 · dark: tabella dei mercati disegnata (9 righe)
+OK   distPct null, chg3m.pct null · 390 · dark: «—» per la distanza, 3 mesi senza % («93,8° percentile della storia dal 01/11/2000— dal massimo dei 12 mesi (75,31 $ il 28/08/2026)3 mesi: −36,61 $ dal 31/08/2026»)
+OK   serie di una seduta · 1440 · dark: nessun errore ()
+OK   serie di una seduta · 1440 · dark: nessun NaN/undefined/Infinity nel riquadro
+OK   serie di una seduta · 1440 · dark: nessuno scorrimento orizzontale (1440/1440)
+OK   serie di una seduta · 1440 · dark: tabella dei mercati disegnata (9 righe)
+OK   serie di una seduta · 1440 · dark: valore e messaggio del minigrafico («Minigrafico non disponibile: manca la serie dell'ultimo anno.»)
+OK   serie di una seduta · 390 · dark: nessun errore ()
+OK   serie di una seduta · 390 · dark: nessun NaN/undefined/Infinity nel riquadro
+OK   serie di una seduta · 390 · dark: nessuno scorrimento orizzontale (390/390)
+OK   serie di una seduta · 390 · dark: tabella dei mercati disegnata (9 righe)
+OK   serie di una seduta · 390 · dark: valore e messaggio del minigrafico («Minigrafico non disponibile: manca la serie dell'ultimo anno.»)
+OK   serie di due sedute · 1440 · dark: nessun errore ()
+OK   serie di due sedute · 1440 · dark: nessun NaN/undefined/Infinity nel riquadro
+OK   serie di due sedute · 1440 · dark: nessuno scorrimento orizzontale (1440/1440)
+OK   serie di due sedute · 1440 · dark: tabella dei mercati disegnata (9 righe)
+OK   serie di due sedute · 1440 · dark: minigrafico con 2 punti
+OK   serie di due sedute · 390 · dark: nessun errore ()
+OK   serie di due sedute · 390 · dark: nessun NaN/undefined/Infinity nel riquadro
+OK   serie di due sedute · 390 · dark: nessuno scorrimento orizzontale (390/390)
+OK   serie di due sedute · 390 · dark: tabella dei mercati disegnata (9 righe)
+OK   serie di due sedute · 390 · dark: minigrafico con 2 punti
+OK   serie con lunghezze diverse · 1440 · dark: nessun errore ()
+OK   serie con lunghezze diverse · 1440 · dark: nessun NaN/undefined/Infinity nel riquadro
+OK   serie con lunghezze diverse · 1440 · dark: nessuno scorrimento orizzontale (1440/1440)
+OK   serie con lunghezze diverse · 1440 · dark: tabella dei mercati disegnata (9 righe)
+OK   serie con lunghezze diverse · 1440 · dark: valore e messaggio del minigrafico («Minigrafico non disponibile: manca la serie dell'ultimo anno.»)
+OK   serie con lunghezze diverse · 390 · dark: nessun errore ()
+OK   serie con lunghezze diverse · 390 · dark: nessun NaN/undefined/Infinity nel riquadro
+OK   serie con lunghezze diverse · 390 · dark: nessuno scorrimento orizzontale (390/390)
+OK   serie con lunghezze diverse · 390 · dark: tabella dei mercati disegnata (9 righe)
+OK   serie con lunghezze diverse · 390 · dark: valore e messaggio del minigrafico («Minigrafico non disponibile: manca la serie dell'ultimo anno.»)
+OK   serie piatta (tutti uguali) · 1440 · dark: nessun errore ()
+OK   serie piatta (tutti uguali) · 1440 · dark: nessun NaN/undefined/Infinity nel riquadro
+OK   serie piatta (tutti uguali) · 1440 · dark: nessuno scorrimento orizzontale (1440/1440)
+OK   serie piatta (tutti uguali) · 1440 · dark: tabella dei mercati disegnata (9 righe)
+OK   serie piatta (tutti uguali) · 1440 · dark: minigrafico con 5 punti
+OK   serie piatta (tutti uguali) · 390 · dark: nessun errore ()
+OK   serie piatta (tutti uguali) · 390 · dark: nessun NaN/undefined/Infinity nel riquadro
+OK   serie piatta (tutti uguali) · 390 · dark: nessuno scorrimento orizzontale (390/390)
+OK   serie piatta (tutti uguali) · 390 · dark: tabella dei mercati disegnata (9 righe)
+OK   serie piatta (tutti uguali) · 390 · dark: minigrafico con 5 punti
+OK   ath.json 404 · 1440 · dark: nessun errore ()
+OK   ath.json 404 · 1440 · dark: nessun NaN/undefined/Infinity nel riquadro
+OK   ath.json 404 · 1440 · dark: nessuno scorrimento orizzontale (1440/1440)
+OK   ath.json 404 · 1440 · dark: «—» e messaggio («Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.»)
+OK   ath.json 404 · 390 · dark: nessun errore ()
+OK   ath.json 404 · 390 · dark: nessun NaN/undefined/Infinity nel riquadro
+OK   ath.json 404 · 390 · dark: nessuno scorrimento orizzontale (390/390)
+OK   ath.json 404 · 390 · dark: «—» e messaggio («Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.»)
+
+214 ok, 0 falliti

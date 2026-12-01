@@ -1,0 +1,110 @@
+OK   main-senza-crack 1440-scuro: «—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9
+OK   main-senza-crack 1440-scuro: nessuno scorrimento orizzontale (1440/1440)
+OK   main-senza-crack 1440-scuro: nessun errore ()
+OK   main-senza-crack 1440-chiaro: «—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9
+OK   main-senza-crack 1440-chiaro: nessuno scorrimento orizzontale (1440/1440)
+OK   main-senza-crack 1440-chiaro: nessun errore ()
+OK   main-senza-crack 390-scuro: «—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9
+OK   main-senza-crack 390-scuro: nessuno scorrimento orizzontale (390/390)
+OK   main-senza-crack 390-scuro: nessun errore ()
+OK   main-senza-crack 390-chiaro: «—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9
+OK   main-senza-crack 390-chiaro: nessuno scorrimento orizzontale (390/390)
+OK   main-senza-crack 390-chiaro: nessun errore ()
+OK   campi-null 1440-scuro: «—», messaggio «Crack spread non disponibile (dato incompleto): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9
+OK   campi-null 1440-scuro: nessuno scorrimento orizzontale (1440/1440)
+OK   campi-null 1440-scuro: nessun errore ()
+OK   campi-null 1440-chiaro: «—», messaggio «Crack spread non disponibile (dato incompleto): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9
+OK   campi-null 1440-chiaro: nessuno scorrimento orizzontale (1440/1440)
+OK   campi-null 1440-chiaro: nessun errore ()
+OK   campi-null 390-scuro: «—», messaggio «Crack spread non disponibile (dato incompleto): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9
+OK   campi-null 390-scuro: nessuno scorrimento orizzontale (390/390)
+OK   campi-null 390-scuro: nessun errore ()
+OK   campi-null 390-chiaro: «—», messaggio «Crack spread non disponibile (dato incompleto): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9
+OK   campi-null 390-chiaro: nessuno scorrimento orizzontale (390/390)
+OK   campi-null 390-chiaro: nessun errore ()
+OK   campi-null-motivo 1440-scuro: «—», messaggio «Crack spread non disponibile (HO=F fermo dal 25/11/2026): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9
+OK   campi-null-motivo 1440-scuro: motivo del file nel messaggio
+OK   campi-null-motivo 1440-scuro: nessuno scorrimento orizzontale (1440/1440)
+OK   campi-null-motivo 1440-scuro: nessun errore ()
+OK   campi-null-motivo 1440-chiaro: «—», messaggio «Crack spread non disponibile (HO=F fermo dal 25/11/2026): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9
+OK   campi-null-motivo 1440-chiaro: motivo del file nel messaggio
+OK   campi-null-motivo 1440-chiaro: nessuno scorrimento orizzontale (1440/1440)
+OK   campi-null-motivo 1440-chiaro: nessun errore ()
+OK   campi-null-motivo 390-scuro: «—», messaggio «Crack spread non disponibile (HO=F fermo dal 25/11/2026): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9
+OK   campi-null-motivo 390-scuro: motivo del file nel messaggio
+OK   campi-null-motivo 390-scuro: nessuno scorrimento orizzontale (390/390)
+OK   campi-null-motivo 390-scuro: nessun errore ()
+OK   campi-null-motivo 390-chiaro: «—», messaggio «Crack spread non disponibile (HO=F fermo dal 25/11/2026): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9
+OK   campi-null-motivo 390-chiaro: motivo del file nel messaggio
+OK   campi-null-motivo 390-chiaro: nessuno scorrimento orizzontale (390/390)
+OK   campi-null-motivo 390-chiaro: nessun errore ()
+OK   crack-null 1440-scuro: «—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9
+OK   crack-null 1440-scuro: nessuno scorrimento orizzontale (1440/1440)
+OK   crack-null 1440-scuro: nessun errore ()
+OK   crack-null 1440-chiaro: «—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9
+OK   crack-null 1440-chiaro: nessuno scorrimento orizzontale (1440/1440)
+OK   crack-null 1440-chiaro: nessun errore ()
+OK   crack-null 390-scuro: «—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9
+OK   crack-null 390-scuro: nessuno scorrimento orizzontale (390/390)
+OK   crack-null 390-scuro: nessun errore ()
+OK   crack-null 390-chiaro: «—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9
+OK   crack-null 390-chiaro: nessuno scorrimento orizzontale (390/390)
+OK   crack-null 390-chiaro: nessun errore ()
+OK   senza-serie 1440-scuro: valore «36,80 $/barile», messaggio «Minigrafico non disponibile: manca la serie dell'ultimo anno.», grafico false
+OK   senza-serie 1440-scuro: nessuno scorrimento orizzontale (1440/1440)
+OK   senza-serie 1440-scuro: nessun errore ()
+OK   senza-serie 1440-chiaro: valore «36,80 $/barile», messaggio «Minigrafico non disponibile: manca la serie dell'ultimo anno.», grafico false
+OK   senza-serie 1440-chiaro: nessuno scorrimento orizzontale (1440/1440)
+OK   senza-serie 1440-chiaro: nessun errore ()
+OK   senza-serie 390-scuro: valore «36,80 $/barile», messaggio «Minigrafico non disponibile: manca la serie dell'ultimo anno.», grafico false
+OK   senza-serie 390-scuro: nessuno scorrimento orizzontale (390/390)
+OK   senza-serie 390-scuro: nessun errore ()
+OK   senza-serie 390-chiaro: valore «36,80 $/barile», messaggio «Minigrafico non disponibile: manca la serie dell'ultimo anno.», grafico false
+OK   senza-serie 390-chiaro: nessuno scorrimento orizzontale (390/390)
+OK   senza-serie 390-chiaro: nessun errore ()
+OK   senza-chg3m-pct 1440-scuro: dati «−51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: —», grafico true
+OK   senza-chg3m-pct 1440-scuro: nessuno scorrimento orizzontale (1440/1440)
+OK   senza-chg3m-pct 1440-scuro: nessun errore ()
+OK   senza-chg3m-pct 1440-chiaro: dati «−51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: —», grafico true
+OK   senza-chg3m-pct 1440-chiaro: nessuno scorrimento orizzontale (1440/1440)
+OK   senza-chg3m-pct 1440-chiaro: nessun errore ()
+OK   senza-chg3m-pct 390-scuro: dati «−51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: —», grafico true
+OK   senza-chg3m-pct 390-scuro: nessuno scorrimento orizzontale (390/390)
+OK   senza-chg3m-pct 390-scuro: nessun errore ()
+OK   senza-chg3m-pct 390-chiaro: dati «−51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: —», grafico true
+OK   senza-chg3m-pct 390-chiaro: nessuno scorrimento orizzontale (390/390)
+OK   senza-chg3m-pct 390-chiaro: nessun errore ()
+OK   404 1440-scuro: vista: «Dati della distanza dal massimo non disponibili (data/ath.json): il pannello tornerà dopo il prossimo aggiornamento.» (righe 0, caricamento visibile false)
+OK   404 1440-scuro: crack: «—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», riquadro visibile true
+OK   404 1440-scuro: nessuno scorrimento orizzontale (1440/1440)
+OK   404 1440-scuro: nessun errore ()
+OK   404 1440-chiaro: vista: «Dati della distanza dal massimo non disponibili (data/ath.json): il pannello tornerà dopo il prossimo aggiornamento.» (righe 0, caricamento visibile false)
+OK   404 1440-chiaro: crack: «—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», riquadro visibile true
+OK   404 1440-chiaro: nessuno scorrimento orizzontale (1440/1440)
+OK   404 1440-chiaro: nessun errore ()
+OK   404 390-scuro: vista: «Dati della distanza dal massimo non disponibili (data/ath.json): il pannello tornerà dopo il prossimo aggiornamento.» (righe 0, caricamento visibile false)
+OK   404 390-scuro: crack: «—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», riquadro visibile true
+OK   404 390-scuro: nessuno scorrimento orizzontale (390/390)
+OK   404 390-scuro: nessun errore ()
+OK   404 390-chiaro: vista: «Dati della distanza dal massimo non disponibili (data/ath.json): il pannello tornerà dopo il prossimo aggiornamento.» (righe 0, caricamento visibile false)
+OK   404 390-chiaro: crack: «—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», riquadro visibile true
+OK   404 390-chiaro: nessuno scorrimento orizzontale (390/390)
+OK   404 390-chiaro: nessun errore ()
+OK   non-json 1440-scuro: vista: «Dati della distanza dal massimo non disponibili (data/ath.json): il pannello tornerà dopo il prossimo aggiornamento.» (righe 0, caricamento visibile false)
+OK   non-json 1440-scuro: crack: «—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», riquadro visibile true
+OK   non-json 1440-scuro: nessuno scorrimento orizzontale (1440/1440)
+OK   non-json 1440-scuro: nessun errore ()
+OK   non-json 1440-chiaro: vista: «Dati della distanza dal massimo non disponibili (data/ath.json): il pannello tornerà dopo il prossimo aggiornamento.» (righe 0, caricamento visibile false)
+OK   non-json 1440-chiaro: crack: «—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», riquadro visibile true
+OK   non-json 1440-chiaro: nessuno scorrimento orizzontale (1440/1440)
+OK   non-json 1440-chiaro: nessun errore ()
+OK   non-json 390-scuro: vista: «Dati della distanza dal massimo non disponibili (data/ath.json): il pannello tornerà dopo il prossimo aggiornamento.» (righe 0, caricamento visibile false)
+OK   non-json 390-scuro: crack: «—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», riquadro visibile true
+OK   non-json 390-scuro: nessuno scorrimento orizzontale (390/390)
+OK   non-json 390-scuro: nessun errore ()
+OK   non-json 390-chiaro: vista: «Dati della distanza dal massimo non disponibili (data/ath.json): il pannello tornerà dopo il prossimo aggiornamento.» (righe 0, caricamento visibile false)
+OK   non-json 390-chiaro: crack: «—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», riquadro visibile true
+OK   non-json 390-chiaro: nessuno scorrimento orizzontale (390/390)
+OK   non-json 390-chiaro: nessun errore ()
+
+108 ok, 0 falliti

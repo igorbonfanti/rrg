@@ -1,0 +1,4 @@
+OK   1440 dark: {"rows":9,"val":"—","miss":"Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.","chart":false,"ver":"v1.14.0","sw":1440,"vw":1440} errori: 
+OK   1440 light: {"rows":9,"val":"—","miss":"Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.","chart":false,"ver":"v1.14.0","sw":1440,"vw":1440} errori: 
+OK   390 dark: {"rows":9,"val":"—","miss":"Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.","chart":false,"ver":"v1.14.0","sw":390,"vw":390} errori: 
+OK   390 light: {"rows":9,"val":"—","miss":"Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.","chart":false,"ver":"v1.14.0","sw":390,"vw":390} errori: 

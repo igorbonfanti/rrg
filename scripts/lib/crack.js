@@ -97,6 +97,10 @@ export function buildCrack(s, { ref = null, maxAge = 4 } = {}) {
   let iMax = i0; for (let i = i0; i < n; i++) if (c.values[i] > c.values[iMax]) iMax = i;
   const mx = c.values[iMax], j = lag3m(c.dates, n - 1);
   const dates = c.dates.slice(i0), vals = c.values.slice(i0);
+  // date compatte: un buco di oltre 35 giorni tra due sedute comuni fa lanciare encodeDates; il crack resta vuoto con il
+  // motivo e la corsa continua (controllo della 1.14.0)
+  let enc;
+  try { enc = encodeDates(dates); } catch (e) { return emptyCrack(`serie dell'ultimo anno non codificabile: ${e.message}`); }
   return {
     method: METHOD, symbols: Object.values(SYMBOLS), why: null,
     asOf, last: r(last, 2), legs: { 'RB=F': r(c.legs.RB[n - 1], 4), 'HO=F': r(c.legs.HO[n - 1], 4), 'CL=F': r(c.legs.CL[n - 1], 4) }, // chiusure di asOf (Yahoo le dà in float32)
@@ -104,6 +108,6 @@ export function buildCrack(s, { ref = null, maxAge = 4 } = {}) {
     max12: r(mx, 2), max12Date: c.dates[iMax], distPct: mx > 0 ? r((last / mx - 1) * 100, 1) : null,
     chg3m: j >= 0 ? { from: c.dates[j], value: r(c.values[j], 2), chg: r(last - c.values[j], 2), pct: c.values[j] > 0 ? r((last / c.values[j] - 1) * 100, 1) : null } : null,
     missing: c.missing, nonPositive: c.nonPositive,
-    series: { ...encodeDates(dates), cd: deltaEncode(vals, 100), ps: 100 },
+    series: { ...enc, cd: deltaEncode(vals, 100), ps: 100 },
   };
 }

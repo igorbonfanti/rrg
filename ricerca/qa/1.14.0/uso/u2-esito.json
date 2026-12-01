@@ -1,0 +1,427 @@
+[
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "tabella uguale alla 1.13.1 (9 righe)"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "ordinamento per data uguale"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "clic su WTI: dettaglio, titolo, grafico (frame 1, athwin 1, axt 11, gridl 9, athpx 1, athref 1, athtop 1, athlow 1, athlast 1, vpwin 1, vpcol 1, vpbar 25, xhair 1) e legenda uguali alla 1.13.1"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "WTI: profilo dei volumi 25 barre (1.13.1: 25)"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "WTI: riquadro del grafico «24/06/2022 Petrolio WTI Chiusura 107,62» uguale"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "WTI: zoom «Zoom: dal 25/03/2020 al 01/12/2021×», dopo Esc «» (1.13.1 «Zoom: dal 25/03/2020 al 01/12/2021×», «»)"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "clic su SPX: dettaglio, titolo, grafico (frame 1, athwin 1, axt 13, gridl 11, athpx 1, athref 1, athtop 1, athlow 1, athlast 1, vpwin 1, vpcol 1, vpbar 10, xhair 1) e legenda uguali alla 1.13.1"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "SPX: profilo dei volumi 10 barre (1.13.1: 10)"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "SPX: riquadro del grafico «24/06/2022 S&P 500 Chiusura 3.911,74» uguale"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "SPX: zoom «Zoom: dal 25/03/2020 al 01/12/2021×», dopo Esc «» (1.13.1 «Zoom: dal 25/03/2020 al 01/12/2021×», «»)"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "linea del tempo dei massimi uguale (pkep 5, muted 5, ts pk 5, pkband 5, gridl 40, axt 45, pkzero 5, pklab 45, pkrow 45, pkalt 13, pkdot 35, pknote 40, pknote dim 5, pkdot pkanchor 5, pkon 1)"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "linea del tempo, riquadro sul primo punto uguale («»)"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "nessuno scorrimento orizzontale con il grafico aperto (1440/1440)"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "console 1.14.0 senza errori (); 1.13.1: 0 errori"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "tabella uguale alla 1.13.1 (9 righe)"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "ordinamento per data uguale"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "clic su WTI: dettaglio, titolo, grafico (frame 1, athwin 1, axt 11, gridl 9, athpx 1, athref 1, athtop 1, athlow 1, athlast 1, vpwin 1, vpcol 1, vpbar 25, xhair 1) e legenda uguali alla 1.13.1"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "WTI: profilo dei volumi 25 barre (1.13.1: 25)"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "WTI: riquadro del grafico «24/06/2022 Petrolio WTI Chiusura 107,62» uguale"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "WTI: zoom «Zoom: dal 25/03/2020 al 01/12/2021×», dopo Esc «» (1.13.1 «Zoom: dal 25/03/2020 al 01/12/2021×», «»)"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "clic su SPX: dettaglio, titolo, grafico (frame 1, athwin 1, axt 13, gridl 11, athpx 1, athref 1, athtop 1, athlow 1, athlast 1, vpwin 1, vpcol 1, vpbar 10, xhair 1) e legenda uguali alla 1.13.1"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "SPX: profilo dei volumi 10 barre (1.13.1: 10)"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "SPX: riquadro del grafico «24/06/2022 S&P 500 Chiusura 3.911,74» uguale"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "SPX: zoom «Zoom: dal 25/03/2020 al 01/12/2021×», dopo Esc «» (1.13.1 «Zoom: dal 25/03/2020 al 01/12/2021×», «»)"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "linea del tempo dei massimi uguale (pkep 5, muted 5, ts pk 5, pkband 5, gridl 40, axt 45, pkzero 5, pklab 45, pkrow 45, pkalt 13, pkdot 35, pknote 40, pknote dim 5, pkdot pkanchor 5, pkon 1)"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "linea del tempo, riquadro sul primo punto uguale («»)"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "nessuno scorrimento orizzontale con il grafico aperto (1440/1440)"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "console 1.14.0 senza errori (); 1.13.1: 0 errori"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "tabella uguale alla 1.13.1 (9 righe)"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "ordinamento per data uguale"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "clic su WTI: dettaglio, titolo, grafico (frame 1, athwin 1, axt 11, gridl 9, athpx 1, athref 1, athtop 1, athlow 1, athlast 1, vpwin 1, vpcol 1, vpbar 25, xhair 1) e legenda uguali alla 1.13.1"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "WTI: profilo dei volumi 25 barre (1.13.1: 25)"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "WTI: riquadro del grafico «08/09/2022 Petrolio WTI Chiusura 83,54» uguale"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "WTI: zoom «Zoom: dal 04/05/2020 al 07/02/2022×», dopo Esc «» (1.13.1 «Zoom: dal 04/05/2020 al 07/02/2022×», «»)"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "clic su SPX: dettaglio, titolo, grafico (frame 1, athwin 1, axt 13, gridl 11, athpx 1, athref 1, athtop 1, athlow 1, athlast 1, vpwin 1, vpcol 1, vpbar 10, xhair 1) e legenda uguali alla 1.13.1"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "SPX: profilo dei volumi 10 barre (1.13.1: 10)"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "SPX: riquadro del grafico «08/09/2022 S&P 500 Chiusura 4.006,18» uguale"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "SPX: zoom «Zoom: dal 04/05/2020 al 07/02/2022×», dopo Esc «» (1.13.1 «Zoom: dal 04/05/2020 al 07/02/2022×», «»)"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "linea del tempo dei massimi uguale (pkep 5, muted 5, ts pk nar 5, pkband 5, gridl 40, axt 25, pkzero 5, pklab 45, pkrow 45, pkalt 13, pkdot 35, pknote 40, pknote dim 5, pkdot pkanchor 5, pkon 1)"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "linea del tempo, riquadro sul primo punto uguale («»)"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "nessuno scorrimento orizzontale con il grafico aperto (1024/1024)"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "console 1.14.0 senza errori (); 1.13.1: 0 errori"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "tabella uguale alla 1.13.1 (9 righe)"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "ordinamento per data uguale"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "clic su WTI: dettaglio, titolo, grafico (frame 1, athwin 1, axt 11, gridl 9, athpx 1, athref 1, athtop 1, athlow 1, athlast 1, vpwin 1, vpcol 1, vpbar 25, xhair 1) e legenda uguali alla 1.13.1"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "WTI: profilo dei volumi 25 barre (1.13.1: 25)"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "WTI: riquadro del grafico «08/09/2022 Petrolio WTI Chiusura 83,54» uguale"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "WTI: zoom «Zoom: dal 04/05/2020 al 07/02/2022×», dopo Esc «» (1.13.1 «Zoom: dal 04/05/2020 al 07/02/2022×», «»)"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "clic su SPX: dettaglio, titolo, grafico (frame 1, athwin 1, axt 13, gridl 11, athpx 1, athref 1, athtop 1, athlow 1, athlast 1, vpwin 1, vpcol 1, vpbar 10, xhair 1) e legenda uguali alla 1.13.1"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "SPX: profilo dei volumi 10 barre (1.13.1: 10)"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "SPX: riquadro del grafico «08/09/2022 S&P 500 Chiusura 4.006,18» uguale"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "SPX: zoom «Zoom: dal 04/05/2020 al 07/02/2022×», dopo Esc «» (1.13.1 «Zoom: dal 04/05/2020 al 07/02/2022×», «»)"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "linea del tempo dei massimi uguale (pkep 5, muted 5, ts pk nar 5, pkband 5, gridl 40, axt 25, pkzero 5, pklab 45, pkrow 45, pkalt 13, pkdot 35, pknote 40, pknote dim 5, pkdot pkanchor 5, pkon 1)"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "linea del tempo, riquadro sul primo punto uguale («»)"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "nessuno scorrimento orizzontale con il grafico aperto (1024/1024)"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "console 1.14.0 senza errori (); 1.13.1: 0 errori"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "tabella uguale alla 1.13.1 (9 righe)"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "ordinamento per data uguale"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "clic su WTI: dettaglio, titolo, grafico (frame 1, athwin 1, gridl 7, axt 8, athpx 1, athref 1, athtop 1, athlow 1, athlast 1, vpwin 1, vpcol 1, vpbar 20, xhair 1) e legenda uguali alla 1.13.1"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "WTI: profilo dei volumi 20 barre (1.13.1: 20)"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "WTI: riquadro del grafico «19/01/2024 Petrolio WTI Chiusura 73,41» uguale"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "clic su SPX: dettaglio, titolo, grafico (frame 1, athwin 1, gridl 9, axt 10, athpx 1, athref 1, athtop 1, athlow 1, athlast 1, vpwin 1, vpcol 1, vpbar 10, xhair 1) e legenda uguali alla 1.13.1"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "SPX: profilo dei volumi 10 barre (1.13.1: 10)"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "SPX: riquadro del grafico «19/01/2024 S&P 500 Chiusura 4.839,81» uguale"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "linea del tempo dei massimi uguale (pkep 5, muted 5, ts pk nar 5, pkband 5, gridl 40, axt 25, pkzero 5, pklab 45, pkrow 45, pkalt 13, pkdot 35, pknote 40, pknote dim 5, pkdot pkanchor 5, pkon 1)"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "linea del tempo, riquadro sul primo punto uguale («»)"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "nessuno scorrimento orizzontale con il grafico aperto (390/390)"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "console 1.14.0 senza errori (); 1.13.1: 0 errori"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "tabella uguale alla 1.13.1 (9 righe)"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "ordinamento per data uguale"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "clic su WTI: dettaglio, titolo, grafico (frame 1, athwin 1, gridl 7, axt 8, athpx 1, athref 1, athtop 1, athlow 1, athlast 1, vpwin 1, vpcol 1, vpbar 20, xhair 1) e legenda uguali alla 1.13.1"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "WTI: profilo dei volumi 20 barre (1.13.1: 20)"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "WTI: riquadro del grafico «19/01/2024 Petrolio WTI Chiusura 73,41» uguale"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "clic su SPX: dettaglio, titolo, grafico (frame 1, athwin 1, gridl 9, axt 10, athpx 1, athref 1, athtop 1, athlow 1, athlast 1, vpwin 1, vpcol 1, vpbar 10, xhair 1) e legenda uguali alla 1.13.1"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "SPX: profilo dei volumi 10 barre (1.13.1: 10)"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "SPX: riquadro del grafico «19/01/2024 S&P 500 Chiusura 4.839,81» uguale"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "linea del tempo dei massimi uguale (pkep 5, muted 5, ts pk nar 5, pkband 5, gridl 40, axt 25, pkzero 5, pklab 45, pkrow 45, pkalt 13, pkdot 35, pknote 40, pknote dim 5, pkdot pkanchor 5, pkon 1)"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "linea del tempo, riquadro sul primo punto uguale («»)"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "nessuno scorrimento orizzontale con il grafico aperto (390/390)"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "console 1.14.0 senza errori (); 1.13.1: 0 errori"
+ },
+ {
+  "ok": true,
+  "id": "interazione",
+  "msg": "riquadro del crack aperto e clic su una riga: dettaglio aperto, riquadro del crack chiuso, minigrafico ridisegnato (251 punti)"
+ },
+ {
+  "ok": 1,
+  "id": "interazione",
+  "msg": "cambio di vista e ritorno (#ath): riquadro ancora pieno («36,80 $/barile»)"
+ },
+ {
+  "ok": true,
+  "id": "ridimensionamento",
+  "msg": "1440 → 700 → 1440: etichette 10 → 10 → 10 px, viewBox 0 0 560 84 → 0 0 468 84 → 0 0 560 84"
+ },
+ {
+  "ok": true,
+  "id": "interazione",
+  "msg": "console senza errori ()"
+ },
+ {
+  "ok": true,
+  "id": "rotazione",
+  "msg": "390 → 844: etichette 10 → 10 px, viewBox 0 0 314 84 → 0 0 307 84, svg 314 → 307 px"
+ }
+]

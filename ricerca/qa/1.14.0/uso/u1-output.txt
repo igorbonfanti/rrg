@@ -25,3 +25,450 @@ OK   1440-scuro: punto sull'ultima seduta = fine della linea
 OK   1440-scuro: cerchio del massimo dei 12 mesi sul punto del 2026-08-28
 OK   1440-scuro: date allineate al primo e all'ultimo punto
 OK   1440-scuro: mouse al 0%: «01/12/2025 crack 3-2-1 Future 25,77 $/barile» (atteso 01/12/2025 25,77)
+OK   1440-scuro: mouse al 1%: «05/12/2025 crack 3-2-1 Future 24,36 $/barile» (atteso 05/12/2025 24,36)
+OK   1440-scuro: mouse al 25%: «02/03/2026 crack 3-2-1 Future 35,75 $/barile» (atteso 02/03/2026 35,75)
+OK   1440-scuro: mouse al 50%: «01/06/2026 crack 3-2-1 Future 45,16 $/barile» (atteso 01/06/2026 45,16)
+OK   1440-scuro: mouse al 75%: «31/08/2026 crack 3-2-1 Future 73,41 $/barile» (atteso 31/08/2026 73,41)
+OK   1440-scuro: mouse al 99%: «27/11/2026 crack 3-2-1 Future 37,35 $/barile» (atteso 27/11/2026 37,35)
+OK   1440-scuro: mouse al 100%: «30/11/2026 crack 3-2-1 Future 36,80 $/barile» (atteso 30/11/2026 36,80)
+FAIL 1440-scuro: riquadro dei valori non copre etichette, date o testi del riquadro (14 casi: 0%/50%: 01/12/2025, nota ; 0%/85%: 01/12/2025, nota ; 1%/50%: 01/12/2025, nota ; 1%/85%: 01/12/2025, nota ; 25%/50%: nota ; 25%/85%: nota)
+OK   1440-scuro: bordo sinistra dell'svg (x 193): nessun riquadro
+OK   1440-scuro: bordo destra dell'svg (x 751): nessun riquadro
+OK   1440-scuro: Esc col riquadro aperto e il mouse sul grafico: resta aperto (come gli altri grafici)
+OK   1440-scuro: uscita dal grafico: riquadro chiuso ()
+OK   1440-scuro: linea verticale e punto nascosti all'uscita (hidden,hidden)
+OK   1440-scuro: «i» al passaggio del mouse: aperto
+OK   1440-scuro: «i» chiuso uscendo col mouse
+OK   1440-scuro: «i» al clic: aperto dentro lo schermo, link guida.html#credito-petrolio
+OK   1440-scuro: «i» chiuso con Esc
+OK   1440-scuro: «i» raggiunto con Tab (1 pressioni dalla nota sopra)
+OK   1440-scuro: «i» aperto con Invio
+OK   1440-scuro: Tab dentro il riquadro arriva al link «Nella guida ↗»
+OK   1440-scuro: Esc chiude e il focus torna sul bottone
+OK   1440-scuro: «i» aperto con Spazio
+OK   1440-scuro: link «Nella guida»: http://127.0.0.1:8841/guida.html#credito-petrolio → titolo «Spread a 350 punti base e petrolio: verificati, non sono segnali» a 12 px (paragrafo del crack a 504 px, finestra 900)
+OK   1440-scuro: console senza errori né avvisi ()
+OK   1440-chiaro: valore «36,80 $/barile»
+OK   1440-chiaro: data «al 30/11/2026»
+OK   1440-chiaro: dati «93,8° percentile della storia dal 01/11/2000 | −51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: −36,61 $ (−49,9%) dal 31/08/2026»
+OK   1440-chiaro: formati: nessun «-» ASCII davanti a cifre e nessun punto decimale (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)
+OK   1440-chiaro: scorrimento orizzontale: scrollWidth 1440, finestra 1440
+OK   1440-chiaro: riquadro dentro lo schermo (box 30–1410, svg fino a 752)
+OK   1440-chiaro: riquadro sotto la tabella
+OK   1440-chiaro: nessun testo tagliato ()
+OK   1440-chiaro: blocchi del riquadro senza sovrapposizioni ()
+OK   1440-chiaro: etichette del minigrafico non sovrapposte ()
+OK   1440-chiaro: etichette del minigrafico dentro il riquadro ()
+OK   1440-chiaro: nessuna etichetta attraversata dalla linea ()
+OK   1440-chiaro: etichette del minigrafico leggibili: 10.0 px a schermo
+OK   1440-chiaro: punti della linea 251 = sedute della serie 251
+OK   1440-chiaro: punto più alto e più basso della linea = massimo 75.31 e minimo 19.65 della serie
+OK   1440-chiaro: etichette alto/basso = 75,31 $ e 19,65 $ (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)
+OK   1440-chiaro: date agli estremi 01/12/2025 e 30/11/2026
+OK   1440-chiaro: punto sull'ultima seduta = fine della linea
+OK   1440-chiaro: cerchio del massimo dei 12 mesi sul punto del 2026-08-28
+OK   1440-chiaro: date allineate al primo e all'ultimo punto
+OK   1440-chiaro: mouse al 0%: «01/12/2025 crack 3-2-1 Future 25,77 $/barile» (atteso 01/12/2025 25,77)
+OK   1440-chiaro: mouse al 1%: «05/12/2025 crack 3-2-1 Future 24,36 $/barile» (atteso 05/12/2025 24,36)
+OK   1440-chiaro: mouse al 25%: «02/03/2026 crack 3-2-1 Future 35,75 $/barile» (atteso 02/03/2026 35,75)
+OK   1440-chiaro: mouse al 50%: «01/06/2026 crack 3-2-1 Future 45,16 $/barile» (atteso 01/06/2026 45,16)
+OK   1440-chiaro: mouse al 75%: «31/08/2026 crack 3-2-1 Future 73,41 $/barile» (atteso 31/08/2026 73,41)
+OK   1440-chiaro: mouse al 99%: «27/11/2026 crack 3-2-1 Future 37,35 $/barile» (atteso 27/11/2026 37,35)
+OK   1440-chiaro: mouse al 100%: «30/11/2026 crack 3-2-1 Future 36,80 $/barile» (atteso 30/11/2026 36,80)
+FAIL 1440-chiaro: riquadro dei valori non copre etichette, date o testi del riquadro (14 casi: 0%/50%: 01/12/2025, nota ; 0%/85%: 01/12/2025, nota ; 1%/50%: 01/12/2025, nota ; 1%/85%: 01/12/2025, nota ; 25%/50%: nota ; 25%/85%: nota)
+OK   1440-chiaro: bordo sinistra dell'svg (x 193): nessun riquadro
+OK   1440-chiaro: bordo destra dell'svg (x 751): nessun riquadro
+OK   1440-chiaro: Esc col riquadro aperto e il mouse sul grafico: resta aperto (come gli altri grafici)
+OK   1440-chiaro: uscita dal grafico: riquadro chiuso ()
+OK   1440-chiaro: linea verticale e punto nascosti all'uscita (hidden,hidden)
+OK   1440-chiaro: «i» al passaggio del mouse: aperto
+OK   1440-chiaro: «i» chiuso uscendo col mouse
+OK   1440-chiaro: «i» al clic: aperto dentro lo schermo, link guida.html#credito-petrolio
+OK   1440-chiaro: «i» chiuso con Esc
+OK   1440-chiaro: «i» raggiunto con Tab (1 pressioni dalla nota sopra)
+OK   1440-chiaro: «i» aperto con Invio
+OK   1440-chiaro: Tab dentro il riquadro arriva al link «Nella guida ↗»
+OK   1440-chiaro: Esc chiude e il focus torna sul bottone
+OK   1440-chiaro: «i» aperto con Spazio
+OK   1440-chiaro: link «Nella guida»: http://127.0.0.1:8841/guida.html#credito-petrolio → titolo «Spread a 350 punti base e petrolio: verificati, non sono segnali» a 12 px (paragrafo del crack a 504 px, finestra 900)
+OK   1440-chiaro: console senza errori né avvisi ()
+OK   1280-scuro: valore «36,80 $/barile»
+OK   1280-scuro: data «al 30/11/2026»
+OK   1280-scuro: dati «93,8° percentile della storia dal 01/11/2000 | −51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: −36,61 $ (−49,9%) dal 31/08/2026»
+OK   1280-scuro: formati: nessun «-» ASCII davanti a cifre e nessun punto decimale (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)
+OK   1280-scuro: scorrimento orizzontale: scrollWidth 1280, finestra 1280
+OK   1280-scuro: riquadro dentro lo schermo (box 30–1250, svg fino a 717)
+OK   1280-scuro: riquadro sotto la tabella
+OK   1280-scuro: nessun testo tagliato ()
+OK   1280-scuro: blocchi del riquadro senza sovrapposizioni ()
+OK   1280-scuro: etichette del minigrafico non sovrapposte ()
+OK   1280-scuro: etichette del minigrafico dentro il riquadro ()
+OK   1280-scuro: nessuna etichetta attraversata dalla linea ()
+OK   1280-scuro: etichette del minigrafico leggibili: 10.0 px a schermo
+OK   1280-scuro: punti della linea 251 = sedute della serie 251
+OK   1280-scuro: punto più alto e più basso della linea = massimo 75.31 e minimo 19.65 della serie
+OK   1280-scuro: etichette alto/basso = 75,31 $ e 19,65 $ (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)
+OK   1280-scuro: date agli estremi 01/12/2025 e 30/11/2026
+OK   1280-scuro: punto sull'ultima seduta = fine della linea
+OK   1280-scuro: cerchio del massimo dei 12 mesi sul punto del 2026-08-28
+OK   1280-scuro: date allineate al primo e all'ultimo punto
+OK   1280-scuro: mouse al 0%: «01/12/2025 crack 3-2-1 Future 25,77 $/barile» (atteso 01/12/2025 25,77)
+OK   1280-scuro: mouse al 1%: «05/12/2025 crack 3-2-1 Future 24,36 $/barile» (atteso 05/12/2025 24,36)
+OK   1280-scuro: mouse al 25%: «02/03/2026 crack 3-2-1 Future 35,75 $/barile» (atteso 02/03/2026 35,75)
+OK   1280-scuro: mouse al 50%: «01/06/2026 crack 3-2-1 Future 45,16 $/barile» (atteso 01/06/2026 45,16)
+OK   1280-scuro: mouse al 75%: «31/08/2026 crack 3-2-1 Future 73,41 $/barile» (atteso 31/08/2026 73,41)
+OK   1280-scuro: mouse al 99%: «27/11/2026 crack 3-2-1 Future 37,35 $/barile» (atteso 27/11/2026 37,35)
+OK   1280-scuro: mouse al 100%: «30/11/2026 crack 3-2-1 Future 36,80 $/barile» (atteso 30/11/2026 36,80)
+FAIL 1280-scuro: riquadro dei valori non copre etichette, date o testi del riquadro (14 casi: 0%/50%: 01/12/2025, nota ; 0%/85%: 01/12/2025, nota ; 1%/50%: 01/12/2025, nota ; 1%/85%: 01/12/2025, nota ; 25%/50%: nota ; 25%/85%: nota)
+OK   1280-scuro: bordo sinistra dell'svg (x 193): nessun riquadro
+OK   1280-scuro: bordo destra dell'svg (x 716): nessun riquadro
+OK   1280-scuro: Esc col riquadro aperto e il mouse sul grafico: resta aperto (come gli altri grafici)
+OK   1280-scuro: uscita dal grafico: riquadro chiuso ()
+OK   1280-scuro: linea verticale e punto nascosti all'uscita (hidden,hidden)
+OK   1280-scuro: «i» al passaggio del mouse: aperto
+OK   1280-scuro: «i» chiuso uscendo col mouse
+OK   1280-scuro: «i» al clic: aperto dentro lo schermo, link guida.html#credito-petrolio
+OK   1280-scuro: «i» chiuso con Esc
+OK   1280-scuro: «i» raggiunto con Tab (1 pressioni dalla nota sopra)
+OK   1280-scuro: «i» aperto con Invio
+OK   1280-scuro: Tab dentro il riquadro arriva al link «Nella guida ↗»
+OK   1280-scuro: Esc chiude e il focus torna sul bottone
+OK   1280-scuro: «i» aperto con Spazio
+OK   1280-scuro: console senza errori né avvisi ()
+OK   1280-chiaro: valore «36,80 $/barile»
+OK   1280-chiaro: data «al 30/11/2026»
+OK   1280-chiaro: dati «93,8° percentile della storia dal 01/11/2000 | −51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: −36,61 $ (−49,9%) dal 31/08/2026»
+OK   1280-chiaro: formati: nessun «-» ASCII davanti a cifre e nessun punto decimale (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)
+OK   1280-chiaro: scorrimento orizzontale: scrollWidth 1280, finestra 1280
+OK   1280-chiaro: riquadro dentro lo schermo (box 30–1250, svg fino a 717)
+OK   1280-chiaro: riquadro sotto la tabella
+OK   1280-chiaro: nessun testo tagliato ()
+OK   1280-chiaro: blocchi del riquadro senza sovrapposizioni ()
+OK   1280-chiaro: etichette del minigrafico non sovrapposte ()
+OK   1280-chiaro: etichette del minigrafico dentro il riquadro ()
+OK   1280-chiaro: nessuna etichetta attraversata dalla linea ()
+OK   1280-chiaro: etichette del minigrafico leggibili: 10.0 px a schermo
+OK   1280-chiaro: punti della linea 251 = sedute della serie 251
+OK   1280-chiaro: punto più alto e più basso della linea = massimo 75.31 e minimo 19.65 della serie
+OK   1280-chiaro: etichette alto/basso = 75,31 $ e 19,65 $ (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)
+OK   1280-chiaro: date agli estremi 01/12/2025 e 30/11/2026
+OK   1280-chiaro: punto sull'ultima seduta = fine della linea
+OK   1280-chiaro: cerchio del massimo dei 12 mesi sul punto del 2026-08-28
+OK   1280-chiaro: date allineate al primo e all'ultimo punto
+OK   1280-chiaro: mouse al 0%: «01/12/2025 crack 3-2-1 Future 25,77 $/barile» (atteso 01/12/2025 25,77)
+OK   1280-chiaro: mouse al 1%: «05/12/2025 crack 3-2-1 Future 24,36 $/barile» (atteso 05/12/2025 24,36)
+OK   1280-chiaro: mouse al 25%: «02/03/2026 crack 3-2-1 Future 35,75 $/barile» (atteso 02/03/2026 35,75)
+OK   1280-chiaro: mouse al 50%: «01/06/2026 crack 3-2-1 Future 45,16 $/barile» (atteso 01/06/2026 45,16)
+OK   1280-chiaro: mouse al 75%: «31/08/2026 crack 3-2-1 Future 73,41 $/barile» (atteso 31/08/2026 73,41)
+OK   1280-chiaro: mouse al 99%: «27/11/2026 crack 3-2-1 Future 37,35 $/barile» (atteso 27/11/2026 37,35)
+OK   1280-chiaro: mouse al 100%: «30/11/2026 crack 3-2-1 Future 36,80 $/barile» (atteso 30/11/2026 36,80)
+FAIL 1280-chiaro: riquadro dei valori non copre etichette, date o testi del riquadro (14 casi: 0%/50%: 01/12/2025, nota ; 0%/85%: 01/12/2025, nota ; 1%/50%: 01/12/2025, nota ; 1%/85%: 01/12/2025, nota ; 25%/50%: nota ; 25%/85%: nota)
+OK   1280-chiaro: bordo sinistra dell'svg (x 193): nessun riquadro
+OK   1280-chiaro: bordo destra dell'svg (x 716): nessun riquadro
+OK   1280-chiaro: Esc col riquadro aperto e il mouse sul grafico: resta aperto (come gli altri grafici)
+OK   1280-chiaro: uscita dal grafico: riquadro chiuso ()
+OK   1280-chiaro: linea verticale e punto nascosti all'uscita (hidden,hidden)
+OK   1280-chiaro: «i» al passaggio del mouse: aperto
+OK   1280-chiaro: «i» chiuso uscendo col mouse
+OK   1280-chiaro: «i» al clic: aperto dentro lo schermo, link guida.html#credito-petrolio
+OK   1280-chiaro: «i» chiuso con Esc
+OK   1280-chiaro: «i» raggiunto con Tab (1 pressioni dalla nota sopra)
+OK   1280-chiaro: «i» aperto con Invio
+OK   1280-chiaro: Tab dentro il riquadro arriva al link «Nella guida ↗»
+OK   1280-chiaro: Esc chiude e il focus torna sul bottone
+OK   1280-chiaro: «i» aperto con Spazio
+OK   1280-chiaro: console senza errori né avvisi ()
+OK   1024-scuro: valore «36,80 $/barile»
+OK   1024-scuro: data «al 30/11/2026»
+OK   1024-scuro: dati «93,8° percentile della storia dal 01/11/2000 | −51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: −36,61 $ (−49,9%) dal 31/08/2026»
+OK   1024-scuro: formati: nessun «-» ASCII davanti a cifre e nessun punto decimale (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)
+OK   1024-scuro: scorrimento orizzontale: scrollWidth 1024, finestra 1024
+OK   1024-scuro: riquadro dentro lo schermo (box 30–994, svg fino a 589)
+OK   1024-scuro: riquadro sotto la tabella
+OK   1024-scuro: nessun testo tagliato ()
+OK   1024-scuro: blocchi del riquadro senza sovrapposizioni ()
+OK   1024-scuro: etichette del minigrafico non sovrapposte ()
+OK   1024-scuro: etichette del minigrafico dentro il riquadro ()
+OK   1024-scuro: nessuna etichetta attraversata dalla linea ()
+OK   1024-scuro: etichette del minigrafico leggibili: 10.0 px a schermo
+OK   1024-scuro: punti della linea 251 = sedute della serie 251
+OK   1024-scuro: punto più alto e più basso della linea = massimo 75.31 e minimo 19.65 della serie
+OK   1024-scuro: etichette alto/basso = 75,31 $ e 19,65 $ (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)
+OK   1024-scuro: date agli estremi 01/12/2025 e 30/11/2026
+OK   1024-scuro: punto sull'ultima seduta = fine della linea
+OK   1024-scuro: cerchio del massimo dei 12 mesi sul punto del 2026-08-28
+OK   1024-scuro: date allineate al primo e all'ultimo punto
+OK   1024-scuro: mouse al 0%: «01/12/2025 crack 3-2-1 Future 25,77 $/barile» (atteso 01/12/2025 25,77)
+OK   1024-scuro: mouse al 1%: «05/12/2025 crack 3-2-1 Future 24,36 $/barile» (atteso 05/12/2025 24,36)
+OK   1024-scuro: mouse al 25%: «02/03/2026 crack 3-2-1 Future 35,75 $/barile» (atteso 02/03/2026 35,75)
+OK   1024-scuro: mouse al 50%: «01/06/2026 crack 3-2-1 Future 45,16 $/barile» (atteso 01/06/2026 45,16)
+OK   1024-scuro: mouse al 75%: «31/08/2026 crack 3-2-1 Future 73,41 $/barile» (atteso 31/08/2026 73,41)
+OK   1024-scuro: mouse al 99%: «27/11/2026 crack 3-2-1 Future 37,35 $/barile» (atteso 27/11/2026 37,35)
+FAIL 1024-scuro: mouse al 100%: «null» (atteso 30/11/2026 36,80)
+FAIL 1024-scuro: riquadro dei valori non copre etichette, date o testi del riquadro (13 casi: 0%/50%: 01/12/2025, nota ; 0%/85%: 01/12/2025, nota ; 1%/50%: 01/12/2025, nota ; 1%/85%: 01/12/2025, nota ; 25%/50%: 30/11/2026, nota ; 25%/85%: 30/11/2026, nota)
+OK   1024-scuro: bordo sinistra dell'svg (x 193): nessun riquadro
+OK   1024-scuro: bordo destra dell'svg (x 588): nessun riquadro
+OK   1024-scuro: Esc col riquadro aperto e il mouse sul grafico: resta aperto (come gli altri grafici)
+OK   1024-scuro: uscita dal grafico: riquadro chiuso ()
+OK   1024-scuro: linea verticale e punto nascosti all'uscita (hidden,hidden)
+OK   1024-scuro: «i» al passaggio del mouse: aperto
+OK   1024-scuro: «i» chiuso uscendo col mouse
+OK   1024-scuro: «i» al clic: aperto dentro lo schermo, link guida.html#credito-petrolio
+OK   1024-scuro: «i» chiuso con Esc
+OK   1024-scuro: «i» raggiunto con Tab (1 pressioni dalla nota sopra)
+OK   1024-scuro: «i» aperto con Invio
+OK   1024-scuro: Tab dentro il riquadro arriva al link «Nella guida ↗»
+OK   1024-scuro: Esc chiude e il focus torna sul bottone
+OK   1024-scuro: «i» aperto con Spazio
+OK   1024-scuro: console senza errori né avvisi ()
+OK   1024-chiaro: valore «36,80 $/barile»
+OK   1024-chiaro: data «al 30/11/2026»
+OK   1024-chiaro: dati «93,8° percentile della storia dal 01/11/2000 | −51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: −36,61 $ (−49,9%) dal 31/08/2026»
+OK   1024-chiaro: formati: nessun «-» ASCII davanti a cifre e nessun punto decimale (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)
+OK   1024-chiaro: scorrimento orizzontale: scrollWidth 1024, finestra 1024
+OK   1024-chiaro: riquadro dentro lo schermo (box 30–994, svg fino a 589)
+OK   1024-chiaro: riquadro sotto la tabella
+OK   1024-chiaro: nessun testo tagliato ()
+OK   1024-chiaro: blocchi del riquadro senza sovrapposizioni ()
+OK   1024-chiaro: etichette del minigrafico non sovrapposte ()
+OK   1024-chiaro: etichette del minigrafico dentro il riquadro ()
+OK   1024-chiaro: nessuna etichetta attraversata dalla linea ()
+OK   1024-chiaro: etichette del minigrafico leggibili: 10.0 px a schermo
+OK   1024-chiaro: punti della linea 251 = sedute della serie 251
+OK   1024-chiaro: punto più alto e più basso della linea = massimo 75.31 e minimo 19.65 della serie
+OK   1024-chiaro: etichette alto/basso = 75,31 $ e 19,65 $ (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)
+OK   1024-chiaro: date agli estremi 01/12/2025 e 30/11/2026
+OK   1024-chiaro: punto sull'ultima seduta = fine della linea
+OK   1024-chiaro: cerchio del massimo dei 12 mesi sul punto del 2026-08-28
+OK   1024-chiaro: date allineate al primo e all'ultimo punto
+OK   1024-chiaro: mouse al 0%: «01/12/2025 crack 3-2-1 Future 25,77 $/barile» (atteso 01/12/2025 25,77)
+OK   1024-chiaro: mouse al 1%: «05/12/2025 crack 3-2-1 Future 24,36 $/barile» (atteso 05/12/2025 24,36)
+OK   1024-chiaro: mouse al 25%: «02/03/2026 crack 3-2-1 Future 35,75 $/barile» (atteso 02/03/2026 35,75)
+OK   1024-chiaro: mouse al 50%: «01/06/2026 crack 3-2-1 Future 45,16 $/barile» (atteso 01/06/2026 45,16)
+OK   1024-chiaro: mouse al 75%: «31/08/2026 crack 3-2-1 Future 73,41 $/barile» (atteso 31/08/2026 73,41)
+OK   1024-chiaro: mouse al 99%: «27/11/2026 crack 3-2-1 Future 37,35 $/barile» (atteso 27/11/2026 37,35)
+FAIL 1024-chiaro: mouse al 100%: «null» (atteso 30/11/2026 36,80)
+FAIL 1024-chiaro: riquadro dei valori non copre etichette, date o testi del riquadro (13 casi: 0%/50%: 01/12/2025, nota ; 0%/85%: 01/12/2025, nota ; 1%/50%: 01/12/2025, nota ; 1%/85%: 01/12/2025, nota ; 25%/50%: 30/11/2026, nota ; 25%/85%: 30/11/2026, nota)
+OK   1024-chiaro: bordo sinistra dell'svg (x 193): nessun riquadro
+OK   1024-chiaro: bordo destra dell'svg (x 588): nessun riquadro
+OK   1024-chiaro: Esc col riquadro aperto e il mouse sul grafico: resta aperto (come gli altri grafici)
+OK   1024-chiaro: uscita dal grafico: riquadro chiuso ()
+OK   1024-chiaro: linea verticale e punto nascosti all'uscita (hidden,hidden)
+OK   1024-chiaro: «i» al passaggio del mouse: aperto
+OK   1024-chiaro: «i» chiuso uscendo col mouse
+OK   1024-chiaro: «i» al clic: aperto dentro lo schermo, link guida.html#credito-petrolio
+OK   1024-chiaro: «i» chiuso con Esc
+OK   1024-chiaro: «i» raggiunto con Tab (1 pressioni dalla nota sopra)
+OK   1024-chiaro: «i» aperto con Invio
+OK   1024-chiaro: Tab dentro il riquadro arriva al link «Nella guida ↗»
+OK   1024-chiaro: Esc chiude e il focus torna sul bottone
+OK   1024-chiaro: «i» aperto con Spazio
+OK   1024-chiaro: console senza errori né avvisi ()
+OK   768-scuro: valore «36,80 $/barile»
+OK   768-scuro: data «al 30/11/2026»
+OK   768-scuro: dati «93,8° percentile della storia dal 01/11/2000 | −51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: −36,61 $ (−49,9%) dal 31/08/2026»
+OK   768-scuro: formati: nessun «-» ASCII davanti a cifre e nessun punto decimale (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)
+OK   768-scuro: scorrimento orizzontale: scrollWidth 768, finestra 768
+OK   768-scuro: riquadro dentro lo schermo (box 30–738, svg fino a 461)
+OK   768-scuro: riquadro sotto la tabella
+OK   768-scuro: nessun testo tagliato ()
+OK   768-scuro: blocchi del riquadro senza sovrapposizioni ()
+OK   768-scuro: etichette del minigrafico non sovrapposte ()
+OK   768-scuro: etichette del minigrafico dentro il riquadro ()
+OK   768-scuro: nessuna etichetta attraversata dalla linea ()
+OK   768-scuro: etichette del minigrafico leggibili: 10.0 px a schermo
+OK   768-scuro: punti della linea 251 = sedute della serie 251
+OK   768-scuro: punto più alto e più basso della linea = massimo 75.31 e minimo 19.65 della serie
+OK   768-scuro: etichette alto/basso = 75,31 $ e 19,65 $ (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)
+OK   768-scuro: date agli estremi 01/12/2025 e 30/11/2026
+OK   768-scuro: punto sull'ultima seduta = fine della linea
+OK   768-scuro: cerchio del massimo dei 12 mesi sul punto del 2026-08-28
+OK   768-scuro: date allineate al primo e all'ultimo punto
+FAIL 768-scuro: tocco al 0%: «null» (atteso 01/12/2025 25,77)
+OK   768-scuro: tocco al 1%: «05/12/2025 crack 3-2-1 Future 24,36 $/barile» (atteso 05/12/2025 24,36)
+OK   768-scuro: tocco al 25%: «02/03/2026 crack 3-2-1 Future 35,75 $/barile» (atteso 02/03/2026 35,75)
+OK   768-scuro: tocco al 50%: «01/06/2026 crack 3-2-1 Future 45,16 $/barile» (atteso 01/06/2026 45,16)
+OK   768-scuro: tocco al 75%: «31/08/2026 crack 3-2-1 Future 73,41 $/barile» (atteso 31/08/2026 73,41)
+OK   768-scuro: tocco al 99%: «27/11/2026 crack 3-2-1 Future 37,35 $/barile» (atteso 27/11/2026 37,35)
+OK   768-scuro: tocco al 100%: «30/11/2026 crack 3-2-1 Future 36,80 $/barile» (atteso 30/11/2026 36,80)
+FAIL 768-scuro: riquadro dei valori non copre etichette, date o testi del riquadro (13 casi: 1%/50%: 01/12/2025, 30/11/2026, nota ; 1%/85%: 01/12/2025, 30/11/2026, nota ; 25%/15%: 19,65 $ ; 25%/50%: 19,65 $, 30/11/2026, nota ; 25%/85%: 30/11/2026, nota ; 50%/50%: 01/12/2025, 30/11/2026, nota)
+OK   768-scuro: bordo sinistra dell'svg (x 193): «30/11/2026 crack 3-2-1 Future 36,80 $/barile»
+OK   768-scuro: bordo destra dell'svg (x 460): «30/11/2026 crack 3-2-1 Future 36,80 $/barile»
+OK   768-scuro: tocco fuori dal grafico: riquadro chiuso ()
+OK   768-scuro: «i» al tocco: aperto dentro lo schermo, link guida.html#credito-petrolio
+OK   768-scuro: «i» chiuso con Esc
+OK   768-scuro: console senza errori né avvisi ()
+OK   768-chiaro: valore «36,80 $/barile»
+OK   768-chiaro: data «al 30/11/2026»
+OK   768-chiaro: dati «93,8° percentile della storia dal 01/11/2000 | −51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: −36,61 $ (−49,9%) dal 31/08/2026»
+OK   768-chiaro: formati: nessun «-» ASCII davanti a cifre e nessun punto decimale (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)
+OK   768-chiaro: scorrimento orizzontale: scrollWidth 768, finestra 768
+OK   768-chiaro: riquadro dentro lo schermo (box 30–738, svg fino a 461)
+OK   768-chiaro: riquadro sotto la tabella
+OK   768-chiaro: nessun testo tagliato ()
+OK   768-chiaro: blocchi del riquadro senza sovrapposizioni ()
+OK   768-chiaro: etichette del minigrafico non sovrapposte ()
+OK   768-chiaro: etichette del minigrafico dentro il riquadro ()
+OK   768-chiaro: nessuna etichetta attraversata dalla linea ()
+OK   768-chiaro: etichette del minigrafico leggibili: 10.0 px a schermo
+OK   768-chiaro: punti della linea 251 = sedute della serie 251
+OK   768-chiaro: punto più alto e più basso della linea = massimo 75.31 e minimo 19.65 della serie
+OK   768-chiaro: etichette alto/basso = 75,31 $ e 19,65 $ (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)
+OK   768-chiaro: date agli estremi 01/12/2025 e 30/11/2026
+OK   768-chiaro: punto sull'ultima seduta = fine della linea
+OK   768-chiaro: cerchio del massimo dei 12 mesi sul punto del 2026-08-28
+OK   768-chiaro: date allineate al primo e all'ultimo punto
+FAIL 768-chiaro: tocco al 0%: «null» (atteso 01/12/2025 25,77)
+OK   768-chiaro: tocco al 1%: «05/12/2025 crack 3-2-1 Future 24,36 $/barile» (atteso 05/12/2025 24,36)
+OK   768-chiaro: tocco al 25%: «02/03/2026 crack 3-2-1 Future 35,75 $/barile» (atteso 02/03/2026 35,75)
+OK   768-chiaro: tocco al 50%: «01/06/2026 crack 3-2-1 Future 45,16 $/barile» (atteso 01/06/2026 45,16)
+OK   768-chiaro: tocco al 75%: «31/08/2026 crack 3-2-1 Future 73,41 $/barile» (atteso 31/08/2026 73,41)
+OK   768-chiaro: tocco al 99%: «27/11/2026 crack 3-2-1 Future 37,35 $/barile» (atteso 27/11/2026 37,35)
+OK   768-chiaro: tocco al 100%: «30/11/2026 crack 3-2-1 Future 36,80 $/barile» (atteso 30/11/2026 36,80)
+FAIL 768-chiaro: riquadro dei valori non copre etichette, date o testi del riquadro (13 casi: 1%/50%: 01/12/2025, 30/11/2026, nota ; 1%/85%: 01/12/2025, 30/11/2026, nota ; 25%/15%: 19,65 $ ; 25%/50%: 19,65 $, 30/11/2026, nota ; 25%/85%: 30/11/2026, nota ; 50%/50%: 01/12/2025, 30/11/2026, nota)
+OK   768-chiaro: bordo sinistra dell'svg (x 193): «30/11/2026 crack 3-2-1 Future 36,80 $/barile»
+OK   768-chiaro: bordo destra dell'svg (x 460): «30/11/2026 crack 3-2-1 Future 36,80 $/barile»
+OK   768-chiaro: tocco fuori dal grafico: riquadro chiuso ()
+OK   768-chiaro: «i» al tocco: aperto dentro lo schermo, link guida.html#credito-petrolio
+OK   768-chiaro: «i» chiuso con Esc
+OK   768-chiaro: console senza errori né avvisi ()
+OK   390-scuro: valore «36,80 $/barile»
+OK   390-scuro: data «al 30/11/2026»
+OK   390-scuro: dati «93,8° percentile della storia dal 01/11/2000 | −51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: −36,61 $ (−49,9%) dal 31/08/2026»
+OK   390-scuro: formati: nessun «-» ASCII davanti a cifre e nessun punto decimale (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)
+OK   390-scuro: scorrimento orizzontale: scrollWidth 390, finestra 390
+OK   390-scuro: riquadro dentro lo schermo (box 30–360, svg fino a 352)
+OK   390-scuro: riquadro sotto la tabella
+OK   390-scuro: nessun testo tagliato ()
+OK   390-scuro: blocchi del riquadro senza sovrapposizioni ()
+OK   390-scuro: etichette del minigrafico non sovrapposte ()
+OK   390-scuro: etichette del minigrafico dentro il riquadro ()
+OK   390-scuro: nessuna etichetta attraversata dalla linea ()
+OK   390-scuro: etichette del minigrafico leggibili: 10.0 px a schermo
+OK   390-scuro: punti della linea 251 = sedute della serie 251
+OK   390-scuro: punto più alto e più basso della linea = massimo 75.31 e minimo 19.65 della serie
+OK   390-scuro: etichette alto/basso = 75,31 $ e 19,65 $ (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)
+OK   390-scuro: date agli estremi 01/12/2025 e 30/11/2026
+OK   390-scuro: punto sull'ultima seduta = fine della linea
+OK   390-scuro: cerchio del massimo dei 12 mesi sul punto del 2026-08-28
+OK   390-scuro: date allineate al primo e all'ultimo punto
+OK   390-scuro: tocco al 0%: «01/12/2025 crack 3-2-1 Future 25,77 $/barile» (atteso 01/12/2025 25,77)
+OK   390-scuro: tocco al 1%: «05/12/2025 crack 3-2-1 Future 24,36 $/barile» (atteso 05/12/2025 24,36)
+OK   390-scuro: tocco al 25%: «02/03/2026 crack 3-2-1 Future 35,75 $/barile» (atteso 02/03/2026 35,75)
+OK   390-scuro: tocco al 50%: «01/06/2026 crack 3-2-1 Future 45,16 $/barile» (atteso 01/06/2026 45,16)
+OK   390-scuro: tocco al 75%: «31/08/2026 crack 3-2-1 Future 73,41 $/barile» (atteso 31/08/2026 73,41)
+OK   390-scuro: tocco al 99%: «27/11/2026 crack 3-2-1 Future 37,35 $/barile» (atteso 27/11/2026 37,35)
+OK   390-scuro: tocco al 100%: «30/11/2026 crack 3-2-1 Future 36,80 $/barile» (atteso 30/11/2026 36,80)
+FAIL 390-scuro: riquadro dei valori non copre etichette, date o testi del riquadro (15 casi: 0%/50%: 01/12/2025, 30/11/2026, dati ; 0%/85%: 01/12/2025, 30/11/2026, dati ; 1%/50%: 01/12/2025, 30/11/2026, dati ; 1%/85%: 01/12/2025, 30/11/2026, dati ; 25%/15%: 19,65 $ ; 25%/50%: 19,65 $, 30/11/2026, dati)
+OK   390-scuro: bordo sinistra dell'svg (x 39): «30/11/2026 crack 3-2-1 Future 36,80 $/barile»
+OK   390-scuro: bordo destra dell'svg (x 351): «30/11/2026 crack 3-2-1 Future 36,80 $/barile»
+OK   390-scuro: tocco fuori dal grafico: riquadro chiuso ()
+OK   390-scuro: «i» al tocco: aperto dentro lo schermo, link guida.html#credito-petrolio
+OK   390-scuro: «i» chiuso con Esc
+OK   390-scuro: link «Nella guida»: http://127.0.0.1:8841/guida.html#credito-petrolio → titolo «Spread a 350 punti base e petrolio: verificati, non sono segnali» a 12 px (paragrafo del crack a 1212 px, finestra 844)
+OK   390-scuro: console senza errori né avvisi ()
+OK   390-chiaro: valore «36,80 $/barile»
+OK   390-chiaro: data «al 30/11/2026»
+OK   390-chiaro: dati «93,8° percentile della storia dal 01/11/2000 | −51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: −36,61 $ (−49,9%) dal 31/08/2026»
+OK   390-chiaro: formati: nessun «-» ASCII davanti a cifre e nessun punto decimale (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)
+OK   390-chiaro: scorrimento orizzontale: scrollWidth 390, finestra 390
+OK   390-chiaro: riquadro dentro lo schermo (box 30–360, svg fino a 352)
+OK   390-chiaro: riquadro sotto la tabella
+OK   390-chiaro: nessun testo tagliato ()
+OK   390-chiaro: blocchi del riquadro senza sovrapposizioni ()
+OK   390-chiaro: etichette del minigrafico non sovrapposte ()
+OK   390-chiaro: etichette del minigrafico dentro il riquadro ()
+OK   390-chiaro: nessuna etichetta attraversata dalla linea ()
+OK   390-chiaro: etichette del minigrafico leggibili: 10.0 px a schermo
+OK   390-chiaro: punti della linea 251 = sedute della serie 251
+OK   390-chiaro: punto più alto e più basso della linea = massimo 75.31 e minimo 19.65 della serie
+OK   390-chiaro: etichette alto/basso = 75,31 $ e 19,65 $ (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)
+OK   390-chiaro: date agli estremi 01/12/2025 e 30/11/2026
+OK   390-chiaro: punto sull'ultima seduta = fine della linea
+OK   390-chiaro: cerchio del massimo dei 12 mesi sul punto del 2026-08-28
+OK   390-chiaro: date allineate al primo e all'ultimo punto
+OK   390-chiaro: tocco al 0%: «01/12/2025 crack 3-2-1 Future 25,77 $/barile» (atteso 01/12/2025 25,77)
+OK   390-chiaro: tocco al 1%: «05/12/2025 crack 3-2-1 Future 24,36 $/barile» (atteso 05/12/2025 24,36)
+OK   390-chiaro: tocco al 25%: «02/03/2026 crack 3-2-1 Future 35,75 $/barile» (atteso 02/03/2026 35,75)
+OK   390-chiaro: tocco al 50%: «01/06/2026 crack 3-2-1 Future 45,16 $/barile» (atteso 01/06/2026 45,16)
+OK   390-chiaro: tocco al 75%: «31/08/2026 crack 3-2-1 Future 73,41 $/barile» (atteso 31/08/2026 73,41)
+OK   390-chiaro: tocco al 99%: «27/11/2026 crack 3-2-1 Future 37,35 $/barile» (atteso 27/11/2026 37,35)
+OK   390-chiaro: tocco al 100%: «30/11/2026 crack 3-2-1 Future 36,80 $/barile» (atteso 30/11/2026 36,80)
+FAIL 390-chiaro: riquadro dei valori non copre etichette, date o testi del riquadro (15 casi: 0%/50%: 01/12/2025, 30/11/2026, dati ; 0%/85%: 01/12/2025, 30/11/2026, dati ; 1%/50%: 01/12/2025, 30/11/2026, dati ; 1%/85%: 01/12/2025, 30/11/2026, dati ; 25%/15%: 19,65 $ ; 25%/50%: 19,65 $, 30/11/2026, dati)
+OK   390-chiaro: bordo sinistra dell'svg (x 39): «30/11/2026 crack 3-2-1 Future 36,80 $/barile»
+OK   390-chiaro: bordo destra dell'svg (x 351): «30/11/2026 crack 3-2-1 Future 36,80 $/barile»
+OK   390-chiaro: tocco fuori dal grafico: riquadro chiuso ()
+OK   390-chiaro: «i» al tocco: aperto dentro lo schermo, link guida.html#credito-petrolio
+OK   390-chiaro: «i» chiuso con Esc
+OK   390-chiaro: link «Nella guida»: http://127.0.0.1:8841/guida.html#credito-petrolio → titolo «Spread a 350 punti base e petrolio: verificati, non sono segnali» a 12 px (paragrafo del crack a 1212 px, finestra 844)
+OK   390-chiaro: console senza errori né avvisi ()
+OK   360-scuro: valore «36,80 $/barile»
+OK   360-scuro: data «al 30/11/2026»
+OK   360-scuro: dati «93,8° percentile della storia dal 01/11/2000 | −51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: −36,61 $ (−49,9%) dal 31/08/2026»
+OK   360-scuro: formati: nessun «-» ASCII davanti a cifre e nessun punto decimale (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)
+OK   360-scuro: scorrimento orizzontale: scrollWidth 360, finestra 360
+OK   360-scuro: riquadro dentro lo schermo (box 30–330, svg fino a 322)
+OK   360-scuro: riquadro sotto la tabella
+OK   360-scuro: nessun testo tagliato ()
+OK   360-scuro: blocchi del riquadro senza sovrapposizioni ()
+OK   360-scuro: etichette del minigrafico non sovrapposte ()
+OK   360-scuro: etichette del minigrafico dentro il riquadro ()
+OK   360-scuro: nessuna etichetta attraversata dalla linea ()
+OK   360-scuro: etichette del minigrafico leggibili: 10.0 px a schermo
+OK   360-scuro: punti della linea 251 = sedute della serie 251
+OK   360-scuro: punto più alto e più basso della linea = massimo 75.31 e minimo 19.65 della serie
+OK   360-scuro: etichette alto/basso = 75,31 $ e 19,65 $ (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)
+OK   360-scuro: date agli estremi 01/12/2025 e 30/11/2026
+OK   360-scuro: punto sull'ultima seduta = fine della linea
+OK   360-scuro: cerchio del massimo dei 12 mesi sul punto del 2026-08-28
+OK   360-scuro: date allineate al primo e all'ultimo punto
+OK   360-scuro: tocco al 0%: «01/12/2025 crack 3-2-1 Future 25,77 $/barile» (atteso 01/12/2025 25,77)
+OK   360-scuro: tocco al 1%: «05/12/2025 crack 3-2-1 Future 24,36 $/barile» (atteso 05/12/2025 24,36)
+OK   360-scuro: tocco al 25%: «02/03/2026 crack 3-2-1 Future 35,75 $/barile» (atteso 02/03/2026 35,75)
+OK   360-scuro: tocco al 50%: «01/06/2026 crack 3-2-1 Future 45,16 $/barile» (atteso 01/06/2026 45,16)
+OK   360-scuro: tocco al 75%: «31/08/2026 crack 3-2-1 Future 73,41 $/barile» (atteso 31/08/2026 73,41)
+OK   360-scuro: tocco al 99%: «27/11/2026 crack 3-2-1 Future 37,35 $/barile» (atteso 27/11/2026 37,35)
+OK   360-scuro: tocco al 100%: «30/11/2026 crack 3-2-1 Future 36,80 $/barile» (atteso 30/11/2026 36,80)
+FAIL 360-scuro: riquadro dei valori non copre etichette, date o testi del riquadro (15 casi: 0%/50%: 01/12/2025, 30/11/2026, dati ; 0%/85%: 01/12/2025, 30/11/2026, dati ; 1%/50%: 01/12/2025, 30/11/2026, dati ; 1%/85%: 01/12/2025, 30/11/2026, dati ; 25%/15%: 19,65 $ ; 25%/50%: 19,65 $, 30/11/2026, dati)
+OK   360-scuro: bordo sinistra dell'svg (x 39): «30/11/2026 crack 3-2-1 Future 36,80 $/barile»
+OK   360-scuro: bordo destra dell'svg (x 321): «30/11/2026 crack 3-2-1 Future 36,80 $/barile»
+OK   360-scuro: tocco fuori dal grafico: riquadro chiuso ()
+OK   360-scuro: «i» al tocco: aperto dentro lo schermo, link guida.html#credito-petrolio
+OK   360-scuro: «i» chiuso con Esc
+OK   360-scuro: console senza errori né avvisi ()
+OK   360-chiaro: valore «36,80 $/barile»
+OK   360-chiaro: data «al 30/11/2026»
+OK   360-chiaro: dati «93,8° percentile della storia dal 01/11/2000 | −51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: −36,61 $ (−49,9%) dal 31/08/2026»
+OK   360-chiaro: formati: nessun «-» ASCII davanti a cifre e nessun punto decimale (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)
+OK   360-chiaro: scorrimento orizzontale: scrollWidth 360, finestra 360
+OK   360-chiaro: riquadro dentro lo schermo (box 30–330, svg fino a 322)
+OK   360-chiaro: riquadro sotto la tabella
+OK   360-chiaro: nessun testo tagliato ()
+OK   360-chiaro: blocchi del riquadro senza sovrapposizioni ()
+OK   360-chiaro: etichette del minigrafico non sovrapposte ()
+OK   360-chiaro: etichette del minigrafico dentro il riquadro ()
+OK   360-chiaro: nessuna etichetta attraversata dalla linea ()
+OK   360-chiaro: etichette del minigrafico leggibili: 10.0 px a schermo
+OK   360-chiaro: punti della linea 251 = sedute della serie 251
+OK   360-chiaro: punto più alto e più basso della linea = massimo 75.31 e minimo 19.65 della serie
+OK   360-chiaro: etichette alto/basso = 75,31 $ e 19,65 $ (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)
+OK   360-chiaro: date agli estremi 01/12/2025 e 30/11/2026
+OK   360-chiaro: punto sull'ultima seduta = fine della linea
+OK   360-chiaro: cerchio del massimo dei 12 mesi sul punto del 2026-08-28
+OK   360-chiaro: date allineate al primo e all'ultimo punto
+OK   360-chiaro: tocco al 0%: «01/12/2025 crack 3-2-1 Future 25,77 $/barile» (atteso 01/12/2025 25,77)
+OK   360-chiaro: tocco al 1%: «05/12/2025 crack 3-2-1 Future 24,36 $/barile» (atteso 05/12/2025 24,36)
+OK   360-chiaro: tocco al 25%: «02/03/2026 crack 3-2-1 Future 35,75 $/barile» (atteso 02/03/2026 35,75)
+OK   360-chiaro: tocco al 50%: «01/06/2026 crack 3-2-1 Future 45,16 $/barile» (atteso 01/06/2026 45,16)
+OK   360-chiaro: tocco al 75%: «31/08/2026 crack 3-2-1 Future 73,41 $/barile» (atteso 31/08/2026 73,41)
+OK   360-chiaro: tocco al 99%: «27/11/2026 crack 3-2-1 Future 37,35 $/barile» (atteso 27/11/2026 37,35)
+OK   360-chiaro: tocco al 100%: «30/11/2026 crack 3-2-1 Future 36,80 $/barile» (atteso 30/11/2026 36,80)
+FAIL 360-chiaro: riquadro dei valori non copre etichette, date o testi del riquadro (15 casi: 0%/50%: 01/12/2025, 30/11/2026, dati ; 0%/85%: 01/12/2025, 30/11/2026, dati ; 1%/50%: 01/12/2025, 30/11/2026, dati ; 1%/85%: 01/12/2025, 30/11/2026, dati ; 25%/15%: 19,65 $ ; 25%/50%: 19,65 $, 30/11/2026, dati)
+OK   360-chiaro: bordo sinistra dell'svg (x 39): «30/11/2026 crack 3-2-1 Future 36,80 $/barile»
+OK   360-chiaro: bordo destra dell'svg (x 321): «30/11/2026 crack 3-2-1 Future 36,80 $/barile»
+OK   360-chiaro: tocco fuori dal grafico: riquadro chiuso ()
+OK   360-chiaro: «i» al tocco: aperto dentro lo schermo, link guida.html#credito-petrolio
+OK   360-chiaro: «i» chiuso con Esc
+OK   360-chiaro: console senza errori né avvisi ()
+
+455 ok, 16 falliti

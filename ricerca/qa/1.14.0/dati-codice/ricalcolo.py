@@ -146,6 +146,7 @@ ser = {'app_n': len(sd), 'ricalcolo_n': len(wd), 'date_uguali': sd == wd}
 ser['max_scarto_valori'] = max(abs(a - round(b, 2)) for a, b in zip(sv2, wv)) if len(sv2) == len(wv) else None
 ser['max_scarto_dal_valore_esatto'] = max(abs(a - b) for a, b in zip(sv2, wv)) if len(sv2) == len(wv) else None
 rep['serie_ultimo_anno'] = ser
+rep['serie_valori'] = {x: round(v, 2) for x, v in w}
 if not ser['date_uguali'] or (ser['max_scarto_valori'] is None or ser['max_scarto_valori'] > 0.0051):
     diff.append(['series', 'diversa', ser])
 rep['differenze_app_contro_ricalcolo'] = diff

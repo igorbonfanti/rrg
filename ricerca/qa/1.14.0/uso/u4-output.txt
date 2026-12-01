@@ -1,0 +1,51 @@
+
+--- testi dell'app ---
+title: Crack spread 3-2-1 (future) · solo riferimento
+note: Margine teorico delle raffinerie sui future di Yahoo (benzina RBOB e gasolio contro il WTI). Nel backtest non ha anticipato né il petrolio né i cali dell'S&P 500: solo riferimento, nessuna soglia e nessun segnale.
+help: Il crack spread 3-2-1 è il margine teorico di una raffineria: 2 barili di benzina e 1 di gasolio meno 3 barili di greggio, in dollari al barile, qui con i future di Yahoo (14 × (2 × RB=F + HO=F) − CL=F: benzina RBOB e gasolio ULSD in dollari al gallone, WTI). È il crack dei future: quello spot di New York pubblicato da EIA può differire di diversi dollari (dal 2000 in media 0,97 $ in meno, con scarti fino a 23,86 $ in un giorno, il 07/11/2022). Nel backtest dal 1986 non ha anticipato né i massimi del petrolio né i cali dell'S&P 500 e conta soprattutto per le raffinerie: è qui solo come riferimento. Verifica in ricerca/crack-spread/ (ramo di sviluppo).
+src: Prezzi Yahoo Finance, solo prezzo (oro, argento, rame e petrolio: future continuo; crack spread 3-2-1: future RB=F, HO=F e CL=F) · idea da una slide di Francesco Caruso (Cicli&Mercati) · livelli blu e idee del resto dell'app: Massimo Rea (quant-rea.com) · Fonti e note ↗
+aria: Crack spread 3-2-1 dei future dal 01/12/2025 al 30/11/2026: da 25,77 a 36,80 dollari al barile, massimo 75,31 il 28/08/2026
+facts: 93,8° percentile della storia dal 01/11/2000−51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026)3 mesi: −36,61 $ (−49,9%) dal 31/08/2026
+
+--- guida #crack-spread ---
+Crack spread 3-2-1 (margine delle raffinerie: 2 barili di benzina e 1 di gasolio meno 3 di greggio, in dollari al barile). Provato il 24/11/2026 con i prezzi spot EIA dal 1986 e criteri decisi prima: non è un segnale. 
+      I suoi massimi vengono prima di quelli del WTI in 7 casi su 18 (38,9%), quasi quanto a caso (32,4%).
+      Un crack estremo (sopra il 90° percentile della sua storia fino a quel giorno, o sceso di oltre il 40% in 3 mesi) è stato seguito da un calo dell'S&P 500 del 10% o più entro 12 mesi in 18 casi su 33 (54,5%), contro il 49,4% di un giorno qualsiasi, e nel 1986-2005 meno spesso della stessa regola sul petrolio (7 su 16, 43,8%, contro 6 su 11, 54,5%).
+      Per il settore energia (XLE contro SPY) aggiunge poco al petrolio (0,027 e 0,002 di R² fuori campione). Spiega invece le raffinerie: dal 2006 aggiunge 0,13 di R² al petrolio per spiegare Valero contro l'S&P 500.
+     Nella vista 0 Massimi, sotto la tabella, c'è solo come riferimento, senza soglie né colori di allarme, con i future di Yahoo aggiornati ogni notte: 14 × (2 × RB=F + HO=F) − CL=F (benzina RBOB e gasolio ULSD in dollari al gallone, WTI in dollari al barile). Mostra il valore dell'ultima seduta, il minigrafico dei 12 mesi (data e valore al passaggio del mouse o al tocco), il percentile nella storia dei future (dal 2000, il rango medio di tutti i valori), la distanza dal massimo dei 12 mesi e la variazione a 3 mesi (dalla seduta di 91 giorni prima). Il crack dei future non è quello spot del backtest (benzina convenzionale e gasolio da riscaldamento di New York): dal novembre 2000 lo spot è in media 0,97 $ più basso, con una correlazione di 0,967, ma in un giorno lo scarto è arrivato a 23,86 $ (07/11/2022) e dal 01/12/2025 al 24/11/2026 è stato in media di 2,87 $. Sono future continui (contratto più vicino): a ogni cambio di contratto il livello può saltare. Si usano solo le sedute con tutte e tre le chiusure, senza riempimenti; il 20/04/2020 (WTI a −37,63 $) è tolto. Se un future manca o è fermo da più di 4 giorni il riquadro mostra «—» e il motivo. Ricalcolo: ricerca/crack-spread/ (ramo di sviluppo): backtest con un ricalcolo indipendente in Python, e verifica dei dati dei future dell'app (script/verifica_app.py). Pochi casi: numeri indicativi.
+--- guida, voce nella sezione massimi ---
+Sotto la tabella, il crack spread 3-2-1 dei future (margine teorico delle raffinerie), solo come riferimento: nel backtest non ha anticipato né il petrolio né i cali dell'S&P 500. Cos'è, cosa mostra e i numeri della verifica in Spread a 350 punti base e petrolio.
+
+OK   guida: ancore #crack-spread c'è, #credito-petrolio c'è, #fonti-ath c'è, #massimi c'è
+OK   guida: link interni dei testi nuovi: #ath ok, #credito-petrolio ok
+OK   testi: titolo: future e solo riferimento
+OK   testi: nota: solo riferimento e nessun segnale
+OK   testi: nota: nel backtest non ha anticipato petrolio né borsa
+OK   testi: «i»: crack dei future, lo spot può differire
+OK   testi: «i»: backtest senza anticipo e solo riferimento
+OK   testi: nota del riquadro: dice future (non spot)
+FAIL testi: nota del riquadro: dice che lo spot può differire
+OK   testi: guida #crack-spread: non è un segnale
+OK   testi: guida #crack-spread: future e spot diversi
+OK   testi: guida #crack-spread: solo come riferimento
+FAIL testi: guida #crack-spread: dice «non ha anticipato» in chiaro
+OK   testi: guida, voce dei massimi: solo riferimento e non ha anticipato
+OK   testi: fonti: future, diverso dallo spot EIA
+OK   parole: title: nessuna parola da segnale
+OK   parole: note: nessuna parola da segnale
+OK   parole: help: nessuna parola da segnale
+OK   parole: src: nessuna parola da segnale
+OK   parole: aria: nessuna parola da segnale
+OK   parole: facts: nessuna parola da segnale
+FAIL parole: guida crack: trovate «allarme»
+OK   parole: guida voce massimi: nessuna parola da segnale
+frasi con «estremo» nella guida: [
+  '\n' +
+    "      Un crack estremo (sopra il 90° percentile della sua storia fino a quel giorno, o sceso di oltre il 40% in 3 mesi) è stato seguito da un calo dell'S&P 500 del 10% o più entro 12 mesi in 18 casi su 33 (54,5%), contro il 49,4% di un giorno qualsiasi, e nel 1986-2005 meno spesso della stessa regola sul petrolio (7 su 16, 43,8%, contro 6 su 11, 54,5%)."
+]
+OK   guida 1440-scuro: guida.html#crack-spread: paragrafo a 0 px, scorrimento 1440/1440, errori 0
+OK   guida 1440-chiaro: guida.html#crack-spread: paragrafo a 0 px, scorrimento 1440/1440, errori 0
+OK   guida 390-scuro: guida.html#crack-spread: paragrafo a 0 px, scorrimento 390/390, errori 0
+OK   guida 390-chiaro: guida.html#crack-spread: paragrafo a 0 px, scorrimento 390/390, errori 0
+
+24 ok, 3 falliti

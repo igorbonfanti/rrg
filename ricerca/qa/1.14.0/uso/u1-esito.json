@@ -1,0 +1,2357 @@
+[
+ {
+  "ok": true,
+  "id": "file",
+  "msg": "ultimo punto della serie = last/asOf (36.8 2026-11-30)"
+ },
+ {
+  "ok": true,
+  "id": "file",
+  "msg": "last ricalcolato dalle tre chiusure: 36.7988 contro 36.8"
+ },
+ {
+  "ok": true,
+  "id": "file",
+  "msg": "max12 = massimo della serie dopo 2025-11-30"
+ },
+ {
+  "ok": true,
+  "id": "file",
+  "msg": "distPct ricalcolato -51.14 contro -51.1"
+ },
+ {
+  "ok": true,
+  "id": "file",
+  "msg": "chg3m: valore del 2026-08-31 nella serie 73.41 (file 73.41), differenza -36.61 (file -36.61)"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "valore «36,80 $/barile»"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "data «al 30/11/2026»"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "dati «93,8° percentile della storia dal 01/11/2000 | −51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: −36,61 $ (−49,9%) dal 31/08/2026»"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "formati: nessun «-» ASCII davanti a cifre e nessun punto decimale (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "scorrimento orizzontale: scrollWidth 1440, finestra 1440"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "riquadro dentro lo schermo (box 30–1410, svg fino a 752)"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "riquadro sotto la tabella"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "nessun testo tagliato ()"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "blocchi del riquadro senza sovrapposizioni ()"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "etichette del minigrafico non sovrapposte ()"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "etichette del minigrafico dentro il riquadro ()"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "nessuna etichetta attraversata dalla linea ()"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "etichette del minigrafico leggibili: 10.0 px a schermo"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "punti della linea 251 = sedute della serie 251"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "punto più alto e più basso della linea = massimo 75.31 e minimo 19.65 della serie"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "etichette alto/basso = 75,31 $ e 19,65 $ (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "date agli estremi 01/12/2025 e 30/11/2026"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "punto sull'ultima seduta = fine della linea"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "cerchio del massimo dei 12 mesi sul punto del 2026-08-28"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "date allineate al primo e all'ultimo punto"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "mouse al 0%: «01/12/2025 crack 3-2-1 Future 25,77 $/barile» (atteso 01/12/2025 25,77)"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "mouse al 1%: «05/12/2025 crack 3-2-1 Future 24,36 $/barile» (atteso 05/12/2025 24,36)"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "mouse al 25%: «02/03/2026 crack 3-2-1 Future 35,75 $/barile» (atteso 02/03/2026 35,75)"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "mouse al 50%: «01/06/2026 crack 3-2-1 Future 45,16 $/barile» (atteso 01/06/2026 45,16)"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "mouse al 75%: «31/08/2026 crack 3-2-1 Future 73,41 $/barile» (atteso 31/08/2026 73,41)"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "mouse al 99%: «27/11/2026 crack 3-2-1 Future 37,35 $/barile» (atteso 27/11/2026 37,35)"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "mouse al 100%: «30/11/2026 crack 3-2-1 Future 36,80 $/barile» (atteso 30/11/2026 36,80)"
+ },
+ {
+  "ok": false,
+  "id": "1440-scuro",
+  "msg": "riquadro dei valori non copre etichette, date o testi del riquadro (14 casi: 0%/50%: 01/12/2025, nota ; 0%/85%: 01/12/2025, nota ; 1%/50%: 01/12/2025, nota ; 1%/85%: 01/12/2025, nota ; 25%/50%: nota ; 25%/85%: nota)"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "bordo sinistra dell'svg (x 193): nessun riquadro"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "bordo destra dell'svg (x 751): nessun riquadro"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "Esc col riquadro aperto e il mouse sul grafico: resta aperto (come gli altri grafici)"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "uscita dal grafico: riquadro chiuso ()"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "linea verticale e punto nascosti all'uscita (hidden,hidden)"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "«i» al passaggio del mouse: aperto"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "«i» chiuso uscendo col mouse"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "«i» al clic: aperto dentro lo schermo, link guida.html#credito-petrolio"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "«i» chiuso con Esc"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "«i» raggiunto con Tab (1 pressioni dalla nota sopra)"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "«i» aperto con Invio"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "Tab dentro il riquadro arriva al link «Nella guida ↗»"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "Esc chiude e il focus torna sul bottone"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "«i» aperto con Spazio"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "link «Nella guida»: http://127.0.0.1:8841/guida.html#credito-petrolio → titolo «Spread a 350 punti base e petrolio: verificati, non sono segnali» a 12 px (paragrafo del crack a 504 px, finestra 900)"
+ },
+ {
+  "ok": true,
+  "id": "1440-scuro",
+  "msg": "console senza errori né avvisi ()"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "valore «36,80 $/barile»"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "data «al 30/11/2026»"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "dati «93,8° percentile della storia dal 01/11/2000 | −51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: −36,61 $ (−49,9%) dal 31/08/2026»"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "formati: nessun «-» ASCII davanti a cifre e nessun punto decimale (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "scorrimento orizzontale: scrollWidth 1440, finestra 1440"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "riquadro dentro lo schermo (box 30–1410, svg fino a 752)"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "riquadro sotto la tabella"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "nessun testo tagliato ()"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "blocchi del riquadro senza sovrapposizioni ()"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "etichette del minigrafico non sovrapposte ()"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "etichette del minigrafico dentro il riquadro ()"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "nessuna etichetta attraversata dalla linea ()"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "etichette del minigrafico leggibili: 10.0 px a schermo"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "punti della linea 251 = sedute della serie 251"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "punto più alto e più basso della linea = massimo 75.31 e minimo 19.65 della serie"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "etichette alto/basso = 75,31 $ e 19,65 $ (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "date agli estremi 01/12/2025 e 30/11/2026"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "punto sull'ultima seduta = fine della linea"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "cerchio del massimo dei 12 mesi sul punto del 2026-08-28"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "date allineate al primo e all'ultimo punto"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "mouse al 0%: «01/12/2025 crack 3-2-1 Future 25,77 $/barile» (atteso 01/12/2025 25,77)"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "mouse al 1%: «05/12/2025 crack 3-2-1 Future 24,36 $/barile» (atteso 05/12/2025 24,36)"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "mouse al 25%: «02/03/2026 crack 3-2-1 Future 35,75 $/barile» (atteso 02/03/2026 35,75)"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "mouse al 50%: «01/06/2026 crack 3-2-1 Future 45,16 $/barile» (atteso 01/06/2026 45,16)"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "mouse al 75%: «31/08/2026 crack 3-2-1 Future 73,41 $/barile» (atteso 31/08/2026 73,41)"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "mouse al 99%: «27/11/2026 crack 3-2-1 Future 37,35 $/barile» (atteso 27/11/2026 37,35)"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "mouse al 100%: «30/11/2026 crack 3-2-1 Future 36,80 $/barile» (atteso 30/11/2026 36,80)"
+ },
+ {
+  "ok": false,
+  "id": "1440-chiaro",
+  "msg": "riquadro dei valori non copre etichette, date o testi del riquadro (14 casi: 0%/50%: 01/12/2025, nota ; 0%/85%: 01/12/2025, nota ; 1%/50%: 01/12/2025, nota ; 1%/85%: 01/12/2025, nota ; 25%/50%: nota ; 25%/85%: nota)"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "bordo sinistra dell'svg (x 193): nessun riquadro"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "bordo destra dell'svg (x 751): nessun riquadro"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "Esc col riquadro aperto e il mouse sul grafico: resta aperto (come gli altri grafici)"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "uscita dal grafico: riquadro chiuso ()"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "linea verticale e punto nascosti all'uscita (hidden,hidden)"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "«i» al passaggio del mouse: aperto"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "«i» chiuso uscendo col mouse"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "«i» al clic: aperto dentro lo schermo, link guida.html#credito-petrolio"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "«i» chiuso con Esc"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "«i» raggiunto con Tab (1 pressioni dalla nota sopra)"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "«i» aperto con Invio"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "Tab dentro il riquadro arriva al link «Nella guida ↗»"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "Esc chiude e il focus torna sul bottone"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "«i» aperto con Spazio"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "link «Nella guida»: http://127.0.0.1:8841/guida.html#credito-petrolio → titolo «Spread a 350 punti base e petrolio: verificati, non sono segnali» a 12 px (paragrafo del crack a 504 px, finestra 900)"
+ },
+ {
+  "ok": true,
+  "id": "1440-chiaro",
+  "msg": "console senza errori né avvisi ()"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "valore «36,80 $/barile»"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "data «al 30/11/2026»"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "dati «93,8° percentile della storia dal 01/11/2000 | −51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: −36,61 $ (−49,9%) dal 31/08/2026»"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "formati: nessun «-» ASCII davanti a cifre e nessun punto decimale (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "scorrimento orizzontale: scrollWidth 1280, finestra 1280"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "riquadro dentro lo schermo (box 30–1250, svg fino a 717)"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "riquadro sotto la tabella"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "nessun testo tagliato ()"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "blocchi del riquadro senza sovrapposizioni ()"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "etichette del minigrafico non sovrapposte ()"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "etichette del minigrafico dentro il riquadro ()"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "nessuna etichetta attraversata dalla linea ()"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "etichette del minigrafico leggibili: 10.0 px a schermo"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "punti della linea 251 = sedute della serie 251"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "punto più alto e più basso della linea = massimo 75.31 e minimo 19.65 della serie"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "etichette alto/basso = 75,31 $ e 19,65 $ (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "date agli estremi 01/12/2025 e 30/11/2026"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "punto sull'ultima seduta = fine della linea"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "cerchio del massimo dei 12 mesi sul punto del 2026-08-28"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "date allineate al primo e all'ultimo punto"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "mouse al 0%: «01/12/2025 crack 3-2-1 Future 25,77 $/barile» (atteso 01/12/2025 25,77)"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "mouse al 1%: «05/12/2025 crack 3-2-1 Future 24,36 $/barile» (atteso 05/12/2025 24,36)"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "mouse al 25%: «02/03/2026 crack 3-2-1 Future 35,75 $/barile» (atteso 02/03/2026 35,75)"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "mouse al 50%: «01/06/2026 crack 3-2-1 Future 45,16 $/barile» (atteso 01/06/2026 45,16)"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "mouse al 75%: «31/08/2026 crack 3-2-1 Future 73,41 $/barile» (atteso 31/08/2026 73,41)"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "mouse al 99%: «27/11/2026 crack 3-2-1 Future 37,35 $/barile» (atteso 27/11/2026 37,35)"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "mouse al 100%: «30/11/2026 crack 3-2-1 Future 36,80 $/barile» (atteso 30/11/2026 36,80)"
+ },
+ {
+  "ok": false,
+  "id": "1280-scuro",
+  "msg": "riquadro dei valori non copre etichette, date o testi del riquadro (14 casi: 0%/50%: 01/12/2025, nota ; 0%/85%: 01/12/2025, nota ; 1%/50%: 01/12/2025, nota ; 1%/85%: 01/12/2025, nota ; 25%/50%: nota ; 25%/85%: nota)"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "bordo sinistra dell'svg (x 193): nessun riquadro"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "bordo destra dell'svg (x 716): nessun riquadro"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "Esc col riquadro aperto e il mouse sul grafico: resta aperto (come gli altri grafici)"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "uscita dal grafico: riquadro chiuso ()"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "linea verticale e punto nascosti all'uscita (hidden,hidden)"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "«i» al passaggio del mouse: aperto"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "«i» chiuso uscendo col mouse"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "«i» al clic: aperto dentro lo schermo, link guida.html#credito-petrolio"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "«i» chiuso con Esc"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "«i» raggiunto con Tab (1 pressioni dalla nota sopra)"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "«i» aperto con Invio"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "Tab dentro il riquadro arriva al link «Nella guida ↗»"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "Esc chiude e il focus torna sul bottone"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "«i» aperto con Spazio"
+ },
+ {
+  "ok": true,
+  "id": "1280-scuro",
+  "msg": "console senza errori né avvisi ()"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "valore «36,80 $/barile»"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "data «al 30/11/2026»"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "dati «93,8° percentile della storia dal 01/11/2000 | −51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: −36,61 $ (−49,9%) dal 31/08/2026»"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "formati: nessun «-» ASCII davanti a cifre e nessun punto decimale (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "scorrimento orizzontale: scrollWidth 1280, finestra 1280"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "riquadro dentro lo schermo (box 30–1250, svg fino a 717)"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "riquadro sotto la tabella"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "nessun testo tagliato ()"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "blocchi del riquadro senza sovrapposizioni ()"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "etichette del minigrafico non sovrapposte ()"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "etichette del minigrafico dentro il riquadro ()"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "nessuna etichetta attraversata dalla linea ()"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "etichette del minigrafico leggibili: 10.0 px a schermo"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "punti della linea 251 = sedute della serie 251"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "punto più alto e più basso della linea = massimo 75.31 e minimo 19.65 della serie"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "etichette alto/basso = 75,31 $ e 19,65 $ (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "date agli estremi 01/12/2025 e 30/11/2026"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "punto sull'ultima seduta = fine della linea"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "cerchio del massimo dei 12 mesi sul punto del 2026-08-28"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "date allineate al primo e all'ultimo punto"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "mouse al 0%: «01/12/2025 crack 3-2-1 Future 25,77 $/barile» (atteso 01/12/2025 25,77)"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "mouse al 1%: «05/12/2025 crack 3-2-1 Future 24,36 $/barile» (atteso 05/12/2025 24,36)"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "mouse al 25%: «02/03/2026 crack 3-2-1 Future 35,75 $/barile» (atteso 02/03/2026 35,75)"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "mouse al 50%: «01/06/2026 crack 3-2-1 Future 45,16 $/barile» (atteso 01/06/2026 45,16)"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "mouse al 75%: «31/08/2026 crack 3-2-1 Future 73,41 $/barile» (atteso 31/08/2026 73,41)"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "mouse al 99%: «27/11/2026 crack 3-2-1 Future 37,35 $/barile» (atteso 27/11/2026 37,35)"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "mouse al 100%: «30/11/2026 crack 3-2-1 Future 36,80 $/barile» (atteso 30/11/2026 36,80)"
+ },
+ {
+  "ok": false,
+  "id": "1280-chiaro",
+  "msg": "riquadro dei valori non copre etichette, date o testi del riquadro (14 casi: 0%/50%: 01/12/2025, nota ; 0%/85%: 01/12/2025, nota ; 1%/50%: 01/12/2025, nota ; 1%/85%: 01/12/2025, nota ; 25%/50%: nota ; 25%/85%: nota)"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "bordo sinistra dell'svg (x 193): nessun riquadro"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "bordo destra dell'svg (x 716): nessun riquadro"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "Esc col riquadro aperto e il mouse sul grafico: resta aperto (come gli altri grafici)"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "uscita dal grafico: riquadro chiuso ()"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "linea verticale e punto nascosti all'uscita (hidden,hidden)"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "«i» al passaggio del mouse: aperto"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "«i» chiuso uscendo col mouse"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "«i» al clic: aperto dentro lo schermo, link guida.html#credito-petrolio"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "«i» chiuso con Esc"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "«i» raggiunto con Tab (1 pressioni dalla nota sopra)"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "«i» aperto con Invio"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "Tab dentro il riquadro arriva al link «Nella guida ↗»"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "Esc chiude e il focus torna sul bottone"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "«i» aperto con Spazio"
+ },
+ {
+  "ok": true,
+  "id": "1280-chiaro",
+  "msg": "console senza errori né avvisi ()"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "valore «36,80 $/barile»"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "data «al 30/11/2026»"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "dati «93,8° percentile della storia dal 01/11/2000 | −51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: −36,61 $ (−49,9%) dal 31/08/2026»"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "formati: nessun «-» ASCII davanti a cifre e nessun punto decimale (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "scorrimento orizzontale: scrollWidth 1024, finestra 1024"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "riquadro dentro lo schermo (box 30–994, svg fino a 589)"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "riquadro sotto la tabella"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "nessun testo tagliato ()"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "blocchi del riquadro senza sovrapposizioni ()"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "etichette del minigrafico non sovrapposte ()"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "etichette del minigrafico dentro il riquadro ()"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "nessuna etichetta attraversata dalla linea ()"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "etichette del minigrafico leggibili: 10.0 px a schermo"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "punti della linea 251 = sedute della serie 251"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "punto più alto e più basso della linea = massimo 75.31 e minimo 19.65 della serie"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "etichette alto/basso = 75,31 $ e 19,65 $ (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "date agli estremi 01/12/2025 e 30/11/2026"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "punto sull'ultima seduta = fine della linea"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "cerchio del massimo dei 12 mesi sul punto del 2026-08-28"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "date allineate al primo e all'ultimo punto"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "mouse al 0%: «01/12/2025 crack 3-2-1 Future 25,77 $/barile» (atteso 01/12/2025 25,77)"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "mouse al 1%: «05/12/2025 crack 3-2-1 Future 24,36 $/barile» (atteso 05/12/2025 24,36)"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "mouse al 25%: «02/03/2026 crack 3-2-1 Future 35,75 $/barile» (atteso 02/03/2026 35,75)"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "mouse al 50%: «01/06/2026 crack 3-2-1 Future 45,16 $/barile» (atteso 01/06/2026 45,16)"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "mouse al 75%: «31/08/2026 crack 3-2-1 Future 73,41 $/barile» (atteso 31/08/2026 73,41)"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "mouse al 99%: «27/11/2026 crack 3-2-1 Future 37,35 $/barile» (atteso 27/11/2026 37,35)"
+ },
+ {
+  "ok": null,
+  "id": "1024-scuro",
+  "msg": "mouse al 100%: «null» (atteso 30/11/2026 36,80)"
+ },
+ {
+  "ok": false,
+  "id": "1024-scuro",
+  "msg": "riquadro dei valori non copre etichette, date o testi del riquadro (13 casi: 0%/50%: 01/12/2025, nota ; 0%/85%: 01/12/2025, nota ; 1%/50%: 01/12/2025, nota ; 1%/85%: 01/12/2025, nota ; 25%/50%: 30/11/2026, nota ; 25%/85%: 30/11/2026, nota)"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "bordo sinistra dell'svg (x 193): nessun riquadro"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "bordo destra dell'svg (x 588): nessun riquadro"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "Esc col riquadro aperto e il mouse sul grafico: resta aperto (come gli altri grafici)"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "uscita dal grafico: riquadro chiuso ()"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "linea verticale e punto nascosti all'uscita (hidden,hidden)"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "«i» al passaggio del mouse: aperto"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "«i» chiuso uscendo col mouse"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "«i» al clic: aperto dentro lo schermo, link guida.html#credito-petrolio"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "«i» chiuso con Esc"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "«i» raggiunto con Tab (1 pressioni dalla nota sopra)"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "«i» aperto con Invio"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "Tab dentro il riquadro arriva al link «Nella guida ↗»"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "Esc chiude e il focus torna sul bottone"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "«i» aperto con Spazio"
+ },
+ {
+  "ok": true,
+  "id": "1024-scuro",
+  "msg": "console senza errori né avvisi ()"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "valore «36,80 $/barile»"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "data «al 30/11/2026»"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "dati «93,8° percentile della storia dal 01/11/2000 | −51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: −36,61 $ (−49,9%) dal 31/08/2026»"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "formati: nessun «-» ASCII davanti a cifre e nessun punto decimale (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "scorrimento orizzontale: scrollWidth 1024, finestra 1024"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "riquadro dentro lo schermo (box 30–994, svg fino a 589)"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "riquadro sotto la tabella"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "nessun testo tagliato ()"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "blocchi del riquadro senza sovrapposizioni ()"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "etichette del minigrafico non sovrapposte ()"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "etichette del minigrafico dentro il riquadro ()"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "nessuna etichetta attraversata dalla linea ()"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "etichette del minigrafico leggibili: 10.0 px a schermo"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "punti della linea 251 = sedute della serie 251"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "punto più alto e più basso della linea = massimo 75.31 e minimo 19.65 della serie"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "etichette alto/basso = 75,31 $ e 19,65 $ (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "date agli estremi 01/12/2025 e 30/11/2026"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "punto sull'ultima seduta = fine della linea"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "cerchio del massimo dei 12 mesi sul punto del 2026-08-28"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "date allineate al primo e all'ultimo punto"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "mouse al 0%: «01/12/2025 crack 3-2-1 Future 25,77 $/barile» (atteso 01/12/2025 25,77)"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "mouse al 1%: «05/12/2025 crack 3-2-1 Future 24,36 $/barile» (atteso 05/12/2025 24,36)"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "mouse al 25%: «02/03/2026 crack 3-2-1 Future 35,75 $/barile» (atteso 02/03/2026 35,75)"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "mouse al 50%: «01/06/2026 crack 3-2-1 Future 45,16 $/barile» (atteso 01/06/2026 45,16)"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "mouse al 75%: «31/08/2026 crack 3-2-1 Future 73,41 $/barile» (atteso 31/08/2026 73,41)"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "mouse al 99%: «27/11/2026 crack 3-2-1 Future 37,35 $/barile» (atteso 27/11/2026 37,35)"
+ },
+ {
+  "ok": null,
+  "id": "1024-chiaro",
+  "msg": "mouse al 100%: «null» (atteso 30/11/2026 36,80)"
+ },
+ {
+  "ok": false,
+  "id": "1024-chiaro",
+  "msg": "riquadro dei valori non copre etichette, date o testi del riquadro (13 casi: 0%/50%: 01/12/2025, nota ; 0%/85%: 01/12/2025, nota ; 1%/50%: 01/12/2025, nota ; 1%/85%: 01/12/2025, nota ; 25%/50%: 30/11/2026, nota ; 25%/85%: 30/11/2026, nota)"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "bordo sinistra dell'svg (x 193): nessun riquadro"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "bordo destra dell'svg (x 588): nessun riquadro"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "Esc col riquadro aperto e il mouse sul grafico: resta aperto (come gli altri grafici)"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "uscita dal grafico: riquadro chiuso ()"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "linea verticale e punto nascosti all'uscita (hidden,hidden)"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "«i» al passaggio del mouse: aperto"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "«i» chiuso uscendo col mouse"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "«i» al clic: aperto dentro lo schermo, link guida.html#credito-petrolio"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "«i» chiuso con Esc"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "«i» raggiunto con Tab (1 pressioni dalla nota sopra)"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "«i» aperto con Invio"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "Tab dentro il riquadro arriva al link «Nella guida ↗»"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "Esc chiude e il focus torna sul bottone"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "«i» aperto con Spazio"
+ },
+ {
+  "ok": true,
+  "id": "1024-chiaro",
+  "msg": "console senza errori né avvisi ()"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "valore «36,80 $/barile»"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "data «al 30/11/2026»"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "dati «93,8° percentile della storia dal 01/11/2000 | −51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: −36,61 $ (−49,9%) dal 31/08/2026»"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "formati: nessun «-» ASCII davanti a cifre e nessun punto decimale (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "scorrimento orizzontale: scrollWidth 768, finestra 768"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "riquadro dentro lo schermo (box 30–738, svg fino a 461)"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "riquadro sotto la tabella"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "nessun testo tagliato ()"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "blocchi del riquadro senza sovrapposizioni ()"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "etichette del minigrafico non sovrapposte ()"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "etichette del minigrafico dentro il riquadro ()"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "nessuna etichetta attraversata dalla linea ()"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "etichette del minigrafico leggibili: 10.0 px a schermo"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "punti della linea 251 = sedute della serie 251"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "punto più alto e più basso della linea = massimo 75.31 e minimo 19.65 della serie"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "etichette alto/basso = 75,31 $ e 19,65 $ (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "date agli estremi 01/12/2025 e 30/11/2026"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "punto sull'ultima seduta = fine della linea"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "cerchio del massimo dei 12 mesi sul punto del 2026-08-28"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "date allineate al primo e all'ultimo punto"
+ },
+ {
+  "ok": null,
+  "id": "768-scuro",
+  "msg": "tocco al 0%: «null» (atteso 01/12/2025 25,77)"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "tocco al 1%: «05/12/2025 crack 3-2-1 Future 24,36 $/barile» (atteso 05/12/2025 24,36)"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "tocco al 25%: «02/03/2026 crack 3-2-1 Future 35,75 $/barile» (atteso 02/03/2026 35,75)"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "tocco al 50%: «01/06/2026 crack 3-2-1 Future 45,16 $/barile» (atteso 01/06/2026 45,16)"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "tocco al 75%: «31/08/2026 crack 3-2-1 Future 73,41 $/barile» (atteso 31/08/2026 73,41)"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "tocco al 99%: «27/11/2026 crack 3-2-1 Future 37,35 $/barile» (atteso 27/11/2026 37,35)"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "tocco al 100%: «30/11/2026 crack 3-2-1 Future 36,80 $/barile» (atteso 30/11/2026 36,80)"
+ },
+ {
+  "ok": false,
+  "id": "768-scuro",
+  "msg": "riquadro dei valori non copre etichette, date o testi del riquadro (13 casi: 1%/50%: 01/12/2025, 30/11/2026, nota ; 1%/85%: 01/12/2025, 30/11/2026, nota ; 25%/15%: 19,65 $ ; 25%/50%: 19,65 $, 30/11/2026, nota ; 25%/85%: 30/11/2026, nota ; 50%/50%: 01/12/2025, 30/11/2026, nota)"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "bordo sinistra dell'svg (x 193): «30/11/2026 crack 3-2-1 Future 36,80 $/barile»"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "bordo destra dell'svg (x 460): «30/11/2026 crack 3-2-1 Future 36,80 $/barile»"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "tocco fuori dal grafico: riquadro chiuso ()"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "«i» al tocco: aperto dentro lo schermo, link guida.html#credito-petrolio"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "«i» chiuso con Esc"
+ },
+ {
+  "ok": true,
+  "id": "768-scuro",
+  "msg": "console senza errori né avvisi ()"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "valore «36,80 $/barile»"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "data «al 30/11/2026»"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "dati «93,8° percentile della storia dal 01/11/2000 | −51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: −36,61 $ (−49,9%) dal 31/08/2026»"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "formati: nessun «-» ASCII davanti a cifre e nessun punto decimale (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "scorrimento orizzontale: scrollWidth 768, finestra 768"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "riquadro dentro lo schermo (box 30–738, svg fino a 461)"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "riquadro sotto la tabella"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "nessun testo tagliato ()"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "blocchi del riquadro senza sovrapposizioni ()"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "etichette del minigrafico non sovrapposte ()"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "etichette del minigrafico dentro il riquadro ()"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "nessuna etichetta attraversata dalla linea ()"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "etichette del minigrafico leggibili: 10.0 px a schermo"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "punti della linea 251 = sedute della serie 251"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "punto più alto e più basso della linea = massimo 75.31 e minimo 19.65 della serie"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "etichette alto/basso = 75,31 $ e 19,65 $ (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "date agli estremi 01/12/2025 e 30/11/2026"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "punto sull'ultima seduta = fine della linea"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "cerchio del massimo dei 12 mesi sul punto del 2026-08-28"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "date allineate al primo e all'ultimo punto"
+ },
+ {
+  "ok": null,
+  "id": "768-chiaro",
+  "msg": "tocco al 0%: «null» (atteso 01/12/2025 25,77)"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "tocco al 1%: «05/12/2025 crack 3-2-1 Future 24,36 $/barile» (atteso 05/12/2025 24,36)"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "tocco al 25%: «02/03/2026 crack 3-2-1 Future 35,75 $/barile» (atteso 02/03/2026 35,75)"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "tocco al 50%: «01/06/2026 crack 3-2-1 Future 45,16 $/barile» (atteso 01/06/2026 45,16)"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "tocco al 75%: «31/08/2026 crack 3-2-1 Future 73,41 $/barile» (atteso 31/08/2026 73,41)"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "tocco al 99%: «27/11/2026 crack 3-2-1 Future 37,35 $/barile» (atteso 27/11/2026 37,35)"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "tocco al 100%: «30/11/2026 crack 3-2-1 Future 36,80 $/barile» (atteso 30/11/2026 36,80)"
+ },
+ {
+  "ok": false,
+  "id": "768-chiaro",
+  "msg": "riquadro dei valori non copre etichette, date o testi del riquadro (13 casi: 1%/50%: 01/12/2025, 30/11/2026, nota ; 1%/85%: 01/12/2025, 30/11/2026, nota ; 25%/15%: 19,65 $ ; 25%/50%: 19,65 $, 30/11/2026, nota ; 25%/85%: 30/11/2026, nota ; 50%/50%: 01/12/2025, 30/11/2026, nota)"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "bordo sinistra dell'svg (x 193): «30/11/2026 crack 3-2-1 Future 36,80 $/barile»"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "bordo destra dell'svg (x 460): «30/11/2026 crack 3-2-1 Future 36,80 $/barile»"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "tocco fuori dal grafico: riquadro chiuso ()"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "«i» al tocco: aperto dentro lo schermo, link guida.html#credito-petrolio"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "«i» chiuso con Esc"
+ },
+ {
+  "ok": true,
+  "id": "768-chiaro",
+  "msg": "console senza errori né avvisi ()"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "valore «36,80 $/barile»"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "data «al 30/11/2026»"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "dati «93,8° percentile della storia dal 01/11/2000 | −51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: −36,61 $ (−49,9%) dal 31/08/2026»"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "formati: nessun «-» ASCII davanti a cifre e nessun punto decimale (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "scorrimento orizzontale: scrollWidth 390, finestra 390"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "riquadro dentro lo schermo (box 30–360, svg fino a 352)"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "riquadro sotto la tabella"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "nessun testo tagliato ()"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "blocchi del riquadro senza sovrapposizioni ()"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "etichette del minigrafico non sovrapposte ()"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "etichette del minigrafico dentro il riquadro ()"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "nessuna etichetta attraversata dalla linea ()"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "etichette del minigrafico leggibili: 10.0 px a schermo"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "punti della linea 251 = sedute della serie 251"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "punto più alto e più basso della linea = massimo 75.31 e minimo 19.65 della serie"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "etichette alto/basso = 75,31 $ e 19,65 $ (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "date agli estremi 01/12/2025 e 30/11/2026"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "punto sull'ultima seduta = fine della linea"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "cerchio del massimo dei 12 mesi sul punto del 2026-08-28"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "date allineate al primo e all'ultimo punto"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "tocco al 0%: «01/12/2025 crack 3-2-1 Future 25,77 $/barile» (atteso 01/12/2025 25,77)"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "tocco al 1%: «05/12/2025 crack 3-2-1 Future 24,36 $/barile» (atteso 05/12/2025 24,36)"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "tocco al 25%: «02/03/2026 crack 3-2-1 Future 35,75 $/barile» (atteso 02/03/2026 35,75)"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "tocco al 50%: «01/06/2026 crack 3-2-1 Future 45,16 $/barile» (atteso 01/06/2026 45,16)"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "tocco al 75%: «31/08/2026 crack 3-2-1 Future 73,41 $/barile» (atteso 31/08/2026 73,41)"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "tocco al 99%: «27/11/2026 crack 3-2-1 Future 37,35 $/barile» (atteso 27/11/2026 37,35)"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "tocco al 100%: «30/11/2026 crack 3-2-1 Future 36,80 $/barile» (atteso 30/11/2026 36,80)"
+ },
+ {
+  "ok": false,
+  "id": "390-scuro",
+  "msg": "riquadro dei valori non copre etichette, date o testi del riquadro (15 casi: 0%/50%: 01/12/2025, 30/11/2026, dati ; 0%/85%: 01/12/2025, 30/11/2026, dati ; 1%/50%: 01/12/2025, 30/11/2026, dati ; 1%/85%: 01/12/2025, 30/11/2026, dati ; 25%/15%: 19,65 $ ; 25%/50%: 19,65 $, 30/11/2026, dati)"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "bordo sinistra dell'svg (x 39): «30/11/2026 crack 3-2-1 Future 36,80 $/barile»"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "bordo destra dell'svg (x 351): «30/11/2026 crack 3-2-1 Future 36,80 $/barile»"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "tocco fuori dal grafico: riquadro chiuso ()"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "«i» al tocco: aperto dentro lo schermo, link guida.html#credito-petrolio"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "«i» chiuso con Esc"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "link «Nella guida»: http://127.0.0.1:8841/guida.html#credito-petrolio → titolo «Spread a 350 punti base e petrolio: verificati, non sono segnali» a 12 px (paragrafo del crack a 1212 px, finestra 844)"
+ },
+ {
+  "ok": true,
+  "id": "390-scuro",
+  "msg": "console senza errori né avvisi ()"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "valore «36,80 $/barile»"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "data «al 30/11/2026»"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "dati «93,8° percentile della storia dal 01/11/2000 | −51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: −36,61 $ (−49,9%) dal 31/08/2026»"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "formati: nessun «-» ASCII davanti a cifre e nessun punto decimale (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "scorrimento orizzontale: scrollWidth 390, finestra 390"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "riquadro dentro lo schermo (box 30–360, svg fino a 352)"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "riquadro sotto la tabella"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "nessun testo tagliato ()"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "blocchi del riquadro senza sovrapposizioni ()"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "etichette del minigrafico non sovrapposte ()"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "etichette del minigrafico dentro il riquadro ()"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "nessuna etichetta attraversata dalla linea ()"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "etichette del minigrafico leggibili: 10.0 px a schermo"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "punti della linea 251 = sedute della serie 251"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "punto più alto e più basso della linea = massimo 75.31 e minimo 19.65 della serie"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "etichette alto/basso = 75,31 $ e 19,65 $ (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "date agli estremi 01/12/2025 e 30/11/2026"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "punto sull'ultima seduta = fine della linea"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "cerchio del massimo dei 12 mesi sul punto del 2026-08-28"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "date allineate al primo e all'ultimo punto"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "tocco al 0%: «01/12/2025 crack 3-2-1 Future 25,77 $/barile» (atteso 01/12/2025 25,77)"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "tocco al 1%: «05/12/2025 crack 3-2-1 Future 24,36 $/barile» (atteso 05/12/2025 24,36)"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "tocco al 25%: «02/03/2026 crack 3-2-1 Future 35,75 $/barile» (atteso 02/03/2026 35,75)"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "tocco al 50%: «01/06/2026 crack 3-2-1 Future 45,16 $/barile» (atteso 01/06/2026 45,16)"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "tocco al 75%: «31/08/2026 crack 3-2-1 Future 73,41 $/barile» (atteso 31/08/2026 73,41)"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "tocco al 99%: «27/11/2026 crack 3-2-1 Future 37,35 $/barile» (atteso 27/11/2026 37,35)"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "tocco al 100%: «30/11/2026 crack 3-2-1 Future 36,80 $/barile» (atteso 30/11/2026 36,80)"
+ },
+ {
+  "ok": false,
+  "id": "390-chiaro",
+  "msg": "riquadro dei valori non copre etichette, date o testi del riquadro (15 casi: 0%/50%: 01/12/2025, 30/11/2026, dati ; 0%/85%: 01/12/2025, 30/11/2026, dati ; 1%/50%: 01/12/2025, 30/11/2026, dati ; 1%/85%: 01/12/2025, 30/11/2026, dati ; 25%/15%: 19,65 $ ; 25%/50%: 19,65 $, 30/11/2026, dati)"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "bordo sinistra dell'svg (x 39): «30/11/2026 crack 3-2-1 Future 36,80 $/barile»"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "bordo destra dell'svg (x 351): «30/11/2026 crack 3-2-1 Future 36,80 $/barile»"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "tocco fuori dal grafico: riquadro chiuso ()"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "«i» al tocco: aperto dentro lo schermo, link guida.html#credito-petrolio"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "«i» chiuso con Esc"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "link «Nella guida»: http://127.0.0.1:8841/guida.html#credito-petrolio → titolo «Spread a 350 punti base e petrolio: verificati, non sono segnali» a 12 px (paragrafo del crack a 1212 px, finestra 844)"
+ },
+ {
+  "ok": true,
+  "id": "390-chiaro",
+  "msg": "console senza errori né avvisi ()"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "valore «36,80 $/barile»"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "data «al 30/11/2026»"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "dati «93,8° percentile della storia dal 01/11/2000 | −51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: −36,61 $ (−49,9%) dal 31/08/2026»"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "formati: nessun «-» ASCII davanti a cifre e nessun punto decimale (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "scorrimento orizzontale: scrollWidth 360, finestra 360"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "riquadro dentro lo schermo (box 30–330, svg fino a 322)"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "riquadro sotto la tabella"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "nessun testo tagliato ()"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "blocchi del riquadro senza sovrapposizioni ()"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "etichette del minigrafico non sovrapposte ()"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "etichette del minigrafico dentro il riquadro ()"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "nessuna etichetta attraversata dalla linea ()"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "etichette del minigrafico leggibili: 10.0 px a schermo"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "punti della linea 251 = sedute della serie 251"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "punto più alto e più basso della linea = massimo 75.31 e minimo 19.65 della serie"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "etichette alto/basso = 75,31 $ e 19,65 $ (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "date agli estremi 01/12/2025 e 30/11/2026"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "punto sull'ultima seduta = fine della linea"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "cerchio del massimo dei 12 mesi sul punto del 2026-08-28"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "date allineate al primo e all'ultimo punto"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "tocco al 0%: «01/12/2025 crack 3-2-1 Future 25,77 $/barile» (atteso 01/12/2025 25,77)"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "tocco al 1%: «05/12/2025 crack 3-2-1 Future 24,36 $/barile» (atteso 05/12/2025 24,36)"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "tocco al 25%: «02/03/2026 crack 3-2-1 Future 35,75 $/barile» (atteso 02/03/2026 35,75)"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "tocco al 50%: «01/06/2026 crack 3-2-1 Future 45,16 $/barile» (atteso 01/06/2026 45,16)"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "tocco al 75%: «31/08/2026 crack 3-2-1 Future 73,41 $/barile» (atteso 31/08/2026 73,41)"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "tocco al 99%: «27/11/2026 crack 3-2-1 Future 37,35 $/barile» (atteso 27/11/2026 37,35)"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "tocco al 100%: «30/11/2026 crack 3-2-1 Future 36,80 $/barile» (atteso 30/11/2026 36,80)"
+ },
+ {
+  "ok": false,
+  "id": "360-scuro",
+  "msg": "riquadro dei valori non copre etichette, date o testi del riquadro (15 casi: 0%/50%: 01/12/2025, 30/11/2026, dati ; 0%/85%: 01/12/2025, 30/11/2026, dati ; 1%/50%: 01/12/2025, 30/11/2026, dati ; 1%/85%: 01/12/2025, 30/11/2026, dati ; 25%/15%: 19,65 $ ; 25%/50%: 19,65 $, 30/11/2026, dati)"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "bordo sinistra dell'svg (x 39): «30/11/2026 crack 3-2-1 Future 36,80 $/barile»"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "bordo destra dell'svg (x 321): «30/11/2026 crack 3-2-1 Future 36,80 $/barile»"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "tocco fuori dal grafico: riquadro chiuso ()"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "«i» al tocco: aperto dentro lo schermo, link guida.html#credito-petrolio"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "«i» chiuso con Esc"
+ },
+ {
+  "ok": true,
+  "id": "360-scuro",
+  "msg": "console senza errori né avvisi ()"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "valore «36,80 $/barile»"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "data «al 30/11/2026»"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "dati «93,8° percentile della storia dal 01/11/2000 | −51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: −36,61 $ (−49,9%) dal 31/08/2026»"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "formati: nessun «-» ASCII davanti a cifre e nessun punto decimale (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "scorrimento orizzontale: scrollWidth 360, finestra 360"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "riquadro dentro lo schermo (box 30–330, svg fino a 322)"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "riquadro sotto la tabella"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "nessun testo tagliato ()"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "blocchi del riquadro senza sovrapposizioni ()"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "etichette del minigrafico non sovrapposte ()"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "etichette del minigrafico dentro il riquadro ()"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "nessuna etichetta attraversata dalla linea ()"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "etichette del minigrafico leggibili: 10.0 px a schermo"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "punti della linea 251 = sedute della serie 251"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "punto più alto e più basso della linea = massimo 75.31 e minimo 19.65 della serie"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "etichette alto/basso = 75,31 $ e 19,65 $ (75,31 $ | 19,65 $ | 01/12/2025 | 30/11/2026)"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "date agli estremi 01/12/2025 e 30/11/2026"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "punto sull'ultima seduta = fine della linea"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "cerchio del massimo dei 12 mesi sul punto del 2026-08-28"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "date allineate al primo e all'ultimo punto"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "tocco al 0%: «01/12/2025 crack 3-2-1 Future 25,77 $/barile» (atteso 01/12/2025 25,77)"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "tocco al 1%: «05/12/2025 crack 3-2-1 Future 24,36 $/barile» (atteso 05/12/2025 24,36)"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "tocco al 25%: «02/03/2026 crack 3-2-1 Future 35,75 $/barile» (atteso 02/03/2026 35,75)"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "tocco al 50%: «01/06/2026 crack 3-2-1 Future 45,16 $/barile» (atteso 01/06/2026 45,16)"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "tocco al 75%: «31/08/2026 crack 3-2-1 Future 73,41 $/barile» (atteso 31/08/2026 73,41)"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "tocco al 99%: «27/11/2026 crack 3-2-1 Future 37,35 $/barile» (atteso 27/11/2026 37,35)"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "tocco al 100%: «30/11/2026 crack 3-2-1 Future 36,80 $/barile» (atteso 30/11/2026 36,80)"
+ },
+ {
+  "ok": false,
+  "id": "360-chiaro",
+  "msg": "riquadro dei valori non copre etichette, date o testi del riquadro (15 casi: 0%/50%: 01/12/2025, 30/11/2026, dati ; 0%/85%: 01/12/2025, 30/11/2026, dati ; 1%/50%: 01/12/2025, 30/11/2026, dati ; 1%/85%: 01/12/2025, 30/11/2026, dati ; 25%/15%: 19,65 $ ; 25%/50%: 19,65 $, 30/11/2026, dati)"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "bordo sinistra dell'svg (x 39): «30/11/2026 crack 3-2-1 Future 36,80 $/barile»"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "bordo destra dell'svg (x 321): «30/11/2026 crack 3-2-1 Future 36,80 $/barile»"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "tocco fuori dal grafico: riquadro chiuso ()"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "«i» al tocco: aperto dentro lo schermo, link guida.html#credito-petrolio"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "«i» chiuso con Esc"
+ },
+ {
+  "ok": true,
+  "id": "360-chiaro",
+  "msg": "console senza errori né avvisi ()"
+ }
+]

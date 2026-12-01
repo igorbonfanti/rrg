@@ -1,0 +1,137 @@
+[
+ {
+  "ok": true,
+  "id": "guida",
+  "msg": "ancore #crack-spread c'è, #credito-petrolio c'è, #fonti-ath c'è, #massimi c'è"
+ },
+ {
+  "ok": true,
+  "id": "guida",
+  "msg": "link interni dei testi nuovi: #ath ok, #credito-petrolio ok"
+ },
+ {
+  "ok": true,
+  "id": "testi",
+  "msg": "titolo: future e solo riferimento"
+ },
+ {
+  "ok": true,
+  "id": "testi",
+  "msg": "nota: solo riferimento e nessun segnale"
+ },
+ {
+  "ok": true,
+  "id": "testi",
+  "msg": "nota: nel backtest non ha anticipato petrolio né borsa"
+ },
+ {
+  "ok": true,
+  "id": "testi",
+  "msg": "«i»: crack dei future, lo spot può differire"
+ },
+ {
+  "ok": true,
+  "id": "testi",
+  "msg": "«i»: backtest senza anticipo e solo riferimento"
+ },
+ {
+  "ok": true,
+  "id": "testi",
+  "msg": "nota del riquadro: dice future (non spot)"
+ },
+ {
+  "ok": false,
+  "id": "testi",
+  "msg": "nota del riquadro: dice che lo spot può differire"
+ },
+ {
+  "ok": true,
+  "id": "testi",
+  "msg": "guida #crack-spread: non è un segnale"
+ },
+ {
+  "ok": true,
+  "id": "testi",
+  "msg": "guida #crack-spread: future e spot diversi"
+ },
+ {
+  "ok": true,
+  "id": "testi",
+  "msg": "guida #crack-spread: solo come riferimento"
+ },
+ {
+  "ok": false,
+  "id": "testi",
+  "msg": "guida #crack-spread: dice «non ha anticipato» in chiaro"
+ },
+ {
+  "ok": true,
+  "id": "testi",
+  "msg": "guida, voce dei massimi: solo riferimento e non ha anticipato"
+ },
+ {
+  "ok": true,
+  "id": "testi",
+  "msg": "fonti: future, diverso dallo spot EIA"
+ },
+ {
+  "ok": true,
+  "id": "parole",
+  "msg": "title: nessuna parola da segnale"
+ },
+ {
+  "ok": true,
+  "id": "parole",
+  "msg": "note: nessuna parola da segnale"
+ },
+ {
+  "ok": true,
+  "id": "parole",
+  "msg": "help: nessuna parola da segnale"
+ },
+ {
+  "ok": true,
+  "id": "parole",
+  "msg": "src: nessuna parola da segnale"
+ },
+ {
+  "ok": true,
+  "id": "parole",
+  "msg": "aria: nessuna parola da segnale"
+ },
+ {
+  "ok": true,
+  "id": "parole",
+  "msg": "facts: nessuna parola da segnale"
+ },
+ {
+  "ok": false,
+  "id": "parole",
+  "msg": "guida crack: trovate «allarme»"
+ },
+ {
+  "ok": true,
+  "id": "parole",
+  "msg": "guida voce massimi: nessuna parola da segnale"
+ },
+ {
+  "ok": true,
+  "id": "guida 1440-scuro",
+  "msg": "guida.html#crack-spread: paragrafo a 0 px, scorrimento 1440/1440, errori 0"
+ },
+ {
+  "ok": true,
+  "id": "guida 1440-chiaro",
+  "msg": "guida.html#crack-spread: paragrafo a 0 px, scorrimento 1440/1440, errori 0"
+ },
+ {
+  "ok": true,
+  "id": "guida 390-scuro",
+  "msg": "guida.html#crack-spread: paragrafo a 0 px, scorrimento 390/390, errori 0"
+ },
+ {
+  "ok": true,
+  "id": "guida 390-chiaro",
+  "msg": "guida.html#crack-spread: paragrafo a 0 px, scorrimento 390/390, errori 0"
+ }
+]

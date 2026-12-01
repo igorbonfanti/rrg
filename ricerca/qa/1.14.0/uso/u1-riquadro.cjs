@@ -56,7 +56,7 @@ const inter = (a, b, pad = 0) => a && b && a.l < b.r - pad && b.l < a.r - pad &&
     await cx.addInitScript((t) => { localStorage.setItem('sm.introSeen', 'true'); localStorage.setItem('antigravity-theme', t); }, theme);
     const p = await cx.newPage(); const errs = [];
     p.on('pageerror', (e) => errs.push('pageerror ' + e.message)); p.on('console', (m) => { if (m.type() === 'error' || m.type() === 'warning') errs.push(m.type() + ' ' + m.text()); });
-    await p.goto(BASE + '#ath'); await p.waitForSelector('#athTable tr', { timeout: 30000 }); await p.waitForTimeout(700);
+    await p.goto(BASE + '#ath'); await p.waitForSelector('#athTable tr.athr', { timeout: 30000 }); await p.waitForTimeout(700);
     await p.locator('#crkBox').scrollIntoViewIfNeeded();
     const s = await p.evaluate(() => {
       const R = (e) => { if (!e) return null; const r = e.getBoundingClientRect(); return { l: r.left, r: r.right, t: r.top, b: r.bottom, w: r.width, h: r.height }; };

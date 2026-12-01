@@ -1,0 +1,542 @@
+[
+ {
+  "ok": true,
+  "id": "main-senza-crack 1440-scuro",
+  "msg": "«—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9"
+ },
+ {
+  "ok": true,
+  "id": "main-senza-crack 1440-scuro",
+  "msg": "nessuno scorrimento orizzontale (1440/1440)"
+ },
+ {
+  "ok": true,
+  "id": "main-senza-crack 1440-scuro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "main-senza-crack 1440-chiaro",
+  "msg": "«—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9"
+ },
+ {
+  "ok": true,
+  "id": "main-senza-crack 1440-chiaro",
+  "msg": "nessuno scorrimento orizzontale (1440/1440)"
+ },
+ {
+  "ok": true,
+  "id": "main-senza-crack 1440-chiaro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "main-senza-crack 390-scuro",
+  "msg": "«—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9"
+ },
+ {
+  "ok": true,
+  "id": "main-senza-crack 390-scuro",
+  "msg": "nessuno scorrimento orizzontale (390/390)"
+ },
+ {
+  "ok": true,
+  "id": "main-senza-crack 390-scuro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "main-senza-crack 390-chiaro",
+  "msg": "«—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9"
+ },
+ {
+  "ok": true,
+  "id": "main-senza-crack 390-chiaro",
+  "msg": "nessuno scorrimento orizzontale (390/390)"
+ },
+ {
+  "ok": true,
+  "id": "main-senza-crack 390-chiaro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "campi-null 1440-scuro",
+  "msg": "«—», messaggio «Crack spread non disponibile (dato incompleto): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9"
+ },
+ {
+  "ok": true,
+  "id": "campi-null 1440-scuro",
+  "msg": "nessuno scorrimento orizzontale (1440/1440)"
+ },
+ {
+  "ok": true,
+  "id": "campi-null 1440-scuro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "campi-null 1440-chiaro",
+  "msg": "«—», messaggio «Crack spread non disponibile (dato incompleto): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9"
+ },
+ {
+  "ok": true,
+  "id": "campi-null 1440-chiaro",
+  "msg": "nessuno scorrimento orizzontale (1440/1440)"
+ },
+ {
+  "ok": true,
+  "id": "campi-null 1440-chiaro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "campi-null 390-scuro",
+  "msg": "«—», messaggio «Crack spread non disponibile (dato incompleto): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9"
+ },
+ {
+  "ok": true,
+  "id": "campi-null 390-scuro",
+  "msg": "nessuno scorrimento orizzontale (390/390)"
+ },
+ {
+  "ok": true,
+  "id": "campi-null 390-scuro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "campi-null 390-chiaro",
+  "msg": "«—», messaggio «Crack spread non disponibile (dato incompleto): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9"
+ },
+ {
+  "ok": true,
+  "id": "campi-null 390-chiaro",
+  "msg": "nessuno scorrimento orizzontale (390/390)"
+ },
+ {
+  "ok": true,
+  "id": "campi-null 390-chiaro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "campi-null-motivo 1440-scuro",
+  "msg": "«—», messaggio «Crack spread non disponibile (HO=F fermo dal 25/11/2026): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9"
+ },
+ {
+  "ok": true,
+  "id": "campi-null-motivo 1440-scuro",
+  "msg": "motivo del file nel messaggio"
+ },
+ {
+  "ok": true,
+  "id": "campi-null-motivo 1440-scuro",
+  "msg": "nessuno scorrimento orizzontale (1440/1440)"
+ },
+ {
+  "ok": true,
+  "id": "campi-null-motivo 1440-scuro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "campi-null-motivo 1440-chiaro",
+  "msg": "«—», messaggio «Crack spread non disponibile (HO=F fermo dal 25/11/2026): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9"
+ },
+ {
+  "ok": true,
+  "id": "campi-null-motivo 1440-chiaro",
+  "msg": "motivo del file nel messaggio"
+ },
+ {
+  "ok": true,
+  "id": "campi-null-motivo 1440-chiaro",
+  "msg": "nessuno scorrimento orizzontale (1440/1440)"
+ },
+ {
+  "ok": true,
+  "id": "campi-null-motivo 1440-chiaro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "campi-null-motivo 390-scuro",
+  "msg": "«—», messaggio «Crack spread non disponibile (HO=F fermo dal 25/11/2026): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9"
+ },
+ {
+  "ok": true,
+  "id": "campi-null-motivo 390-scuro",
+  "msg": "motivo del file nel messaggio"
+ },
+ {
+  "ok": true,
+  "id": "campi-null-motivo 390-scuro",
+  "msg": "nessuno scorrimento orizzontale (390/390)"
+ },
+ {
+  "ok": true,
+  "id": "campi-null-motivo 390-scuro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "campi-null-motivo 390-chiaro",
+  "msg": "«—», messaggio «Crack spread non disponibile (HO=F fermo dal 25/11/2026): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9"
+ },
+ {
+  "ok": true,
+  "id": "campi-null-motivo 390-chiaro",
+  "msg": "motivo del file nel messaggio"
+ },
+ {
+  "ok": true,
+  "id": "campi-null-motivo 390-chiaro",
+  "msg": "nessuno scorrimento orizzontale (390/390)"
+ },
+ {
+  "ok": true,
+  "id": "campi-null-motivo 390-chiaro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "crack-null 1440-scuro",
+  "msg": "«—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9"
+ },
+ {
+  "ok": true,
+  "id": "crack-null 1440-scuro",
+  "msg": "nessuno scorrimento orizzontale (1440/1440)"
+ },
+ {
+  "ok": true,
+  "id": "crack-null 1440-scuro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "crack-null 1440-chiaro",
+  "msg": "«—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9"
+ },
+ {
+  "ok": true,
+  "id": "crack-null 1440-chiaro",
+  "msg": "nessuno scorrimento orizzontale (1440/1440)"
+ },
+ {
+  "ok": true,
+  "id": "crack-null 1440-chiaro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "crack-null 390-scuro",
+  "msg": "«—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9"
+ },
+ {
+  "ok": true,
+  "id": "crack-null 390-scuro",
+  "msg": "nessuno scorrimento orizzontale (390/390)"
+ },
+ {
+  "ok": true,
+  "id": "crack-null 390-scuro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "crack-null 390-chiaro",
+  "msg": "«—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», grafico false, righe 9"
+ },
+ {
+  "ok": true,
+  "id": "crack-null 390-chiaro",
+  "msg": "nessuno scorrimento orizzontale (390/390)"
+ },
+ {
+  "ok": true,
+  "id": "crack-null 390-chiaro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "senza-serie 1440-scuro",
+  "msg": "valore «36,80 $/barile», messaggio «Minigrafico non disponibile: manca la serie dell'ultimo anno.», grafico false"
+ },
+ {
+  "ok": true,
+  "id": "senza-serie 1440-scuro",
+  "msg": "nessuno scorrimento orizzontale (1440/1440)"
+ },
+ {
+  "ok": true,
+  "id": "senza-serie 1440-scuro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "senza-serie 1440-chiaro",
+  "msg": "valore «36,80 $/barile», messaggio «Minigrafico non disponibile: manca la serie dell'ultimo anno.», grafico false"
+ },
+ {
+  "ok": true,
+  "id": "senza-serie 1440-chiaro",
+  "msg": "nessuno scorrimento orizzontale (1440/1440)"
+ },
+ {
+  "ok": true,
+  "id": "senza-serie 1440-chiaro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "senza-serie 390-scuro",
+  "msg": "valore «36,80 $/barile», messaggio «Minigrafico non disponibile: manca la serie dell'ultimo anno.», grafico false"
+ },
+ {
+  "ok": true,
+  "id": "senza-serie 390-scuro",
+  "msg": "nessuno scorrimento orizzontale (390/390)"
+ },
+ {
+  "ok": true,
+  "id": "senza-serie 390-scuro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "senza-serie 390-chiaro",
+  "msg": "valore «36,80 $/barile», messaggio «Minigrafico non disponibile: manca la serie dell'ultimo anno.», grafico false"
+ },
+ {
+  "ok": true,
+  "id": "senza-serie 390-chiaro",
+  "msg": "nessuno scorrimento orizzontale (390/390)"
+ },
+ {
+  "ok": true,
+  "id": "senza-serie 390-chiaro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "senza-chg3m-pct 1440-scuro",
+  "msg": "dati «−51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: —», grafico true"
+ },
+ {
+  "ok": true,
+  "id": "senza-chg3m-pct 1440-scuro",
+  "msg": "nessuno scorrimento orizzontale (1440/1440)"
+ },
+ {
+  "ok": true,
+  "id": "senza-chg3m-pct 1440-scuro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "senza-chg3m-pct 1440-chiaro",
+  "msg": "dati «−51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: —», grafico true"
+ },
+ {
+  "ok": true,
+  "id": "senza-chg3m-pct 1440-chiaro",
+  "msg": "nessuno scorrimento orizzontale (1440/1440)"
+ },
+ {
+  "ok": true,
+  "id": "senza-chg3m-pct 1440-chiaro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "senza-chg3m-pct 390-scuro",
+  "msg": "dati «−51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: —», grafico true"
+ },
+ {
+  "ok": true,
+  "id": "senza-chg3m-pct 390-scuro",
+  "msg": "nessuno scorrimento orizzontale (390/390)"
+ },
+ {
+  "ok": true,
+  "id": "senza-chg3m-pct 390-scuro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "senza-chg3m-pct 390-chiaro",
+  "msg": "dati «−51,1% dal massimo dei 12 mesi (75,31 $ il 28/08/2026) | 3 mesi: —», grafico true"
+ },
+ {
+  "ok": true,
+  "id": "senza-chg3m-pct 390-chiaro",
+  "msg": "nessuno scorrimento orizzontale (390/390)"
+ },
+ {
+  "ok": true,
+  "id": "senza-chg3m-pct 390-chiaro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "404 1440-scuro",
+  "msg": "vista: «Dati della distanza dal massimo non disponibili (data/ath.json): il pannello tornerà dopo il prossimo aggiornamento.» (righe 0, caricamento visibile false)"
+ },
+ {
+  "ok": true,
+  "id": "404 1440-scuro",
+  "msg": "crack: «—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», riquadro visibile true"
+ },
+ {
+  "ok": true,
+  "id": "404 1440-scuro",
+  "msg": "nessuno scorrimento orizzontale (1440/1440)"
+ },
+ {
+  "ok": true,
+  "id": "404 1440-scuro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "404 1440-chiaro",
+  "msg": "vista: «Dati della distanza dal massimo non disponibili (data/ath.json): il pannello tornerà dopo il prossimo aggiornamento.» (righe 0, caricamento visibile false)"
+ },
+ {
+  "ok": true,
+  "id": "404 1440-chiaro",
+  "msg": "crack: «—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», riquadro visibile true"
+ },
+ {
+  "ok": true,
+  "id": "404 1440-chiaro",
+  "msg": "nessuno scorrimento orizzontale (1440/1440)"
+ },
+ {
+  "ok": true,
+  "id": "404 1440-chiaro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "404 390-scuro",
+  "msg": "vista: «Dati della distanza dal massimo non disponibili (data/ath.json): il pannello tornerà dopo il prossimo aggiornamento.» (righe 0, caricamento visibile false)"
+ },
+ {
+  "ok": true,
+  "id": "404 390-scuro",
+  "msg": "crack: «—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», riquadro visibile true"
+ },
+ {
+  "ok": true,
+  "id": "404 390-scuro",
+  "msg": "nessuno scorrimento orizzontale (390/390)"
+ },
+ {
+  "ok": true,
+  "id": "404 390-scuro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "404 390-chiaro",
+  "msg": "vista: «Dati della distanza dal massimo non disponibili (data/ath.json): il pannello tornerà dopo il prossimo aggiornamento.» (righe 0, caricamento visibile false)"
+ },
+ {
+  "ok": true,
+  "id": "404 390-chiaro",
+  "msg": "crack: «—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», riquadro visibile true"
+ },
+ {
+  "ok": true,
+  "id": "404 390-chiaro",
+  "msg": "nessuno scorrimento orizzontale (390/390)"
+ },
+ {
+  "ok": true,
+  "id": "404 390-chiaro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "non-json 1440-scuro",
+  "msg": "vista: «Dati della distanza dal massimo non disponibili (data/ath.json): il pannello tornerà dopo il prossimo aggiornamento.» (righe 0, caricamento visibile false)"
+ },
+ {
+  "ok": true,
+  "id": "non-json 1440-scuro",
+  "msg": "crack: «—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», riquadro visibile true"
+ },
+ {
+  "ok": true,
+  "id": "non-json 1440-scuro",
+  "msg": "nessuno scorrimento orizzontale (1440/1440)"
+ },
+ {
+  "ok": true,
+  "id": "non-json 1440-scuro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "non-json 1440-chiaro",
+  "msg": "vista: «Dati della distanza dal massimo non disponibili (data/ath.json): il pannello tornerà dopo il prossimo aggiornamento.» (righe 0, caricamento visibile false)"
+ },
+ {
+  "ok": true,
+  "id": "non-json 1440-chiaro",
+  "msg": "crack: «—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», riquadro visibile true"
+ },
+ {
+  "ok": true,
+  "id": "non-json 1440-chiaro",
+  "msg": "nessuno scorrimento orizzontale (1440/1440)"
+ },
+ {
+  "ok": true,
+  "id": "non-json 1440-chiaro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "non-json 390-scuro",
+  "msg": "vista: «Dati della distanza dal massimo non disponibili (data/ath.json): il pannello tornerà dopo il prossimo aggiornamento.» (righe 0, caricamento visibile false)"
+ },
+ {
+  "ok": true,
+  "id": "non-json 390-scuro",
+  "msg": "crack: «—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», riquadro visibile true"
+ },
+ {
+  "ok": true,
+  "id": "non-json 390-scuro",
+  "msg": "nessuno scorrimento orizzontale (390/390)"
+ },
+ {
+  "ok": true,
+  "id": "non-json 390-scuro",
+  "msg": "nessun errore ()"
+ },
+ {
+  "ok": true,
+  "id": "non-json 390-chiaro",
+  "msg": "vista: «Dati della distanza dal massimo non disponibili (data/ath.json): il pannello tornerà dopo il prossimo aggiornamento.» (righe 0, caricamento visibile false)"
+ },
+ {
+  "ok": true,
+  "id": "non-json 390-chiaro",
+  "msg": "crack: «—», messaggio «Crack spread non disponibile (dato non presente in data/ath.json): tornerà dopo il prossimo aggiornamento.», riquadro visibile true"
+ },
+ {
+  "ok": true,
+  "id": "non-json 390-chiaro",
+  "msg": "nessuno scorrimento orizzontale (390/390)"
+ },
+ {
+  "ok": true,
+  "id": "non-json 390-chiaro",
+  "msg": "nessun errore ()"
+ }
+]

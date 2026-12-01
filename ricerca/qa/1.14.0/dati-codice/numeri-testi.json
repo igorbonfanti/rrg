@@ -1,0 +1,122 @@
+[
+ [
+  "ok",
+  "guida",
+  "7 casi su 18 (38,9%)",
+  "criterio1.X20.tutto"
+ ],
+ [
+  "ok",
+  "guida",
+  "a caso (32,4%)",
+  "criterio1.X20.tutto.quota_prima_nullo_media"
+ ],
+ [
+  "ok",
+  "guida",
+  "18 casi su 33 (54,5%)",
+  "criterio2.crack.tutto"
+ ],
+ [
+  "ok",
+  "guida",
+  "contro il 49,4%",
+  "criterio2.base.tutto"
+ ],
+ [
+  "ok",
+  "guida",
+  "7 su 16, 43,8%",
+  "criterio2.crack.1986-2005"
+ ],
+ [
+  "ok",
+  "guida",
+  "6 su 11, 54,5%",
+  "criterio2.wti.1986-2005"
+ ],
+ [
+  "ok",
+  "guida",
+  "0,027 e 0,002 di R²",
+  "criterio3.XLE fuori campione"
+ ],
+ [
+  "ok",
+  "guida",
+  "aggiunge 0,13 di R²",
+  "criterio3.VLO 2006-oggi nel campione"
+ ],
+ [
+  "ok",
+  "guida",
+  "in media 0,97 $ più basso",
+  "verifica_app tutto.scarto_medio (spot più basso = fut − spot > 0)"
+ ],
+ [
+  "ok",
+  "guida",
+  "correlazione di 0,967",
+  "verifica_app tutto.corr_livelli"
+ ],
+ [
+  "ok",
+  "guida",
+  "23,86 $ (07/11/2022)",
+  "verifica_app tutto.scarto_massimo"
+ ],
+ [
+  "ok",
+  "guida",
+  "in media di 2,87 $",
+  "verifica_app ultimi 12 mesi"
+ ],
+ [
+  "ok",
+  "guida",
+  "dal 01/12/2025 al 24/11/2026",
+  "verifica_app ultimi 12 mesi da/a = 2025-12-01 2026-11-24"
+ ],
+ [
+  "ok",
+  "guida",
+  "−37,63 $",
+  "CL=F 2020-04-20 (ricalcolo Yahoo: -37.630001)"
+ ],
+ [
+  "ok",
+  "guida",
+  "più di 4 giorni",
+  "config/ath.json WTI maxAge 4"
+ ],
+ [
+  "ok",
+  "«i»",
+  "in media 0,97 $ in meno",
+  "verifica_app tutto.scarto_medio (spot)"
+ ],
+ [
+  "ok",
+  "«i»",
+  "fino a 23,86 $ in un giorno, il 07/11/2022",
+  "verifica_app tutto.scarto_massimo"
+ ],
+ [
+  "ok",
+  "fonti",
+  "in media 0,97 $ in più",
+  "verifica_app tutto.scarto_medio (future)"
+ ],
+ [
+  "ok",
+  "fonti",
+  "fino a 23,86 $",
+  "verifica_app tutto.scarto_massimo"
+ ],
+ [
+  "DIVERSO",
+  "sintesi.md",
+  "0,96",
+  "sintesi.md («0,96 $», 5.734 giorni al 23/11) contro verifica_app.json (0.97, 5739 giorni al 2026-11-24)"
+ ]
+]

@@ -37,7 +37,7 @@ import { fetchChart, parse, parseHourly, mapLimit } from './lib/yahoo.js';
 import { athStats, daysBetween, windowStart } from '../js/ath.js';
 import { buildProfile } from './lib/volprofile.js';
 import { pack } from './fetch_emerging.js';
-import { buildCrack, SYMBOLS as CRACK_SYM } from './lib/crack.js';
+import { buildCrack, emptyCrack, SYMBOLS as CRACK_SYM } from './lib/crack.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'data/ath.json');
@@ -156,7 +156,10 @@ async function main() {
   }
   const asOf = ok.map((r) => r.stats.lastDate).sort().at(-1);
   const wtiCfg = cfg.find((c) => c.symbol === CRACK_SYM.CL);
-  const crack = buildCrack(legs, { ref: asOf, maxAge: wtiCfg ? wtiCfg.maxAge : 4 });
+  // un errore nel calcolo del crack (per esempio un buco di oltre 35 giorni nelle date compatte) non deve fermare la
+  // scrittura dei 9 mercati: il crack resta vuoto con il motivo
+  let crack;
+  try { crack = buildCrack(legs, { ref: asOf, maxAge: wtiCfg ? wtiCfg.maxAge : 4 }); } catch (e) { crack = emptyCrack(`calcolo non riuscito: ${e.message}`); console.warn(`crack spread: ${e.message}`); }
   const out = {
     generated: new Date().toISOString(),
     method: 'Riferimento: massimo di chiusura degli ultimi 3 anni (dalla stessa data di 3 anni prima dell\'ultima seduta), dalla serie di Yahoo, solo prezzo, nella valuta di quotazione; distanza = ultima chiusura / massimo − 1; giorni di calendario dal massimo all\'ultima seduta; calo massimo = minimo di chiusura dopo il massimo (non calcolato se una chiusura è ≤ 0); ath = massimo di chiusura dall\'inizio della serie.',

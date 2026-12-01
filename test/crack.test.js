@@ -97,3 +97,12 @@ test('check_fresh: crack fermo o senza data è un avviso (crackWarning), mai un 
   assert.match(crackWarning(ath({ asOf: '2026-11-25' }), '2026-11-30'), /fermo al 2026-11-25 \(5 giorni\)/);
   assert.match(crackWarning(ath(emptyCrack('RB=F non arrivato')), '2026-11-30'), /crack spread.*senza dati \(RB=F non arrivato\)/);
 });
+
+test('controllo della 1.14.0: prezzo uguale a 0 tolto come i negativi; buco di oltre 35 giorni = crack vuoto, nessun errore', () => {
+  const z = crackSeries({ RB: { dates: ['2026-01-02', '2026-01-05'], close: [2, 2] }, HO: { dates: ['2026-01-02', '2026-01-05'], close: [2, 2] }, CL: { dates: ['2026-01-02', '2026-01-05'], close: [0, 70] } });
+  assert.deepEqual(z.nonPositive, ['2026-01-02']); assert.deepEqual(z.dates, ['2026-01-05']);
+  // due sedute comuni a 60 giorni di distanza nell'ultimo anno: encodeDates non le può scrivere
+  const leg = (v) => ({ dates: ['2026-09-01', '2026-10-31'], close: [v, v] });
+  const c = buildCrack({ RB: leg(2.5), HO: leg(2.5), CL: leg(70) }, { ref: '2026-10-31' });
+  assert.equal(c.asOf, null); assert.equal(c.series, null); assert.match(c.why, /non codificabile/);
+});

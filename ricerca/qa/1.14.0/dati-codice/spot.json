@@ -1,0 +1,24 @@
+{
+ "tutto": {
+  "giorni": 5739,
+  "da": "2000-11-01",
+  "a": "2026-11-24",
+  "scarto_medio_fut_meno_spot": 0.97,
+  "corr_livelli": 0.967,
+  "scarto_massimo": [
+   "2022-11-07",
+   -23.86
+  ]
+ },
+ "ultimi_12_mesi": {
+  "giorni": 248,
+  "da": "2025-12-01",
+  "a": "2026-11-24",
+  "scarto_medio_fut_meno_spot": 2.87,
+  "corr_livelli": 0.959,
+  "scarto_massimo": [
+   "2026-10-09",
+   16.8
+  ]
+ }
+}
