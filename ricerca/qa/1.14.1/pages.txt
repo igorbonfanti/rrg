@@ -1,0 +1,1 @@
+v1141 su Pages con i dati di main (01/12/2026 13:20 UTC): 163 controlli passati, 0 falliti; 52 file dell'app uguali a main (sha1); corsa manuale 13:10 UTC success, SXXP 600 simboli dalla selection list del 02/11/2026 (-IVG.MI -KESK0BU0.HE)
