@@ -87,6 +87,9 @@ export function staleData(d, today) {
     const lim = d.athMaxAge || {};
     if (!d.ath || !Array.isArray(d.ath.markets)) out.push('ath.json: illeggibile o senza mercati');
     else for (const m of d.ath.markets) checks.push([`ath.json: ${m.id}`, m.stats ? m.stats.lastDate : null, B, lim[m.id] || 4]);
+    // crack spread 3-2-1 dei future (dalla 1.14.0, `crack`): stesso limite del petrolio; campi a null (future non arrivato
+    // o fermo) = senza data, quindi segnalato; assente = file scritto prima della 1.14.0 (nessun controllo)
+    if (d.ath && d.ath.crack !== undefined) checks.push(['ath.json: crack spread (RB=F, HO=F, CL=F)', d.ath.crack ? d.ath.crack.asOf : null, B, lim.WTI || 4]);
   }
   // profilo dei volumi degli ultimi 12 mesi (dalla 1.11.0, `profiles` di ath_history.json): fetch_ath.js tiene il profilo
   // pubblicato quando lo strumento dei volumi non arriva e non fallisce mai per questo; qui, oltre lo stesso limite del
