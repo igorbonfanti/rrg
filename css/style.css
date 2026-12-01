@@ -997,7 +997,7 @@ svg.flag { vertical-align: -1px; display: inline-block; }
 .crkval b { font: 600 16px var(--f-mono); color: var(--ink); }
 .crkval small { font: 11px var(--f-mono); color: var(--ink-3); }
 .crkwrap { flex: 1 1 260px; min-width: 0; max-width: 560px; }
-.crksp { display: block; width: 100%; overflow: visible; }
+.crksp { display: block; width: 100%; overflow: visible; touch-action: pan-y; }
 .crksp .axt { fill: var(--ink-3); font: 10px var(--f-mono); }
 .crksp .gridl { stroke: var(--grid); }
 .crksp .xhair { stroke: var(--ink-3); stroke-width: 1; }

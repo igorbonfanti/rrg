@@ -5,9 +5,9 @@
 // - minigrafico SVG con un punto per seduta della serie del file, il cerchio sul massimo dei 12 mesi e le date agli estremi;
 //   al passaggio del mouse (o al tocco) data e valore della seduta indicata, uguali al file;
 // - nessun colore di allarme (la linea non usa i colori di rialzo/ribasso né l'ambra);
-// - bottone «i» che si apre con il testo (future, spot EIA, backtest, raffinerie) e il link a guida.html#credito-petrolio;
+// - bottone «i» che si apre con il testo (future, spot EIA, backtest, raffinerie) e il link a guida.html#crack-spread (dentro #credito-petrolio);
 // - riga «Fonti e note» con RB=F e HO=F; nessuno scorrimento orizzontale; console senza errori;
-// - file mancante (404) e crack non disponibile (campi a null con il motivo): «—» e messaggio, nessun numero;
+// - file mancante (404): riquadro nascosto, messaggio della vista; crack non disponibile (campi a null con il motivo): «—» e messaggio, nessun numero;
 // - guida: paragrafo in #credito-petrolio con i numeri della ricerca e la sezione #fonti-ath con i future; versione 1.14.0.
 // Deve fallire sulla 1.13.1 (nessun riquadro del crack).
 // Uso: BASE=http://127.0.0.1:8797/ NODE_PATH=$(npm root -g) node ricerca/qa/browser/v1140.cjs   (SHOTS=0 senza immagini,
@@ -112,7 +112,7 @@ const state = (p) => p.evaluate(() => {
       await (phone ? ib.tap() : ib.click()); await p.waitForTimeout(250);
       const pop = await p.evaluate(() => { const x = document.getElementById('infopop'); if (!x || x.hidden) return null; const r = x.getBoundingClientRect(); return { t: x.textContent, l: r.left, r: r.right, vw: innerWidth, link: (x.querySelector('.infopop-g a') || {}).href || '' }; });
       ok(pop && /future/i.test(pop.t) && /EIA/.test(pop.t) && /backtest/.test(pop.t) && /raffiner/.test(pop.t) && /petrolio/.test(pop.t), `${name}: testo del riquadro «i» (${pop && pop.t.slice(0, 90)}…)`);
-      ok(pop && pop.link.endsWith('guida.html#credito-petrolio'), `${name}: link della «i» alla guida (${pop && pop.link})`);
+      ok(pop && pop.link.endsWith('guida.html#crack-spread'), `${name}: link della «i» al paragrafo della guida (${pop && pop.link})`);
       ok(pop && pop.l >= 0 && pop.r <= pop.vw, `${name}: riquadro «i» dentro lo schermo`);
       if (phone) await p.touchscreen.tap(4, 4); else await p.mouse.click(4, 4);
       await p.waitForTimeout(150);
@@ -137,7 +137,9 @@ const state = (p) => p.evaluate(() => {
       await c.route('**/data/ath.json*', (r) => (body ? r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(body) }) : r.fulfill({ status: 404, body: 'no' })));
       await p.goto(BASE + '#ath'); await p.waitForTimeout(2500);
       const s = await state(p);
-      ok(s.val === '—' && !s.chart && s.miss && /non disponibile/.test(s.miss) && !/\d+,\d\d/.test(s.facts || ''), `${what} ${vw}: «—» e messaggio («${s.miss}», valore «${s.val}», dati «${s.facts}»)`);
+      // file mancante: il riquadro sparisce (lo dice il messaggio della vista, controllo d'uso della 1.14.0); altrimenti «—» e messaggio
+      if (what === '404') ok(await p.evaluate(() => document.getElementById('crkBox').hidden && !document.getElementById('athMiss').hidden), `${what} ${vw}: riquadro del crack nascosto, messaggio della vista`);
+      else ok(s.val === '—' && !s.chart && s.miss && /non disponibile/.test(s.miss) && !/\d+,\d\d/.test(s.facts || ''), `${what} ${vw}: «—» e messaggio («${s.miss}», valore «${s.val}», dati «${s.facts}»)`);
       if (what === 'why') ok(/HO=F non arrivato/.test(s.miss || ''), `${what} ${vw}: motivo nel messaggio`);
       ok(s.sw <= s.vw, `${what} ${vw}: nessuno scorrimento orizzontale`);
       ok(!errs.length, `${what} ${vw}: nessun errore della pagina (${errs.join(' | ')})`);

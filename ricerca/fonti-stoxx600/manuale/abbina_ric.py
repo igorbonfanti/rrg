@@ -37,37 +37,57 @@ def ric_to_yahoo_guess(ric):
 
 
 cands = {s: v for s, v in meta.items() if not v.get('err')}
-used, out, check = set(), {}, []
-for r in members:
-    ric, name = r['RIC'], r['Instrument_Name']
-    if ric in manual:
-        out[ric] = {'yahoo': manual[ric], 'come': 'manuale', 'nome_stoxx': name}
-        used.add(manual[ric])
-        continue
-    guess = ric_to_yahoo_guess(ric)
-    best, bs = None, 0.0
-    for s, v in cands.items():
-        n1, n2 = norm(name), norm(v.get('name') or '')
-        n3 = norm(v.get('short') or '')
-        sc = max(SequenceMatcher(None, n1, n2).ratio(), SequenceMatcher(None, n1, n3).ratio())
-        if n1 and (n1 in n2 or n2 in n1) and min(len(n1), len(n2)) >= 3:
-            sc = max(sc, 0.9)
-        if s == guess:
-            sc += 0.3
-        if s.split('.')[-1] == SUF.get(ric.rpartition('.')[2]):
-            sc += 0.05
-        if sc > bs:
-            best, bs = s, sc
-    out[ric] = {'yahoo': best, 'come': 'nome/codice', 'punteggio': round(bs, 3), 'nome_stoxx': name,
-                'nome_yahoo': cands[best].get('name') if best else None}
-    if bs < 0.95:
-        check.append((round(bs, 3), ric, name, best, cands[best].get('name') if best else None))
 
-ys = [v['yahoo'] for v in out.values()]
+
+def score(r, s, v):
+    ric, name = r['RIC'], r['Instrument_Name']
+    n1 = norm(name)
+    sc = 0.0
+    for other in (v.get('name') or '', v.get('short') or ''):
+        n2 = norm(other)
+        sc = max(sc, SequenceMatcher(None, n1, n2).ratio())
+        t1, t2 = set(n1.split()), set(n2.split())
+        if t1 and t2 and (t1 <= t2 or t2 <= t1) and max(len(w) for w in t1 & t2 or {''}) >= 3:
+            sc = max(sc, 0.9)  # tutte le parole di un nome stanno nell'altro
+    if s == ric_to_yahoo_guess(ric):
+        sc += 0.3
+    if s.split('.')[-1] == SUF.get(ric.rpartition('.')[2]):
+        sc += 0.05
+    return sc
+
+
+out, check, used = {}, [], set()
+todo = []
+for r in members:
+    if r['RIC'] in manual:
+        out[r['RIC']] = {'yahoo': manual[r['RIC']], 'come': 'manuale', 'nome_stoxx': r['Instrument_Name']}
+        used.add(manual[r['RIC']])
+    else:
+        todo.append(r)
+# abbinamento «avido» su tutte le coppie: prima le coppie col punteggio più alto, ogni simbolo una volta sola
+pairs = sorted(((score(r, s, v), r['RIC'], s) for r in todo for s, v in cands.items() if s not in used), reverse=True)
+byric = {r['RIC']: r for r in todo}
+for sc, ric, s in pairs:
+    if ric in out or s in used or sc < 0.5:
+        continue
+    out[ric] = {'yahoo': s, 'come': 'nome/codice', 'punteggio': round(sc, 3), 'nome_stoxx': byric[ric]['Instrument_Name'],
+                'nome_yahoo': cands[s].get('name')}
+    used.add(s)
+    if sc < 0.95:
+        check.append((round(sc, 3), ric, byric[ric]['Instrument_Name'], s, cands[s].get('name')))
+for r in todo:
+    if r['RIC'] not in out:
+        out[r['RIC']] = {'yahoo': None, 'come': 'nessuno', 'nome_stoxx': r['Instrument_Name']}
+        check.append((0, r['RIC'], r['Instrument_Name'], None, None))
+out = {r['RIC']: out[r['RIC']] for r in members}
+non_abbinati_app = sorted(set(meta) - {v['yahoo'] for v in out.values()})
+
+ys = [v['yahoo'] for v in out.values() if v['yahoo']]
 dup = sorted({y for y in ys if ys.count(y) > 1})
 res = {'file': sl_path, 'membri_stoxx': len(members), 'abbinati': out, 'yahoo_doppi': dup,
-       'da_controllare': sorted(check)}
+       'da_controllare': sorted(check), 'simboli_app_senza_membro_stoxx': non_abbinati_app}
 json.dump(res, open(out_path, 'w'), indent=1, ensure_ascii=False)
 print('membri', len(members), 'simboli Yahoo distinti', len(set(ys)), 'doppi', dup)
+print('simboli della lista app senza membro STOXX:', non_abbinati_app)
 for c in sorted(check):
     print('  da controllare', c)

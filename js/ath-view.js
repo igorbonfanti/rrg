@@ -277,6 +277,9 @@ export function createAth(ctx) {
   function renderCrack() {
     const box = $('crkBox');
     if (!box) return;
+    // senza data/ath.json lo dice già il messaggio della vista: niente secondo messaggio qui (controllo della 1.14.0)
+    box.hidden = !ath;
+    if (!ath) return;
     const k = crackOf(ath), svg = $('crkChart');
     svg.innerHTML = ''; $('crkTip').hidden = true;
     if (!k.c) {
@@ -318,7 +321,9 @@ export function createAth(ctx) {
     el('circle', { cx: x(n - 1).toFixed(1), cy: y(vals[n - 1]).toFixed(1), r: 2.6, class: 'crk-n' }, svg);
     const xh = el('line', { x1: 0, x2: 0, y1: T, y2: T + PH, class: 'xhair', visibility: 'hidden' }, svg);
     const dot = el('circle', { cx: 0, cy: 0, r: 2.6, class: 'crk-h', visibility: 'hidden' }, svg);
-    const hit = el('rect', { x: L, y: 0, width: PW, height: H, fill: 'transparent' }, svg);
+    // zona sensibile su tutto il grafico (anche le etichette a destra): il puntatore si riporta già dentro i limiti, così
+    // il primo e l'ultimo punto si prendono anche col dito
+    const hit = el('rect', { x: 0, y: 0, width: W, height: H, fill: 'transparent' }, svg);
     const show = (e) => {
       const pt = svg.createSVGPoint(); pt.x = e.clientX; pt.y = e.clientY;
       const q = pt.matrixTransform(svg.getScreenCTM().inverse());
@@ -330,6 +335,8 @@ export function createAth(ctx) {
       $('crkTip').innerHTML = `<div class="row"><b>${dIT(dates[i])}</b><span>crack 3-2-1</span></div><div class="row"><span>Future</span><b>${fmt(vals[i], 2)} $/barile</b></div>` +
         (dates[i] === c.max12Date ? '<div class="note-row">massimo dei 12 mesi</div>' : '');
       placeTip($('crkTip'), $('crkWrap'), e, 12);
+      // sopra il grafico: sotto il puntatore copriva le date, la nota e, al telefono, la riga del percentile
+      $('crkTip').style.top = -($('crkTip').offsetHeight + 6) + 'px';
     };
     bindTip(hit, svg, show, () => { xh.setAttribute('visibility', 'hidden'); dot.setAttribute('visibility', 'hidden'); $('crkTip').hidden = true; });
   }
