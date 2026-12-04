@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T21:48:34.927Z",
+ "generated": "2026-12-04T01:57:07.712Z",
  "method": "Riferimento: massimo di chiusura degli ultimi 3 anni (dalla stessa data di 3 anni prima dell'ultima seduta), dalla serie di Yahoo, solo prezzo, nella valuta di quotazione; distanza = ultima chiusura / massimo − 1; giorni di calendario dal massimo all'ultima seduta; calo massimo = minimo di chiusura dopo il massimo (non calcolato se una chiusura è ≤ 0); ath = massimo di chiusura dall'inizio della serie.",
  "asOf": "2026-12-03",
  "missing": [
@@ -148,23 +148,23 @@
    "kind": "indice, solo prezzo",
    "stats": {
     "start": "1985-10-01",
-    "from": "2023-12-02",
-    "last": 27367.5605,
-    "lastDate": "2026-12-02",
+    "from": "2023-12-03",
+    "last": 27610.9922,
+    "lastDate": "2026-12-03",
     "ref": 31224.4707,
     "refDate": "2026-10-06",
-    "distPct": -12.35,
-    "days": 57,
+    "distPct": -11.57,
+    "days": 58,
     "cycleLow": 25028.9805,
     "cycleLowDate": "2026-11-20",
     "cycleLowPct": -19.84,
-    "fromLowPct": 9.34,
+    "fromLowPct": 10.32,
     "belowZero": null,
     "intradayRef": 31361.3691,
     "intradayRefDate": "2026-10-06",
     "ath": 31224.4707,
     "athDate": "2026-10-06",
-    "athDistPct": -12.35
+    "athDistPct": -11.57
    }
   },
   {
@@ -174,23 +174,23 @@
    "kind": "indice, solo prezzo",
    "stats": {
     "start": "1927-12-30",
-    "from": "2023-12-02",
-    "last": 7401.2598,
-    "lastDate": "2026-12-02",
+    "from": "2023-12-03",
+    "last": 7405.98,
+    "lastDate": "2026-12-03",
     "ref": 7818.9302,
     "refDate": "2026-10-06",
-    "distPct": -5.34,
-    "days": 57,
+    "distPct": -5.28,
+    "days": 58,
     "cycleLow": 6910.3901,
     "cycleLowDate": "2026-11-20",
     "cycleLowPct": -11.62,
-    "fromLowPct": 7.1,
+    "fromLowPct": 7.17,
     "belowZero": null,
     "intradayRef": 7844.52,
     "intradayRefDate": "2026-10-06",
     "ath": 7818.9302,
     "athDate": "2026-10-06",
-    "athDistPct": -5.34
+    "athDistPct": -5.28
    }
   },
   {
