@@ -1,8 +1,10 @@
 {
- "generated": "2026-12-09T07:08:43.780Z",
+ "generated": "2026-12-10T01:43:01.657Z",
  "method": "Riferimento: massimo di chiusura degli ultimi 3 anni (dalla stessa data di 3 anni prima dell'ultima seduta), dalla serie di Yahoo, solo prezzo, nella valuta di quotazione; distanza = ultima chiusura / massimo − 1; giorni di calendario dal massimo all'ultima seduta; calo massimo = minimo di chiusura dopo il massimo (non calcolato se una chiusura è ≤ 0); ath = massimo di chiusura dall'inizio della serie.",
  "asOf": "2026-12-09",
- "missing": [],
+ "missing": [
+  "KOSPI"
+ ],
  "markets": [
   {
    "id": "BTC",
@@ -146,23 +148,23 @@
    "kind": "indice, solo prezzo",
    "stats": {
     "start": "1985-10-01",
-    "from": "2023-12-08",
-    "last": 26691.3809,
-    "lastDate": "2026-12-08",
+    "from": "2023-12-09",
+    "last": 26852.4395,
+    "lastDate": "2026-12-09",
     "ref": 31224.4707,
     "refDate": "2026-10-06",
-    "distPct": -14.52,
-    "days": 63,
+    "distPct": -14,
+    "days": 64,
     "cycleLow": 25028.9805,
     "cycleLowDate": "2026-11-20",
     "cycleLowPct": -19.84,
-    "fromLowPct": 6.64,
+    "fromLowPct": 7.29,
     "belowZero": null,
     "intradayRef": 31361.3691,
     "intradayRefDate": "2026-10-06",
     "ath": 31224.4707,
     "athDate": "2026-10-06",
-    "athDistPct": -14.52
+    "athDistPct": -14
    }
   },
   {
@@ -172,23 +174,23 @@
    "kind": "indice, solo prezzo",
    "stats": {
     "start": "1927-12-30",
-    "from": "2023-12-08",
-    "last": 7257.0801,
-    "lastDate": "2026-12-08",
+    "from": "2023-12-09",
+    "last": 7258.0698,
+    "lastDate": "2026-12-09",
     "ref": 7818.9302,
     "refDate": "2026-10-06",
-    "distPct": -7.19,
-    "days": 63,
+    "distPct": -7.17,
+    "days": 64,
     "cycleLow": 6910.3901,
     "cycleLowDate": "2026-11-20",
     "cycleLowPct": -11.62,
-    "fromLowPct": 5.02,
+    "fromLowPct": 5.03,
     "belowZero": null,
     "intradayRef": 7844.52,
     "intradayRefDate": "2026-10-06",
     "ath": 7818.9302,
     "athDate": "2026-10-06",
-    "athDistPct": -7.19
+    "athDistPct": -7.17
    }
   },
   {
