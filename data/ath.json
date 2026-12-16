@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-15T16:14:14.834Z",
+ "generated": "2026-12-16T05:12:21.888Z",
  "method": "Riferimento: massimo di chiusura degli ultimi 3 anni (dalla stessa data di 3 anni prima dell'ultima seduta), dalla serie di Yahoo, solo prezzo, nella valuta di quotazione; distanza = ultima chiusura / massimo − 1; giorni di calendario dal massimo all'ultima seduta; calo massimo = minimo di chiusura dopo il massimo (non calcolato se una chiusura è ≤ 0); ath = massimo di chiusura dall'inizio della serie.",
- "asOf": "2026-12-14",
+ "asOf": "2026-12-15",
  "missing": [],
  "markets": [
   {
@@ -39,23 +39,23 @@
    "note": "Future continuo del Comex (Yahoo, GC=F): la chiusura è il prezzo di regolamento, verso le 13:30 di New York, non le 16:00 degli indici. A ogni cambio di contratto (ogni due mesi) il livello si sposta, di solito verso l'alto: da un massimo lontano il calo risulta un po' più piccolo di quello dell'oro fisico (scelta dell'utente del 13/11/2026: prima si usava l'ETF GLD).",
    "stats": {
     "start": "2000-08-30",
-    "from": "2023-12-14",
-    "last": 3689.6001,
-    "lastDate": "2026-12-14",
+    "from": "2023-12-15",
+    "last": 3738.1001,
+    "lastDate": "2026-12-15",
     "ref": 5318.3999,
     "refDate": "2026-01-29",
-    "distPct": -30.63,
-    "days": 319,
+    "distPct": -29.71,
+    "days": 320,
     "cycleLow": 3515.3999,
     "cycleLowDate": "2026-11-20",
     "cycleLowPct": -33.9,
-    "fromLowPct": 4.96,
+    "fromLowPct": 6.33,
     "belowZero": null,
     "intradayRef": 5586.2002,
     "intradayRefDate": "2026-01-29",
     "ath": 5318.3999,
     "athDate": "2026-01-29",
-    "athDistPct": -30.63
+    "athDistPct": -29.71
    }
   },
   {
@@ -66,23 +66,23 @@
    "note": "Future continuo del Comex (Yahoo, SI=F), contratto del mese più vicino (si scambia poco, ma il prezzo è quello ufficiale): la chiusura è il prezzo di regolamento, verso le 13:30 di New York. Il 26/01/2026, giorno del massimo, l'argento è crollato nel pomeriggio: l'ETF SLV, che chiude alle 16:00, ha il massimo il 28/01. A ogni cambio di contratto (ogni mese) il livello si sposta un po' (scelta dell'utente del 13/11/2026: prima si usava l'ETF SLV).",
    "stats": {
     "start": "2000-08-30",
-    "from": "2023-12-14",
-    "last": 41.73,
-    "lastDate": "2026-12-14",
+    "from": "2023-12-15",
+    "last": 42.938,
+    "lastDate": "2026-12-15",
     "ref": 115.08,
     "refDate": "2026-01-26",
-    "distPct": -63.74,
-    "days": 322,
+    "distPct": -62.69,
+    "days": 323,
     "cycleLow": 40.052,
     "cycleLowDate": "2026-11-25",
     "cycleLowPct": -65.2,
-    "fromLowPct": 4.19,
+    "fromLowPct": 7.21,
     "belowZero": null,
     "intradayRef": 121.3,
     "intradayRefDate": "2026-01-29",
     "ath": 115.08,
     "athDate": "2026-01-26",
-    "athDistPct": -63.74
+    "athDistPct": -62.69
    }
   },
   {
@@ -93,23 +93,23 @@
    "note": "Future continuo del Comex (Yahoo): ai cambi di contratto il livello si sposta un po'.",
    "stats": {
     "start": "2000-08-30",
-    "from": "2023-12-14",
-    "last": 5.235,
-    "lastDate": "2026-12-14",
+    "from": "2023-12-15",
+    "last": 5.2435,
+    "lastDate": "2026-12-15",
     "ref": 6.8035,
     "refDate": "2026-09-09",
-    "distPct": -23.05,
-    "days": 96,
+    "distPct": -22.93,
+    "days": 97,
     "cycleLow": 5.235,
     "cycleLowDate": "2026-12-14",
     "cycleLowPct": -23.05,
-    "fromLowPct": 0,
+    "fromLowPct": 0.16,
     "belowZero": null,
     "intradayRef": 6.83,
     "intradayRefDate": "2026-09-22",
     "ath": 6.8035,
     "athDate": "2026-09-09",
-    "athDistPct": -23.05
+    "athDistPct": -22.93
    }
   },
   {
@@ -120,23 +120,23 @@
    "note": "Future continuo del Nymex (Yahoo): ai cambi di contratto il livello si sposta un po'. Non si usa l'ETF USO, che a ogni rinnovo dei contratti perde valore; il suo massimo non è quello del petrolio.",
    "stats": {
     "start": "2000-08-23",
-    "from": "2023-12-14",
-    "last": 77.52,
-    "lastDate": "2026-12-14",
+    "from": "2023-12-15",
+    "last": 76.08,
+    "lastDate": "2026-12-15",
     "ref": 112.95,
     "refDate": "2026-04-07",
-    "distPct": -31.37,
-    "days": 251,
+    "distPct": -32.64,
+    "days": 252,
     "cycleLow": 68.55,
     "cycleLowDate": "2026-07-06",
     "cycleLowPct": -39.31,
-    "fromLowPct": 13.09,
+    "fromLowPct": 10.98,
     "belowZero": null,
     "intradayRef": 119.48,
     "intradayRefDate": "2026-03-09",
     "ath": 145.29,
     "athDate": "2008-07-03",
-    "athDistPct": -46.64
+    "athDistPct": -47.64
    }
   },
   {
@@ -254,24 +254,24 @@
    "CL=F"
   ],
   "why": null,
-  "asOf": "2026-12-14",
-  "last": 32.14,
+  "asOf": "2026-12-15",
+  "last": 32.5,
   "legs": {
-   "RB=F": 2.3373,
-   "HO=F": 3.1581,
-   "CL=F": 77.52
+   "RB=F": 2.3107,
+   "HO=F": 3.1343,
+   "CL=F": 76.08
   },
   "from": "2000-11-01",
-  "sessions": 6555,
-  "pct": 89.8,
+  "sessions": 6556,
+  "pct": 90.1,
   "max12": 75.31,
   "max12Date": "2026-08-28",
-  "distPct": -57.3,
+  "distPct": -56.8,
   "chg3m": {
-   "from": "2026-09-14",
-   "value": 60.95,
-   "chg": -28.81,
-   "pct": -47.3
+   "from": "2026-09-15",
+   "value": 64.86,
+   "chg": -32.36,
+   "pct": -49.9
   },
   "missing": {
    "RB=F": 2,
@@ -282,11 +282,10 @@
    "2020-04-20"
   ],
   "series": {
-   "d0": "2025-12-15",
-   "gaps": "1111311231123111131111411131111311113111141113111131111311113111131111311141111311113111131111311113111131111411131111311113111411113111411113111131111311113111131111311113111131111411131111311113111131111311113111131111311113111131111311231111311113",
+   "d0": "2025-12-16",
+   "gaps": "1113112311231111311114111311113111131111411131111311113111131111311113111411113111131111311113111131111311114111311113111131114111131114111131111311113111131111311113111131111311114111311113111131111311113111131111311113111131111311113112311113111131",
    "cd": [
-    2221,
-    -61,
+    2160,
     -1,
     -26,
     -45,
@@ -535,7 +534,8 @@
     -17,
     -47,
     -54,
-    -171
+    -171,
+    36
    ],
    "ps": 100
   }
