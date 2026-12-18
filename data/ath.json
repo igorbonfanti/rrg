@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17T17:19:36.027Z",
+ "generated": "2026-12-18T01:46:27.852Z",
  "method": "Riferimento: massimo di chiusura degli ultimi 3 anni (dalla stessa data di 3 anni prima dell'ultima seduta), dalla serie di Yahoo, solo prezzo, nella valuta di quotazione; distanza = ultima chiusura / massimo − 1; giorni di calendario dal massimo all'ultima seduta; calo massimo = minimo di chiusura dopo il massimo (non calcolato se una chiusura è ≤ 0); ath = massimo di chiusura dall'inizio della serie.",
- "asOf": "2026-12-16",
+ "asOf": "2026-12-17",
  "missing": [],
  "markets": [
   {
@@ -146,23 +146,23 @@
    "kind": "indice, solo prezzo",
    "stats": {
     "start": "1985-10-01",
-    "from": "2023-12-16",
-    "last": 26252.6797,
-    "lastDate": "2026-12-16",
+    "from": "2023-12-17",
+    "last": 27406.2949,
+    "lastDate": "2026-12-17",
     "ref": 31224.4707,
     "refDate": "2026-10-06",
-    "distPct": -15.92,
-    "days": 71,
+    "distPct": -12.23,
+    "days": 72,
     "cycleLow": 25028.9805,
     "cycleLowDate": "2026-11-20",
     "cycleLowPct": -19.84,
-    "fromLowPct": 4.89,
+    "fromLowPct": 9.5,
     "belowZero": null,
     "intradayRef": 31361.3691,
     "intradayRefDate": "2026-10-06",
     "ath": 31224.4707,
     "athDate": "2026-10-06",
-    "athDistPct": -15.92
+    "athDistPct": -12.23
    }
   },
   {
@@ -172,23 +172,23 @@
    "kind": "indice, solo prezzo",
    "stats": {
     "start": "1927-12-30",
-    "from": "2023-12-16",
-    "last": 6974.0801,
-    "lastDate": "2026-12-16",
+    "from": "2023-12-17",
+    "last": 7196.6001,
+    "lastDate": "2026-12-17",
     "ref": 7818.9302,
     "refDate": "2026-10-06",
-    "distPct": -10.81,
-    "days": 71,
+    "distPct": -7.96,
+    "days": 72,
     "cycleLow": 6893.46,
     "cycleLowDate": "2026-12-15",
     "cycleLowPct": -11.84,
-    "fromLowPct": 1.17,
+    "fromLowPct": 4.4,
     "belowZero": null,
     "intradayRef": 7844.52,
     "intradayRefDate": "2026-10-06",
     "ath": 7818.9302,
     "athDate": "2026-10-06",
-    "athDistPct": -10.81
+    "athDistPct": -7.96
    }
   },
   {
