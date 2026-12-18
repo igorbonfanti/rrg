@@ -1,5 +1,5 @@
 {
- "checkedThrough": "2026-12-16",
+ "checkedThrough": "2026-12-17",
  "thresholds": {
   "XLK": 6,
   "XLC": 5,
@@ -16,7 +16,7 @@
  },
  "industries": {
   "SOXX": {
-   "checkedThrough": "2026-12-16"
+   "checkedThrough": "2026-12-17"
   }
  },
  "log": [
@@ -39,6 +39,13 @@
    "sector": "SOXX",
    "code": "setup",
    "text": "breadth 0,0% ≤ livello blu 3% · drawdown −41,1% (94° percentile)",
+   "telegram": true
+  },
+  {
+   "date": "2026-12-17",
+   "sector": "SOXX",
+   "code": "trig",
+   "text": "breadth risale a 23,3% · spinta di breadth a 20 giorni",
    "telegram": true
   }
  ]
