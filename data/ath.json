@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T06:27:55.565Z",
+ "generated": "2026-12-18T16:54:26.850Z",
  "method": "Riferimento: massimo di chiusura degli ultimi 3 anni (dalla stessa data di 3 anni prima dell'ultima seduta), dalla serie di Yahoo, solo prezzo, nella valuta di quotazione; distanza = ultima chiusura / massimo − 1; giorni di calendario dal massimo all'ultima seduta; calo massimo = minimo di chiusura dopo il massimo (non calcolato se una chiusura è ≤ 0); ath = massimo di chiusura dall'inizio della serie.",
  "asOf": "2026-12-17",
  "missing": [],
@@ -12,23 +12,23 @@
    "note": "Quotato 7 giorni su 7: chiusura del giorno UTC (Yahoo), solo giorni già chiusi.",
    "stats": {
     "start": "2014-09-17",
-    "from": "2023-12-16",
-    "last": 43988.5391,
-    "lastDate": "2026-12-16",
+    "from": "2023-12-17",
+    "last": 44772.5352,
+    "lastDate": "2026-12-17",
     "ref": 124752.5313,
     "refDate": "2025-10-06",
-    "distPct": -64.74,
-    "days": 436,
+    "distPct": -64.11,
+    "days": 437,
     "cycleLow": 43018.3359,
     "cycleLowDate": "2026-12-05",
     "cycleLowPct": -65.52,
-    "fromLowPct": 2.26,
+    "fromLowPct": 4.08,
     "belowZero": null,
     "intradayRef": 126198.0703,
     "intradayRefDate": "2025-10-06",
     "ath": 124752.5313,
     "athDate": "2025-10-06",
-    "athDistPct": -64.74
+    "athDistPct": -64.11
    }
   },
   {
