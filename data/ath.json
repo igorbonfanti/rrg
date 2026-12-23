@@ -1,10 +1,11 @@
 {
- "generated": "2026-12-23T07:05:36.240Z",
+ "generated": "2026-12-23T18:11:08.159Z",
  "method": "Riferimento: massimo di chiusura degli ultimi 3 anni (dalla stessa data di 3 anni prima dell'ultima seduta), dalla serie di Yahoo, solo prezzo, nella valuta di quotazione; distanza = ultima chiusura / massimo − 1; giorni di calendario dal massimo all'ultima seduta; calo massimo = minimo di chiusura dopo il massimo (non calcolato se una chiusura è ≤ 0); ath = massimo di chiusura dall'inizio della serie.",
  "asOf": "2026-12-23",
  "missing": [
   "NDX",
-  "SPX"
+  "SPX",
+  "KOSPI"
  ],
  "markets": [
   {
@@ -15,23 +16,23 @@
    "note": "Quotato 7 giorni su 7: chiusura del giorno UTC (Yahoo), solo giorni già chiusi.",
    "stats": {
     "start": "2014-09-17",
-    "from": "2023-12-21",
-    "last": 44984.3203,
-    "lastDate": "2026-12-21",
+    "from": "2023-12-22",
+    "last": 47983.5195,
+    "lastDate": "2026-12-22",
     "ref": 124752.5313,
     "refDate": "2025-10-06",
-    "distPct": -63.94,
-    "days": 441,
+    "distPct": -61.54,
+    "days": 442,
     "cycleLow": 43018.3359,
     "cycleLowDate": "2026-12-05",
     "cycleLowPct": -65.52,
-    "fromLowPct": 4.57,
+    "fromLowPct": 11.54,
     "belowZero": null,
     "intradayRef": 126198.0703,
     "intradayRefDate": "2025-10-06",
     "ath": 124752.5313,
     "athDate": "2025-10-06",
-    "athDistPct": -63.94
+    "athDistPct": -61.54
    }
   },
   {
