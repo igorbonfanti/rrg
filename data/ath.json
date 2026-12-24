@@ -1,8 +1,14 @@
 {
- "generated": "2026-12-24T07:14:32.866Z",
+ "generated": "2026-12-24T17:55:15.684Z",
  "method": "Riferimento: massimo di chiusura degli ultimi 3 anni (dalla stessa data di 3 anni prima dell'ultima seduta), dalla serie di Yahoo, solo prezzo, nella valuta di quotazione; distanza = ultima chiusura / massimo − 1; giorni di calendario dal massimo all'ultima seduta; calo massimo = minimo di chiusura dopo il massimo (non calcolato se una chiusura è ≤ 0); ath = massimo di chiusura dall'inizio della serie.",
  "asOf": "2026-12-24",
- "missing": [],
+ "missing": [
+  "GOLD",
+  "SILVER",
+  "COPPER",
+  "WTI",
+  "KOSPI"
+ ],
  "markets": [
   {
    "id": "BTC",
@@ -254,24 +260,24 @@
    "CL=F"
   ],
   "why": null,
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-23",
   "last": 34.08,
   "legs": {
-   "RB=F": 2.4568,
-   "HO=F": 3.2859,
-   "CL=F": 80.71
+   "RB=F": 2.4771,
+   "HO=F": 3.2865,
+   "CL=F": 81.29
   },
   "from": "2000-11-01",
-  "sessions": 6563,
+  "sessions": 6562,
   "pct": 91.6,
   "max12": 75.31,
   "max12Date": "2026-08-28",
   "distPct": -54.7,
   "chg3m": {
-   "from": "2026-09-24",
-   "value": 71.42,
-   "chg": -37.34,
-   "pct": -52.3
+   "from": "2026-09-23",
+   "value": 75.15,
+   "chg": -41.07,
+   "pct": -54.6
   },
   "missing": {
    "RB=F": 2,
@@ -282,10 +288,11 @@
    "2020-04-20"
   ],
   "series": {
-   "d0": "2025-12-26",
-   "gaps": "3112311113111141113111131111311114111311113111131111311113111131114111131111311113111131111311113111141113111131111311141111311141111311113111131111311113111131111311113111141113111131111311113111131111311113111131111311113111131123111131111311113111",
+   "d0": "2025-12-24",
+   "gaps": "2311231111311114111311113111131111411131111311113111131111311113111411113111131111311113111131111311114111311113111131114111131114111131111311113111131111311113111131111311114111311113111131111311113111131111311113111131111311113112311113111131111311",
    "cd": [
-    2028,
+    2078,
+    -50,
     -55,
     61,
     -32,
@@ -534,8 +541,7 @@
     -18,
     -30,
     -12,
-    43,
-    0
+    43
    ],
    "ps": 100
   }
