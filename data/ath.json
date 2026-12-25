@@ -1,14 +1,8 @@
 {
- "generated": "2026-12-24T17:55:15.684Z",
+ "generated": "2026-12-25T02:46:26.284Z",
  "method": "Riferimento: massimo di chiusura degli ultimi 3 anni (dalla stessa data di 3 anni prima dell'ultima seduta), dalla serie di Yahoo, solo prezzo, nella valuta di quotazione; distanza = ultima chiusura / massimo − 1; giorni di calendario dal massimo all'ultima seduta; calo massimo = minimo di chiusura dopo il massimo (non calcolato se una chiusura è ≤ 0); ath = massimo di chiusura dall'inizio della serie.",
  "asOf": "2026-12-24",
- "missing": [
-  "GOLD",
-  "SILVER",
-  "COPPER",
-  "WTI",
-  "KOSPI"
- ],
+ "missing": [],
  "markets": [
   {
    "id": "BTC",
@@ -46,22 +40,22 @@
    "stats": {
     "start": "2000-08-30",
     "from": "2023-12-24",
-    "last": 3669.7,
+    "last": 3646.7,
     "lastDate": "2026-12-24",
     "ref": 5318.3999,
     "refDate": "2026-01-29",
-    "distPct": -31,
+    "distPct": -31.43,
     "days": 329,
     "cycleLow": 3515.3999,
     "cycleLowDate": "2026-11-20",
     "cycleLowPct": -33.9,
-    "fromLowPct": 4.39,
+    "fromLowPct": 3.73,
     "belowZero": null,
     "intradayRef": 5586.2002,
     "intradayRefDate": "2026-01-29",
     "ath": 5318.3999,
     "athDate": "2026-01-29",
-    "athDistPct": -31
+    "athDistPct": -31.43
    }
   },
   {
@@ -73,22 +67,22 @@
    "stats": {
     "start": "2000-08-30",
     "from": "2023-12-24",
-    "last": 42.655,
+    "last": 42.753,
     "lastDate": "2026-12-24",
     "ref": 115.08,
     "refDate": "2026-01-26",
-    "distPct": -62.93,
+    "distPct": -62.85,
     "days": 332,
     "cycleLow": 40.052,
     "cycleLowDate": "2026-11-25",
     "cycleLowPct": -65.2,
-    "fromLowPct": 6.5,
+    "fromLowPct": 6.74,
     "belowZero": null,
     "intradayRef": 121.3,
     "intradayRefDate": "2026-01-29",
     "ath": 115.08,
     "athDate": "2026-01-26",
-    "athDistPct": -62.93
+    "athDistPct": -62.85
    }
   },
   {
@@ -100,22 +94,22 @@
    "stats": {
     "start": "2000-08-30",
     "from": "2023-12-24",
-    "last": 5.5265,
+    "last": 5.5135,
     "lastDate": "2026-12-24",
     "ref": 6.8035,
     "refDate": "2026-09-09",
-    "distPct": -18.77,
+    "distPct": -18.96,
     "days": 106,
     "cycleLow": 5.2225,
     "cycleLowDate": "2026-12-16",
     "cycleLowPct": -23.24,
-    "fromLowPct": 5.82,
+    "fromLowPct": 5.57,
     "belowZero": null,
     "intradayRef": 6.83,
     "intradayRefDate": "2026-09-22",
     "ath": 6.8035,
     "athDate": "2026-09-09",
-    "athDistPct": -18.77
+    "athDistPct": -18.96
    }
   },
   {
@@ -127,22 +121,22 @@
    "stats": {
     "start": "2000-08-23",
     "from": "2023-12-24",
-    "last": 80.71,
+    "last": 80.93,
     "lastDate": "2026-12-24",
     "ref": 112.95,
     "refDate": "2026-04-07",
-    "distPct": -28.54,
+    "distPct": -28.35,
     "days": 261,
     "cycleLow": 68.55,
     "cycleLowDate": "2026-07-06",
     "cycleLowPct": -39.31,
-    "fromLowPct": 17.74,
+    "fromLowPct": 18.06,
     "belowZero": null,
     "intradayRef": 119.48,
     "intradayRefDate": "2026-03-09",
     "ath": 145.29,
     "athDate": "2008-07-03",
-    "athDistPct": -44.45
+    "athDistPct": -44.3
    }
   },
   {
@@ -152,23 +146,23 @@
    "kind": "indice, solo prezzo",
    "stats": {
     "start": "1985-10-01",
-    "from": "2023-12-23",
-    "last": 27865.0391,
-    "lastDate": "2026-12-23",
+    "from": "2023-12-24",
+    "last": 28003.5117,
+    "lastDate": "2026-12-24",
     "ref": 31224.4707,
     "refDate": "2026-10-06",
-    "distPct": -10.76,
-    "days": 78,
+    "distPct": -10.32,
+    "days": 79,
     "cycleLow": 25028.9805,
     "cycleLowDate": "2026-11-20",
     "cycleLowPct": -19.84,
-    "fromLowPct": 11.33,
+    "fromLowPct": 11.88,
     "belowZero": null,
     "intradayRef": 31361.3691,
     "intradayRefDate": "2026-10-06",
     "ath": 31224.4707,
     "athDate": "2026-10-06",
-    "athDistPct": -10.76
+    "athDistPct": -10.32
    }
   },
   {
@@ -178,23 +172,23 @@
    "kind": "indice, solo prezzo",
    "stats": {
     "start": "1927-12-30",
-    "from": "2023-12-23",
-    "last": 7378.4399,
-    "lastDate": "2026-12-23",
+    "from": "2023-12-24",
+    "last": 7430.9302,
+    "lastDate": "2026-12-24",
     "ref": 7818.9302,
     "refDate": "2026-10-06",
-    "distPct": -5.63,
-    "days": 78,
+    "distPct": -4.96,
+    "days": 79,
     "cycleLow": 6893.46,
     "cycleLowDate": "2026-12-15",
     "cycleLowPct": -11.84,
-    "fromLowPct": 7.04,
+    "fromLowPct": 7.8,
     "belowZero": null,
     "intradayRef": 7844.52,
     "intradayRefDate": "2026-10-06",
     "ath": 7818.9302,
     "athDate": "2026-10-06",
-    "athDistPct": -5.63
+    "athDistPct": -4.96
    }
   },
   {
@@ -205,23 +199,23 @@
    "note": "ETF iShares dei semiconduttori, senza i dividendi (la differenza è minima).",
    "stats": {
     "start": "2001-07-13",
-    "from": "2023-12-23",
-    "last": 143.13,
-    "lastDate": "2026-12-23",
+    "from": "2023-12-24",
+    "last": 141.76,
+    "lastDate": "2026-12-24",
     "ref": 218.3367,
     "refDate": "2026-06-22",
-    "distPct": -34.45,
-    "days": 184,
+    "distPct": -35.07,
+    "days": 185,
     "cycleLow": 123.4,
     "cycleLowDate": "2026-11-20",
     "cycleLowPct": -43.48,
-    "fromLowPct": 15.99,
+    "fromLowPct": 14.88,
     "belowZero": null,
     "intradayRef": 218.65,
     "intradayRefDate": "2026-06-22",
     "ath": 218.3367,
     "athDate": "2026-06-22",
-    "athDistPct": -34.45
+    "athDistPct": -35.07
    }
   },
   {
@@ -260,24 +254,24 @@
    "CL=F"
   ],
   "why": null,
-  "asOf": "2026-12-23",
-  "last": 34.08,
+  "asOf": "2026-12-24",
+  "last": 31.29,
   "legs": {
-   "RB=F": 2.4771,
-   "HO=F": 3.2865,
-   "CL=F": 81.29
+   "RB=F": 2.4223,
+   "HO=F": 3.1708,
+   "CL=F": 80.93
   },
   "from": "2000-11-01",
-  "sessions": 6562,
-  "pct": 91.6,
+  "sessions": 6563,
+  "pct": 88.8,
   "max12": 75.31,
   "max12Date": "2026-08-28",
-  "distPct": -54.7,
+  "distPct": -58.5,
   "chg3m": {
-   "from": "2026-09-23",
-   "value": 75.15,
-   "chg": -41.07,
-   "pct": -54.6
+   "from": "2026-09-24",
+   "value": 71.42,
+   "chg": -40.14,
+   "pct": -56.2
   },
   "missing": {
    "RB=F": 2,
@@ -288,11 +282,10 @@
    "2020-04-20"
   ],
   "series": {
-   "d0": "2025-12-24",
-   "gaps": "2311231111311114111311113111131111411131111311113111131111311113111411113111131111311113111131111311114111311113111131114111131114111131111311113111131111311113111131111311114111311113111131111311113111131111311113111131111311113112311113111131111311",
+   "d0": "2025-12-26",
+   "gaps": "3112311113111141113111131111311114111311113111131111311113111131114111131111311113111131111311113111141113111131111311141111311141111311113111131111311113111131111311113111141113111131111311113111131111311113111131111311113111131123111131111311113111",
    "cd": [
-    2078,
-    -50,
+    2028,
     -55,
     61,
     -32,
@@ -541,7 +534,8 @@
     -18,
     -30,
     -12,
-    43
+    43,
+    -279
    ],
    "ps": 100
   }
