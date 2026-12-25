@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T02:46:26.284Z",
+ "generated": "2026-12-25T17:55:27.082Z",
  "method": "Riferimento: massimo di chiusura degli ultimi 3 anni (dalla stessa data di 3 anni prima dell'ultima seduta), dalla serie di Yahoo, solo prezzo, nella valuta di quotazione; distanza = ultima chiusura / massimo − 1; giorni di calendario dal massimo all'ultima seduta; calo massimo = minimo di chiusura dopo il massimo (non calcolato se una chiusura è ≤ 0); ath = massimo di chiusura dall'inizio della serie.",
  "asOf": "2026-12-24",
  "missing": [],
@@ -12,23 +12,23 @@
    "note": "Quotato 7 giorni su 7: chiusura del giorno UTC (Yahoo), solo giorni già chiusi.",
    "stats": {
     "start": "2014-09-17",
-    "from": "2023-12-23",
-    "last": 46998.7852,
-    "lastDate": "2026-12-23",
+    "from": "2023-12-24",
+    "last": 49187.4961,
+    "lastDate": "2026-12-24",
     "ref": 124752.5313,
     "refDate": "2025-10-06",
-    "distPct": -62.33,
-    "days": 443,
+    "distPct": -60.57,
+    "days": 444,
     "cycleLow": 43018.3359,
     "cycleLowDate": "2026-12-05",
     "cycleLowPct": -65.52,
-    "fromLowPct": 9.25,
+    "fromLowPct": 14.34,
     "belowZero": null,
     "intradayRef": 126198.0703,
     "intradayRefDate": "2025-10-06",
     "ath": 124752.5313,
     "athDate": "2025-10-06",
-    "athDistPct": -62.33
+    "athDistPct": -60.57
    }
   },
   {
@@ -67,22 +67,22 @@
    "stats": {
     "start": "2000-08-30",
     "from": "2023-12-24",
-    "last": 42.753,
+    "last": 42.424,
     "lastDate": "2026-12-24",
     "ref": 115.08,
     "refDate": "2026-01-26",
-    "distPct": -62.85,
+    "distPct": -63.14,
     "days": 332,
     "cycleLow": 40.052,
     "cycleLowDate": "2026-11-25",
     "cycleLowPct": -65.2,
-    "fromLowPct": 6.74,
+    "fromLowPct": 5.92,
     "belowZero": null,
     "intradayRef": 121.3,
     "intradayRefDate": "2026-01-29",
     "ath": 115.08,
     "athDate": "2026-01-26",
-    "athDistPct": -62.85
+    "athDistPct": -63.14
    }
   },
   {
@@ -94,22 +94,22 @@
    "stats": {
     "start": "2000-08-30",
     "from": "2023-12-24",
-    "last": 5.5135,
+    "last": 5.455,
     "lastDate": "2026-12-24",
     "ref": 6.8035,
     "refDate": "2026-09-09",
-    "distPct": -18.96,
+    "distPct": -19.82,
     "days": 106,
     "cycleLow": 5.2225,
     "cycleLowDate": "2026-12-16",
     "cycleLowPct": -23.24,
-    "fromLowPct": 5.57,
+    "fromLowPct": 4.45,
     "belowZero": null,
     "intradayRef": 6.83,
     "intradayRefDate": "2026-09-22",
     "ath": 6.8035,
     "athDate": "2026-09-09",
-    "athDistPct": -18.96
+    "athDistPct": -19.82
    }
   },
   {
@@ -147,7 +147,7 @@
    "stats": {
     "start": "1985-10-01",
     "from": "2023-12-24",
-    "last": 28003.5117,
+    "last": 28003.5098,
     "lastDate": "2026-12-24",
     "ref": 31224.4707,
     "refDate": "2026-10-06",
@@ -255,23 +255,23 @@
   ],
   "why": null,
   "asOf": "2026-12-24",
-  "last": 31.29,
+  "last": 31.01,
   "legs": {
-   "RB=F": 2.4223,
-   "HO=F": 3.1708,
+   "RB=F": 2.418,
+   "HO=F": 3.16,
    "CL=F": 80.93
   },
   "from": "2000-11-01",
   "sessions": 6563,
-  "pct": 88.8,
+  "pct": 88.4,
   "max12": 75.31,
   "max12Date": "2026-08-28",
-  "distPct": -58.5,
+  "distPct": -58.8,
   "chg3m": {
    "from": "2026-09-24",
    "value": 71.42,
-   "chg": -40.14,
-   "pct": -56.2
+   "chg": -40.41,
+   "pct": -56.6
   },
   "missing": {
    "RB=F": 2,
@@ -535,7 +535,7 @@
     -30,
     -12,
     43,
-    -279
+    -307
    ],
    "ps": 100
   }
