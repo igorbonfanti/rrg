@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-30T18:42:05.927Z",
+ "generated": "2026-12-31T03:04:25.727Z",
  "method": "Riferimento: massimo di chiusura degli ultimi 3 anni (dalla stessa data di 3 anni prima dell'ultima seduta), dalla serie di Yahoo, solo prezzo, nella valuta di quotazione; distanza = ultima chiusura / massimo − 1; giorni di calendario dal massimo all'ultima seduta; calo massimo = minimo di chiusura dopo il massimo (non calcolato se una chiusura è ≤ 0); ath = massimo di chiusura dall'inizio della serie.",
- "asOf": "2026-12-29",
+ "asOf": "2026-12-30",
  "missing": [],
  "markets": [
   {
@@ -146,23 +146,23 @@
    "kind": "indice, solo prezzo",
    "stats": {
     "start": "1985-10-01",
-    "from": "2023-12-29",
-    "last": 27755.7695,
-    "lastDate": "2026-12-29",
+    "from": "2023-12-30",
+    "last": 27555.1836,
+    "lastDate": "2026-12-30",
     "ref": 31224.4707,
     "refDate": "2026-10-06",
-    "distPct": -11.11,
-    "days": 84,
+    "distPct": -11.75,
+    "days": 85,
     "cycleLow": 25028.9805,
     "cycleLowDate": "2026-11-20",
     "cycleLowPct": -19.84,
-    "fromLowPct": 10.89,
+    "fromLowPct": 10.09,
     "belowZero": null,
     "intradayRef": 31361.3691,
     "intradayRefDate": "2026-10-06",
     "ath": 31224.4707,
     "athDate": "2026-10-06",
-    "athDistPct": -11.11
+    "athDistPct": -11.75
    }
   },
   {
@@ -172,23 +172,23 @@
    "kind": "indice, solo prezzo",
    "stats": {
     "start": "1927-12-30",
-    "from": "2023-12-29",
-    "last": 7393.3999,
-    "lastDate": "2026-12-29",
+    "from": "2023-12-30",
+    "last": 7331.4399,
+    "lastDate": "2026-12-30",
     "ref": 7818.9302,
     "refDate": "2026-10-06",
-    "distPct": -5.44,
-    "days": 84,
+    "distPct": -6.23,
+    "days": 85,
     "cycleLow": 6893.46,
     "cycleLowDate": "2026-12-15",
     "cycleLowPct": -11.84,
-    "fromLowPct": 7.25,
+    "fromLowPct": 6.35,
     "belowZero": null,
     "intradayRef": 7844.52,
     "intradayRefDate": "2026-10-06",
     "ath": 7818.9302,
     "athDate": "2026-10-06",
-    "athDistPct": -5.44
+    "athDistPct": -6.23
    }
   },
   {
@@ -199,23 +199,23 @@
    "note": "ETF iShares dei semiconduttori, senza i dividendi (la differenza è minima).",
    "stats": {
     "start": "2001-07-13",
-    "from": "2023-12-29",
-    "last": 139.97,
-    "lastDate": "2026-12-29",
+    "from": "2023-12-30",
+    "last": 137.82,
+    "lastDate": "2026-12-30",
     "ref": 218.3367,
     "refDate": "2026-06-22",
-    "distPct": -35.89,
-    "days": 190,
+    "distPct": -36.88,
+    "days": 191,
     "cycleLow": 123.4,
     "cycleLowDate": "2026-11-20",
     "cycleLowPct": -43.48,
-    "fromLowPct": 13.43,
+    "fromLowPct": 11.69,
     "belowZero": null,
     "intradayRef": 218.65,
     "intradayRefDate": "2026-06-22",
     "ath": 218.3367,
     "athDate": "2026-06-22",
-    "athDistPct": -35.89
+    "athDistPct": -36.88
    }
   },
   {
@@ -226,23 +226,23 @@
    "note": "Indice KOSPI intero, in won: per chi investe in euro o in dollari il calo è diverso (conta anche il cambio). Le feste coreane possono fermarlo fino a 11 giorni.",
    "stats": {
     "start": "1996-12-11",
-    "from": "2023-12-29",
-    "last": 5238.4399,
-    "lastDate": "2026-12-29",
+    "from": "2023-12-30",
+    "last": 5177.7998,
+    "lastDate": "2026-12-30",
     "ref": 9114.5498,
     "refDate": "2026-06-22",
-    "distPct": -42.53,
-    "days": 190,
+    "distPct": -43.19,
+    "days": 191,
     "cycleLow": 4697.5098,
     "cycleLowDate": "2026-11-25",
     "cycleLowPct": -48.46,
-    "fromLowPct": 11.52,
+    "fromLowPct": 10.22,
     "belowZero": null,
     "intradayRef": 9385.5898,
     "intradayRefDate": "2026-06-19",
     "ath": 9114.5498,
     "athDate": "2026-06-22",
-    "athDistPct": -42.53
+    "athDistPct": -43.19
    }
   }
  ],
